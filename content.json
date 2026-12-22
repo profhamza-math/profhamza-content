@@ -1,6 +1,6 @@
 {
- "version": 15,
- "updated_at": "2026-12-22T17:06:27Z",
+ "version": 16,
+ "updated_at": "2026-12-22T17:20:26Z",
  "levels": {
  "tc": {
  "subjects": {
@@ -429,6 +429,24 @@
  },
  "ar": {
  "title": "سلسلة تمارين 1 — الذرة والأيونات",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "exercises": []
+ }
+ },
+ {
+ "id": "3c-oxydation-ex1",
+ "pages": [
+ "images/3c-oxydation-ex1-p1.jpg",
+ "images/3c-oxydation-ex1-p2.jpg"
+ ],
+ "pdf": "images/3c-oxydation-ex1.pdf",
+ "fr": {
+ "title": "Série d'exercices 1 — Oxydation des métaux dans l'air",
+ "kicker": "3ème collège · Physique-Chimie",
+ "exercises": []
+ },
+ "ar": {
+ "title": "سلسلة تمارين 1 — أكسدة المعادن في الهواء",
  "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
  "exercises": []
  }
@@ -2219,6 +2237,24 @@
  },
  "ar": {
  "title": "سلسلة تمارين 1 — الذرة والأيونات",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "exercises": []
+ }
+ },
+ {
+ "id": "3cr-oxydation-ex1",
+ "pages": [
+ "images/3c-oxydation-ex1-p1.jpg",
+ "images/3c-oxydation-ex1-p2.jpg"
+ ],
+ "pdf": "images/3c-oxydation-ex1.pdf",
+ "fr": {
+ "title": "Série d'exercices 1 — Oxydation des métaux dans l'air",
+ "kicker": "3ème collège · Physique-Chimie",
+ "exercises": []
+ },
+ "ar": {
+ "title": "سلسلة تمارين 1 — أكسدة المعادن في الهواء",
  "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
  "exercises": []
  }
