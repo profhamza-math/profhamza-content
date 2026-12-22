@@ -1,6 +1,6 @@
 {
  "version": 15,
- "updated_at": "2026-12-22T17:04:34Z",
+ "updated_at": "2026-12-22T17:06:27Z",
  "levels": {
  "tc": {
  "subjects": {
@@ -308,6 +308,108 @@
  ]
  },
  "diagram": "images/3c-atome-ion-schema.jpg"
+ },
+ {
+ "id": "3c-oxydation",
+ "pages": [
+ "images/3c-oxydation-p1.jpg"
+ ],
+ "pdf": "images/3c-oxydation.pdf",
+ "fr": {
+ "title": "Oxydation des métaux dans l'air",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+ "Expérience : un clou en fer dans 4 tubes (air sec, air + eau, air + eau salée, eau bouillie + huile).",
+ "Après 2 semaines : rouille dans (2) et (3), rien dans (1) et (4). L'eau salée accélère la réaction.",
+ "Facteurs de la rouille = eau + dioxygène de l'air.",
+ "La rouille : couche poreuse, marron, perméable à l'air → corrosion totale du fer.",
+ "4Fe + 3O2 → 2Fe2O3 (rouille).",
+ "Protection du fer : peinture, vernis, zinc (galvanisation).",
+ "Aluminium : fine couche d'alumine (Al2O3), grise, non poreuse et imperméable, elle protège le métal (auto-protection). 4Al + 3O2 → 2Al2O3 (alumine)."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "I. Oxydation du fer dans l'air humide. Expérience : un clou en fer dans 4 tubes. (1) Air sec + déshydratant → pas de rouille. (2) Air + eau → rouille. (3) Air + eau salée → beaucoup de rouille. (4) Eau bouillie + huile → pas de rouille."
+ },
+ {
+ "t": "p",
+ "x": "Observation : après 2 semaines, rouille dans (2) et (3), rien dans (1) et (4). L'eau salée accélère la réaction."
+ },
+ {
+ "t": "p",
+ "x": "Conclusion : facteurs de la rouille = eau + dioxygène de l'air."
+ },
+ {
+ "t": "p",
+ "x": "La rouille : couche poreuse (pleine de trous), marron, perméable à l'air → corrosion totale du fer."
+ },
+ {
+ "t": "fx",
+ "x": "4Fe + 3O2 → 2Fe2O3 (rouille)"
+ },
+ {
+ "t": "p",
+ "x": "Protection du fer : peinture, vernis, zinc (galvanisation)."
+ },
+ {
+ "t": "p",
+ "x": "II. Oxydation de l'aluminium dans l'air humide. L'aluminium + dioxygène → fine couche d'alumine (Al2O3), grise, non poreuse et imperméable : elle protège le métal (auto-protection). Utilisé dans les emballages."
+ },
+ {
+ "t": "fx",
+ "x": "4Al + 3O2 → 2Al2O3 (alumine)"
+ }
+ ]
+ },
+ "ar": {
+ "title": "أكسدة المعادن في الهواء",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+ "التجربة: مسمار ديال الحديد فأربعة أنابيب (هواء ناشف، هواء + ماء، هواء + ماء مالح، ماء مغلي + زيت).",
+ "من بعد أسبوعين: الصدأ فـ(2) و(3)، وما كاين والو فـ(1) و(4). الماء المالح كيسرّع التفاعل.",
+ "عوامل الصدأ = الماء + ثنائي الأوكسجين ديال الهواء.",
+ "الصدأ: طبقة مسامية، بنية، منفذة للهواء → تآكل كامل ديال الحديد.",
+ "4Fe + 3O2 → 2Fe2O3 (الصدأ).",
+ "حماية الحديد: الصباغة، الورنيش، الزنك (الغلفنة).",
+ "الألومنيوم: طبقة رقيقة ديال الألومين (Al2O3)، رمادية، غير مسامية وغير منفذة، كتحمي المعدن (حماية ذاتية). 4Al + 3O2 → 2Al2O3 (الألومين)."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "I. أكسدة الحديد في الهواء الرطب. التجربة: مسمار ديال الحديد فأربعة أنابيب. (1) هواء ناشف + مادة مجففة → ما كاينش الصدأ. (2) هواء + ماء → صدأ. (3) هواء + ماء مالح → صدأ بزاف. (4) ماء مغلي + زيت → ما كاينش الصدأ."
+ },
+ {
+ "t": "p",
+ "x": "الملاحظة: من بعد أسبوعين، الصدأ فـ(2) و(3)، وما كاين والو فـ(1) و(4). الماء المالح كيسرّع التفاعل."
+ },
+ {
+ "t": "p",
+ "x": "الاستنتاج: عوامل الصدأ = الماء + ثنائي الأوكسجين ديال الهواء."
+ },
+ {
+ "t": "p",
+ "x": "الصدأ: طبقة مسامية (عامرة بالتقوب)، بنية، منفذة للهواء → تآكل كامل ديال الحديد."
+ },
+ {
+ "t": "fx",
+ "x": "4Fe + 3O2 → 2Fe2O3 (الصدأ)"
+ },
+ {
+ "t": "p",
+ "x": "حماية الحديد: الصباغة، الورنيش، الزنك (الغلفنة)."
+ },
+ {
+ "t": "p",
+ "x": "II. أكسدة الألومنيوم في الهواء الرطب. الألومنيوم + ثنائي الأوكسجين → طبقة رقيقة ديال الألومين (Al2O3)، رمادية، غير مسامية وغير منفذة: كتحمي المعدن (حماية ذاتية). كيتستعمل فالتغليف."
+ },
+ {
+ "t": "fx",
+ "x": "4Al + 3O2 → 2Al2O3 (الألومين)"
+ }
+ ]
+ },
+ "diagram": "images/3c-oxydation-schema.jpg"
  }
  ],
  "series": [],
@@ -1996,6 +2098,108 @@
  ]
  },
  "diagram": "images/3c-atome-ion-schema.jpg"
+ },
+ {
+ "id": "3cr-oxydation",
+ "pages": [
+ "images/3c-oxydation-p1.jpg"
+ ],
+ "pdf": "images/3c-oxydation.pdf",
+ "fr": {
+ "title": "Oxydation des métaux dans l'air",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+ "Expérience : un clou en fer dans 4 tubes (air sec, air + eau, air + eau salée, eau bouillie + huile).",
+ "Après 2 semaines : rouille dans (2) et (3), rien dans (1) et (4). L'eau salée accélère la réaction.",
+ "Facteurs de la rouille = eau + dioxygène de l'air.",
+ "La rouille : couche poreuse, marron, perméable à l'air → corrosion totale du fer.",
+ "4Fe + 3O2 → 2Fe2O3 (rouille).",
+ "Protection du fer : peinture, vernis, zinc (galvanisation).",
+ "Aluminium : fine couche d'alumine (Al2O3), grise, non poreuse et imperméable, elle protège le métal (auto-protection). 4Al + 3O2 → 2Al2O3 (alumine)."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "I. Oxydation du fer dans l'air humide. Expérience : un clou en fer dans 4 tubes. (1) Air sec + déshydratant → pas de rouille. (2) Air + eau → rouille. (3) Air + eau salée → beaucoup de rouille. (4) Eau bouillie + huile → pas de rouille."
+ },
+ {
+ "t": "p",
+ "x": "Observation : après 2 semaines, rouille dans (2) et (3), rien dans (1) et (4). L'eau salée accélère la réaction."
+ },
+ {
+ "t": "p",
+ "x": "Conclusion : facteurs de la rouille = eau + dioxygène de l'air."
+ },
+ {
+ "t": "p",
+ "x": "La rouille : couche poreuse (pleine de trous), marron, perméable à l'air → corrosion totale du fer."
+ },
+ {
+ "t": "fx",
+ "x": "4Fe + 3O2 → 2Fe2O3 (rouille)"
+ },
+ {
+ "t": "p",
+ "x": "Protection du fer : peinture, vernis, zinc (galvanisation)."
+ },
+ {
+ "t": "p",
+ "x": "II. Oxydation de l'aluminium dans l'air humide. L'aluminium + dioxygène → fine couche d'alumine (Al2O3), grise, non poreuse et imperméable : elle protège le métal (auto-protection). Utilisé dans les emballages."
+ },
+ {
+ "t": "fx",
+ "x": "4Al + 3O2 → 2Al2O3 (alumine)"
+ }
+ ]
+ },
+ "ar": {
+ "title": "أكسدة المعادن في الهواء",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+ "التجربة: مسمار ديال الحديد فأربعة أنابيب (هواء ناشف، هواء + ماء، هواء + ماء مالح، ماء مغلي + زيت).",
+ "من بعد أسبوعين: الصدأ فـ(2) و(3)، وما كاين والو فـ(1) و(4). الماء المالح كيسرّع التفاعل.",
+ "عوامل الصدأ = الماء + ثنائي الأوكسجين ديال الهواء.",
+ "الصدأ: طبقة مسامية، بنية، منفذة للهواء → تآكل كامل ديال الحديد.",
+ "4Fe + 3O2 → 2Fe2O3 (الصدأ).",
+ "حماية الحديد: الصباغة، الورنيش، الزنك (الغلفنة).",
+ "الألومنيوم: طبقة رقيقة ديال الألومين (Al2O3)، رمادية، غير مسامية وغير منفذة، كتحمي المعدن (حماية ذاتية). 4Al + 3O2 → 2Al2O3 (الألومين)."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "I. أكسدة الحديد في الهواء الرطب. التجربة: مسمار ديال الحديد فأربعة أنابيب. (1) هواء ناشف + مادة مجففة → ما كاينش الصدأ. (2) هواء + ماء → صدأ. (3) هواء + ماء مالح → صدأ بزاف. (4) ماء مغلي + زيت → ما كاينش الصدأ."
+ },
+ {
+ "t": "p",
+ "x": "الملاحظة: من بعد أسبوعين، الصدأ فـ(2) و(3)، وما كاين والو فـ(1) و(4). الماء المالح كيسرّع التفاعل."
+ },
+ {
+ "t": "p",
+ "x": "الاستنتاج: عوامل الصدأ = الماء + ثنائي الأوكسجين ديال الهواء."
+ },
+ {
+ "t": "p",
+ "x": "الصدأ: طبقة مسامية (عامرة بالتقوب)، بنية، منفذة للهواء → تآكل كامل ديال الحديد."
+ },
+ {
+ "t": "fx",
+ "x": "4Fe + 3O2 → 2Fe2O3 (الصدأ)"
+ },
+ {
+ "t": "p",
+ "x": "حماية الحديد: الصباغة، الورنيش، الزنك (الغلفنة)."
+ },
+ {
+ "t": "p",
+ "x": "II. أكسدة الألومنيوم في الهواء الرطب. الألومنيوم + ثنائي الأوكسجين → طبقة رقيقة ديال الألومين (Al2O3)، رمادية، غير مسامية وغير منفذة: كتحمي المعدن (حماية ذاتية). كيتستعمل فالتغليف."
+ },
+ {
+ "t": "fx",
+ "x": "4Al + 3O2 → 2Al2O3 (الألومين)"
+ }
+ ]
+ },
+ "diagram": "images/3c-oxydation-schema.jpg"
  }
  ],
  "series": [],
