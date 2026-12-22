@@ -1,1694 +1,3720 @@
 {
-  "version": 14,
-  "updated_at": "2026-12-22T16:55:58Z",
-  "levels": {
-    "tc": {
-      "subjects": {
-        "maths": {
-          "lessons": [
-            {
-              "id": "tc-sets",
-              "cover": "images/tc-sets.jpg",
-              "diagram": "images/tc-sets-diagram.png",
-              "video": "https://www.facebook.com/ProfHamzaYoussoufia",
-              "fr": {
-                "title": "Les ensembles",
-                "kicker": "Tronc commun · Leçon 1",
-                "blocks": [
-                  {
-                    "t": "p",
-                    "x": "Un ensemble est une collection d'objets appelés éléments."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "x ∈ A    ·    x ∉ A    ·    A ⊂ B"
-                  }
-                ],
-                "summary": [
-                  "Un ensemble s'écrit entre accolades { }.",
-                  "ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ."
-                ]
-              },
-              "ar": {
-                "title": "المجموعات",
-                "kicker": "الجذع المشترك · الدرس 1",
-                "blocks": [
-                  {
-                    "t": "p",
-                    "x": "المجموعة هي تجميعة ديال أشياء."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "x ∈ A    ·    x ∉ A    ·    A ⊂ B"
-                  }
-                ],
-                "summary": [
-                  "المجموعة كتكتب بين قوسين { }."
-                ]
-              }
-            }
-          ],
-          "series": [
-            {
-              "id": "tc-sets-s1",
-              "fr": {
-                "title": "Série 1 — Les ensembles",
-                "exercises": [
-                  {
-                    "q": "Soit A = {1, 3, 5, 7} et B = {3, 5}. A-t-on B ⊂ A ?",
-                    "a": "Oui : 3 ∈ A et 5 ∈ A."
-                  }
-                ]
-              },
-              "ar": {
-                "title": "السلسلة 1 — المجموعات",
-                "exercises": [
-                  {
-                    "q": "خدينا A = {1,3,5,7} و B = {3,5}. واش B ⊂ A؟",
-                    "a": "إيه، حيت 3 و 5 كاينين ف A."
-                  }
-                ]
-              }
-            }
-          ],
-          "exercises": [],
-          "quizzes": [
-            {
-              "id": "tc-sets-q1",
-              "fr": {
-                "title": "Quiz — Les ensembles",
-                "questions": [
-                  {
-                    "q": "Combien vaut 2 + 2 ?",
-                    "options": [
-                      "3",
-                      "4",
-                      "5"
-                    ],
-                    "answer": 1,
-                    "why": "2 + 2 = 4."
-                  }
-                ]
-              },
-              "ar": {
-                "title": "كويز — المجموعات",
-                "questions": [
-                  {
-                    "q": "شحال كيدير 2 + 2؟",
-                    "options": [
-                      "3",
-                      "4",
-                      "5"
-                    ],
-                    "answer": 1,
-                    "why": "2 + 2 = 4."
-                  }
-                ]
-              }
-            }
-          ],
-          "exams": []
-        },
-        "physics": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        }
-      },
-      "timetable": {
-        "days": [
-          {
-            "dow": 2,
-            "slots": [
-              {
-                "start": "19:00",
-                "end": "20:30",
-                "subject": "Maths"
-              }
-            ]
-          },
-          {
-            "dow": 4,
-            "slots": [
-              {
-                "start": "19:00",
-                "end": "20:30",
-                "subject": "Physique"
-              }
-            ]
-          },
-          {
-            "dow": 6,
-            "slots": [
-              {
-                "start": "16:00",
-                "end": "18:00",
-                "subject": "Maths"
-              }
-            ]
-          },
-          {
-            "dow": 7,
-            "slots": [
-              {
-                "start": "18:00",
-                "end": "20:00",
-                "subject": "Physique"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    "3c": {
-      "subjects": {
-        "maths": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": [
-            {
-              "id": "3c-controle-1",
-              "kind": "controle",
-              "year": "2025",
-              "session": "1er semestre",
-              "pages": [
-                "images/3c-controle-1-p1.jpg"
-              ],
-              "fr": {
-                "title": "Contrôle 1 — 1er semestre",
-                "corrige": "Exercice 1 : …"
-              },
-              "ar": {
-                "title": "الفرض 1 — الدورة الأولى",
-                "corrige": "التمرين 1: …"
-              }
-            },
-            {
-              "id": "3c-2025-local",
-              "kind": "local",
-              "year": "2025",
-              "session": "Session normale",
-              "pages": [
-                "images/3c-2025-local-p1.jpg",
-                "images/3c-2025-local-p2.jpg",
-                "images/3c-2025-local-p3.jpg"
-              ],
-              "pdf": "images/3c-2025-local.pdf",
-              "fr": {
-                "title": "Examen local 2025 — Youssoufia",
-                "corrige": "Exercice 1 : a = 3 et b = -2."
-              },
-              "ar": {
-                "title": "امتحان محلي 2025 — اليوسفية",
-                "corrige": "التمرين 1: a = 3 و b = -2."
-              }
-            },
-            {
-              "id": "3c-2024-regional",
-              "kind": "regional",
-              "year": "2024",
-              "session": "Session normale",
-              "pages": [
-                "images/3c-2024-regional-p1.jpg",
-                "images/3c-2024-regional-p2.jpg"
-              ],
-              "pdf": "images/3c-2024-regional.pdf",
-              "fr": {
-                "title": "Examen régional 2024 — Marrakech-Safi",
-                "corrige": "Corrigé régional 2024."
-              },
-              "ar": {
-                "title": "امتحان جهوي 2024 — مراكش آسفي",
-                "corrige": "تصحيح جهوي 2024."
-              }
-            }
-          ]
-        },
-        "physics": {
-          "lessons": [
-            {
-              "id": "3c-atome-ion",
-              "pages": [
-                "images/3c-atome-ion-p1.jpg",
-                "images/3c-atome-ion-p2.jpg",
-                "images/3c-atome-ion-p3.jpg",
-                "images/3c-atome-ion-p4.jpg"
-              ],
-              "pdf": "images/3c-atome-ion.pdf",
-              "fr": {
-                "title": "L'atome et les ions",
-                "kicker": "3ème collège · Physique-Chimie",
-                "summary": [
-                  "Un atome = un noyau (charge +Z e) et des électrons (charge -Z e).",
-                  "Z, le numéro atomique, est le nombre d'électrons de l'atome.",
-                  "La charge de l'atome est nulle : +Z e - Z e = 0.",
-                  "Un ion est un atome qui a perdu ou gagné des électrons.",
-                  "Perd des électrons → cation (+) : Al³⁺. Gagne des électrons → anion (-) : O²⁻.",
-                  "Charge de l'ion = charge du noyau + charge des électrons de l'ion."
-                ],
-                "blocks": [
-                  {
-                    "t": "p",
-                    "x": "L'atome est constitué d'un noyau (charge positive +Z e) et d'électrons (charge négative -Z e)."
-                  },
-                  {
-                    "t": "p",
-                    "x": "Z est le numéro atomique : c'est le nombre d'électrons de l'atome. Exemples : Z(O) = 8, Z(Al) = 13, Z(H) = 1."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "charge de l'atome : +Z e - Z e = 0"
-                  },
-                  {
-                    "t": "p",
-                    "x": "Un ion est un atome qui a perdu ou gagné des électrons : s'il perd des électrons il devient un cation (+), s'il en gagne il devient un anion (-)."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "charge de l'ion = charge du noyau + charge des électrons de l'ion"
-                  }
-                ]
-              },
-              "ar": {
-                "title": "الذرة والأيونات",
-                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
-                "summary": [
-                  "الذرة = نواة (شحنتها +Z e) وحواليها إلكترونات (شحنتها -Z e).",
-                  "Z هو العدد الذري: عدد الإلكترونات فالذرة.",
-                  "شحنة الذرة صفر: +Z e - Z e = 0.",
-                  "الأيون هو ذرة فقدات ولا ربحات إلكترونات.",
-                  "فقدان الإلكترونات → كاتيون (+): Al³⁺. ربحان الإلكترونات → أنيون (-): O²⁻.",
-                  "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون."
-                ],
-                "blocks": [
-                  {
-                    "t": "p",
-                    "x": "الذرة كتكوّن من نواة (شحنتها موجبة +Z e) وإلكترونات (شحنتها سالبة -Z e)."
-                  },
-                  {
-                    "t": "p",
-                    "x": "Z هو العدد الذري: عدد الإلكترونات فالذرة. أمثلة: Z(O) = 8، Z(Al) = 13، Z(H) = 1."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "شحنة الذرة: +Z e - Z e = 0"
-                  },
-                  {
-                    "t": "p",
-                    "x": "الأيون هو ذرة فقدات ولا ربحات إلكترونات: إلا فقدات كتولّي كاتيون (+)، وإلا ربحات كتولّي أنيون (-)."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون"
-                  }
-                ]
-              },
-              "diagram": "images/3c-atome-ion-schema.jpg"
-            }
-          ],
-          "series": [],
-          "exercises": [
-            {
-              "id": "3c-atome-ion-ex1",
-              "pages": [
-                "images/3c-atome-ion-ex1-p1.jpg",
-                "images/3c-atome-ion-ex1-p2.jpg",
-                "images/3c-atome-ion-ex1-p3.jpg"
-              ],
-              "pdf": "images/3c-atome-ion-ex1.pdf",
-              "fr": {
-                "title": "Série d'exercices 1 — Les atomes et les ions",
-                "kicker": "3ème collège · Physique-Chimie",
-                "exercises": []
-              },
-              "ar": {
-                "title": "سلسلة تمارين 1 — الذرة والأيونات",
-                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
-                "exercises": []
-              }
-            }
-          ],
-          "quizzes": [
-            {
-              "id": "3c-atome-ion-quiz",
-              "fr": {
-                "title": "Quiz — Atome et ion (50 questions)",
-                "questions": [
-                  {
-                    "q": "Un atome est constitué :",
-                    "options": [
-                      "d'un noyau et d'électrons",
-                      "de neutrons seulement",
-                      "d'ions"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Le noyau se trouve :",
-                    "options": [
-                      "autour de l'atome",
-                      "au centre de l'atome",
-                      "dans le nuage"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "La charge du noyau est :",
-                    "options": [
-                      "négative",
-                      "nulle",
-                      "positive"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge d'un électron est :",
-                    "options": [
-                      "-e",
-                      "+e",
-                      "0"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Le nuage électronique est formé par :",
-                    "options": [
-                      "le noyau",
-                      "les électrons",
-                      "les protons"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "L'atome est électriquement :",
-                    "options": [
-                      "positif",
-                      "négatif",
-                      "neutre"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Structure lacunaire signifie que l'atome est :",
-                    "options": [
-                      "plein",
-                      "surtout vide",
-                      "sans noyau"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Le diamètre d'un atome est de l'ordre de :",
-                    "options": [
-                      "10⁻¹⁰ m",
-                      "10⁻⁵ m",
-                      "1 m"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Le noyau est environ :",
-                    "options": [
-                      "10 fois plus petit",
-                      "100 000 fois plus petit",
-                      "plus grand"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Presque toute la masse de l'atome est dans :",
-                    "options": [
-                      "les électrons",
-                      "le vide",
-                      "le noyau"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Le numéro atomique Z est le nombre :",
-                    "options": [
-                      "de charges positives du noyau",
-                      "de neutrons",
-                      "d'ions"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Z(O) = 8, l'atome d'oxygène a :",
-                    "options": [
-                      "6 électrons",
-                      "8 électrons",
-                      "10 électrons"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Z(Al) = 13, la charge de son noyau est :",
-                    "options": [
-                      "-13e",
-                      "+13e",
-                      "0"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Z(H) = 1, la charge de ses électrons est :",
-                    "options": [
-                      "+e",
-                      "-e",
-                      "0"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Z(Fe) = 26, l'atome de fer a :",
-                    "options": [
-                      "24 électrons",
-                      "26 électrons",
-                      "28 électrons"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Z(Cl) = 17, la charge de ses électrons est :",
-                    "options": [
-                      "-17e",
-                      "+17e",
-                      "-1e"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Z(Cu) = 29, la charge de son noyau est :",
-                    "options": [
-                      "+2e",
-                      "-29e",
-                      "+29e"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge totale d'un atome vaut :",
-                    "options": [
-                      "+Ze",
-                      "-Ze",
-                      "0"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge élémentaire e vaut :",
-                    "options": [
-                      "1,6×10⁻¹⁹ C",
-                      "1,6×10¹⁹ C",
-                      "9,1×10⁻³¹ C"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Charge des électrons de O (Z=8) en coulomb :",
-                    "options": [
-                      "+12,8×10⁻¹⁹ C",
-                      "-12,8×10⁻¹⁹ C",
-                      "-8 C"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Un ion est un atome qui a :",
-                    "options": [
-                      "changé de noyau",
-                      "perdu ou gagné des électrons",
-                      "perdu son noyau"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Un cation est formé quand l'atome :",
-                    "options": [
-                      "perd des électrons",
-                      "gagne des électrons",
-                      "ne change pas"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Un anion est formé quand l'atome :",
-                    "options": [
-                      "perd des électrons",
-                      "gagne des électrons",
-                      "perd son noyau"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "La charge d'un cation est :",
-                    "options": [
-                      "négative",
-                      "nulle",
-                      "positive"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge d'un anion est :",
-                    "options": [
-                      "négative",
-                      "positive",
-                      "nulle"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Quand un atome devient un ion, son noyau :",
-                    "options": [
-                      "change",
-                      "disparaît",
-                      "ne change pas"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Na⁺ est un ion :",
-                    "options": [
-                      "polyatomique négatif",
-                      "monoatomique positif",
-                      "neutre"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "SO₄²⁻ est un ion :",
-                    "options": [
-                      "monoatomique positif",
-                      "polyatomique négatif",
-                      "polyatomique positif"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "NH₄⁺ est un ion :",
-                    "options": [
-                      "polyatomique positif",
-                      "monoatomique négatif",
-                      "neutre"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "OH⁻ est un ion :",
-                    "options": [
-                      "monoatomique positif",
-                      "polyatomique négatif",
-                      "polyatomique positif"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "L'atome Na perd 1 électron, il devient :",
-                    "options": [
-                      "Na⁻",
-                      "Na⁺",
-                      "Na²⁺"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "L'atome Cl gagne 1 électron, il devient :",
-                    "options": [
-                      "Cl⁺",
-                      "Cl²⁻",
-                      "Cl⁻"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "L'atome Al perd 3 électrons, il devient :",
-                    "options": [
-                      "Al³⁺",
-                      "Al³⁻",
-                      "Al⁺"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "L'atome O gagne 2 électrons, il devient :",
-                    "options": [
-                      "O²⁺",
-                      "O²⁻",
-                      "O⁻"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "L'atome Fe perd 2 électrons, il devient :",
-                    "options": [
-                      "Fe²⁻",
-                      "Fe⁺",
-                      "Fe²⁺"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "L'atome Fe perd 3 électrons, il devient :",
-                    "options": [
-                      "Fe³⁺",
-                      "Fe³⁻",
-                      "Fe²⁺"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Pour former Cu²⁺, l'atome Cu a :",
-                    "options": [
-                      "gagné 2 électrons",
-                      "perdu 2 électrons",
-                      "perdu 1 électron"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Pour former S²⁻, l'atome S a :",
-                    "options": [
-                      "perdu 2 électrons",
-                      "gagné 1 électron",
-                      "gagné 2 électrons"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Zn²⁺ (Z=30) possède :",
-                    "options": [
-                      "30 électrons",
-                      "28 électrons",
-                      "32 électrons"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Cl⁻ (Z=17) possède :",
-                    "options": [
-                      "16 électrons",
-                      "17 électrons",
-                      "18 électrons"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Al³⁺ (Z=13) possède :",
-                    "options": [
-                      "10 électrons",
-                      "13 électrons",
-                      "16 électrons"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "O²⁻ (Z=8) possède :",
-                    "options": [
-                      "6 électrons",
-                      "8 électrons",
-                      "10 électrons"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge des électrons de Zn²⁺ est :",
-                    "options": [
-                      "-30e",
-                      "-28e",
-                      "+28e"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "La charge du noyau de Zn²⁺ est :",
-                    "options": [
-                      "+28e",
-                      "+30e",
-                      "+2e"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "La charge de l'ion Zn²⁺ est :",
-                    "options": [
-                      "+2e",
-                      "-2e",
-                      "0"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "La charge de l'ion O²⁻ est :",
-                    "options": [
-                      "+2e",
-                      "0",
-                      "-2e"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Charge de Al³⁺ en coulomb (e = 1,6×10⁻¹⁹ C) :",
-                    "options": [
-                      "+4,8×10⁻¹⁹ C",
-                      "-4,8×10⁻¹⁹ C",
-                      "+3 C"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Ion Fe : charge des électrons -24e, perte de 2 électrons. Z =",
-                    "options": [
-                      "22",
-                      "24",
-                      "26"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Na (Z=11) perd 1 électron : l'ion a",
-                    "options": [
-                      "10 e⁻, charge +e",
-                      "11 e⁻, charge 0",
-                      "12 e⁻, charge -e"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Une solution contenant Na⁺ et Cl⁻ en même nombre est :",
-                    "options": [
-                      "positive",
-                      "neutre",
-                      "négative"
-                    ],
-                    "answer": 1
-                  }
-                ]
-              }
-            }
-          ],
-          "exams": [
-            {
-              "id": "3c-atome-ion-controle1",
-              "kind": "controle",
-              "year": 2026,
-              "pages": [
-                "images/3c-atome-ion-controle1-p1.jpg",
-                "images/3c-atome-ion-controle1-p2.jpg"
-              ],
-              "pdf": "images/3c-atome-ion-controle1.pdf",
-              "correctionPages": [
-                "images/3c-atome-ion-controle1-correction-p1.jpg",
-                "images/3c-atome-ion-controle1-correction-p2.jpg",
-                "images/3c-atome-ion-controle1-correction-p3.jpg"
-              ],
-              "correctionPdf": "images/3c-atome-ion-controle1-correction.pdf",
-              "fr": {
-                "title": "Contrôle 1 — 1er semestre",
-                "corrige": ""
-              },
-              "ar": {
-                "title": "الفرض 1 — الدورة الأولى",
-                "corrige": ""
-              }
-            }
-          ]
-        }
-      },
-      "timetable": {
-        "days": [
-          {
-            "dow": 2,
-            "slots": [
-              {
-                "start": "20:15",
-                "end": "22:00",
-                "subject": "Maths"
-              }
-            ]
-          },
-          {
-            "dow": 4,
-            "slots": [
-              {
-                "start": "20:15",
-                "end": "22:00",
-                "subject": "Physique"
-              }
-            ]
-          },
-          {
-            "dow": 6,
-            "slots": [
-              {
-                "start": "18:00",
-                "end": "20:00",
-                "subject": "Maths"
-              }
-            ]
-          },
-          {
-            "dow": 7,
-            "slots": [
-              {
-                "start": "16:00",
-                "end": "18:00",
-                "subject": "Physique"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    "3cr": {
-      "subjects": {
-        "maths": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        },
-        "physics": {
-          "lessons": [
-            {
-              "id": "3cr-phy-ohm",
-              "fr": {
-                "title": "La loi d'Ohm",
-                "kicker": "3ème année الرائد · Physique · Leçon 1",
-                "blocks": [
-                  {
-                    "t": "p",
-                    "x": "U = R × I"
-                  }
-                ],
-                "summary": [
-                  "U en volts, R en ohms, I en ampères."
-                ]
-              },
-              "ar": {
-                "title": "قانون أوم",
-                "kicker": "الثالثة إعدادي الرائد · فيزياء · الدرس 1",
-                "blocks": [
-                  {
-                    "t": "p",
-                    "x": "U = R × I"
-                  }
-                ],
-                "summary": [
-                  "U بالفولط، R بالأوم، I بالأمبير."
-                ]
-              }
-            },
-            {
-              "id": "3cr-atome-ion",
-              "pages": [
-                "images/3c-atome-ion-p1.jpg",
-                "images/3c-atome-ion-p2.jpg",
-                "images/3c-atome-ion-p3.jpg",
-                "images/3c-atome-ion-p4.jpg"
-              ],
-              "pdf": "images/3c-atome-ion.pdf",
-              "fr": {
-                "title": "L'atome et les ions",
-                "kicker": "3ème collège · Physique-Chimie",
-                "summary": [
-                  "Un atome = un noyau (charge +Z e) et des électrons (charge -Z e).",
-                  "Z, le numéro atomique, est le nombre d'électrons de l'atome.",
-                  "La charge de l'atome est nulle : +Z e - Z e = 0.",
-                  "Un ion est un atome qui a perdu ou gagné des électrons.",
-                  "Perd des électrons → cation (+) : Al³⁺. Gagne des électrons → anion (-) : O²⁻.",
-                  "Charge de l'ion = charge du noyau + charge des électrons de l'ion."
-                ],
-                "blocks": [
-                  {
-                    "t": "p",
-                    "x": "L'atome est constitué d'un noyau (charge positive +Z e) et d'électrons (charge négative -Z e)."
-                  },
-                  {
-                    "t": "p",
-                    "x": "Z est le numéro atomique : c'est le nombre d'électrons de l'atome. Exemples : Z(O) = 8, Z(Al) = 13, Z(H) = 1."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "charge de l'atome : +Z e - Z e = 0"
-                  },
-                  {
-                    "t": "p",
-                    "x": "Un ion est un atome qui a perdu ou gagné des électrons : s'il perd des électrons il devient un cation (+), s'il en gagne il devient un anion (-)."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "charge de l'ion = charge du noyau + charge des électrons de l'ion"
-                  }
-                ]
-              },
-              "ar": {
-                "title": "الذرة والأيونات",
-                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
-                "summary": [
-                  "الذرة = نواة (شحنتها +Z e) وحواليها إلكترونات (شحنتها -Z e).",
-                  "Z هو العدد الذري: عدد الإلكترونات فالذرة.",
-                  "شحنة الذرة صفر: +Z e - Z e = 0.",
-                  "الأيون هو ذرة فقدات ولا ربحات إلكترونات.",
-                  "فقدان الإلكترونات → كاتيون (+): Al³⁺. ربحان الإلكترونات → أنيون (-): O²⁻.",
-                  "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون."
-                ],
-                "blocks": [
-                  {
-                    "t": "p",
-                    "x": "الذرة كتكوّن من نواة (شحنتها موجبة +Z e) وإلكترونات (شحنتها سالبة -Z e)."
-                  },
-                  {
-                    "t": "p",
-                    "x": "Z هو العدد الذري: عدد الإلكترونات فالذرة. أمثلة: Z(O) = 8، Z(Al) = 13، Z(H) = 1."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "شحنة الذرة: +Z e - Z e = 0"
-                  },
-                  {
-                    "t": "p",
-                    "x": "الأيون هو ذرة فقدات ولا ربحات إلكترونات: إلا فقدات كتولّي كاتيون (+)، وإلا ربحات كتولّي أنيون (-)."
-                  },
-                  {
-                    "t": "fx",
-                    "x": "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون"
-                  }
-                ]
-              },
-              "diagram": "images/3c-atome-ion-schema.jpg"
-            }
-          ],
-          "series": [],
-          "exercises": [
-            {
-              "id": "3cr-atome-ion-ex1",
-              "pages": [
-                "images/3c-atome-ion-ex1-p1.jpg",
-                "images/3c-atome-ion-ex1-p2.jpg",
-                "images/3c-atome-ion-ex1-p3.jpg"
-              ],
-              "pdf": "images/3c-atome-ion-ex1.pdf",
-              "fr": {
-                "title": "Série d'exercices 1 — Les atomes et les ions",
-                "kicker": "3ème collège · Physique-Chimie",
-                "exercises": []
-              },
-              "ar": {
-                "title": "سلسلة تمارين 1 — الذرة والأيونات",
-                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
-                "exercises": []
-              }
-            }
-          ],
-          "quizzes": [
-            {
-              "id": "3cr-atome-ion-quiz",
-              "fr": {
-                "title": "Quiz — Atome et ion (50 questions)",
-                "questions": [
-                  {
-                    "q": "Un atome est constitué :",
-                    "options": [
-                      "d'un noyau et d'électrons",
-                      "de neutrons seulement",
-                      "d'ions"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Le noyau se trouve :",
-                    "options": [
-                      "autour de l'atome",
-                      "au centre de l'atome",
-                      "dans le nuage"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "La charge du noyau est :",
-                    "options": [
-                      "négative",
-                      "nulle",
-                      "positive"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge d'un électron est :",
-                    "options": [
-                      "-e",
-                      "+e",
-                      "0"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Le nuage électronique est formé par :",
-                    "options": [
-                      "le noyau",
-                      "les électrons",
-                      "les protons"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "L'atome est électriquement :",
-                    "options": [
-                      "positif",
-                      "négatif",
-                      "neutre"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Structure lacunaire signifie que l'atome est :",
-                    "options": [
-                      "plein",
-                      "surtout vide",
-                      "sans noyau"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Le diamètre d'un atome est de l'ordre de :",
-                    "options": [
-                      "10⁻¹⁰ m",
-                      "10⁻⁵ m",
-                      "1 m"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Le noyau est environ :",
-                    "options": [
-                      "10 fois plus petit",
-                      "100 000 fois plus petit",
-                      "plus grand"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Presque toute la masse de l'atome est dans :",
-                    "options": [
-                      "les électrons",
-                      "le vide",
-                      "le noyau"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Le numéro atomique Z est le nombre :",
-                    "options": [
-                      "de charges positives du noyau",
-                      "de neutrons",
-                      "d'ions"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Z(O) = 8, l'atome d'oxygène a :",
-                    "options": [
-                      "6 électrons",
-                      "8 électrons",
-                      "10 électrons"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Z(Al) = 13, la charge de son noyau est :",
-                    "options": [
-                      "-13e",
-                      "+13e",
-                      "0"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Z(H) = 1, la charge de ses électrons est :",
-                    "options": [
-                      "+e",
-                      "-e",
-                      "0"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Z(Fe) = 26, l'atome de fer a :",
-                    "options": [
-                      "24 électrons",
-                      "26 électrons",
-                      "28 électrons"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Z(Cl) = 17, la charge de ses électrons est :",
-                    "options": [
-                      "-17e",
-                      "+17e",
-                      "-1e"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Z(Cu) = 29, la charge de son noyau est :",
-                    "options": [
-                      "+2e",
-                      "-29e",
-                      "+29e"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge totale d'un atome vaut :",
-                    "options": [
-                      "+Ze",
-                      "-Ze",
-                      "0"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge élémentaire e vaut :",
-                    "options": [
-                      "1,6×10⁻¹⁹ C",
-                      "1,6×10¹⁹ C",
-                      "9,1×10⁻³¹ C"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Charge des électrons de O (Z=8) en coulomb :",
-                    "options": [
-                      "+12,8×10⁻¹⁹ C",
-                      "-12,8×10⁻¹⁹ C",
-                      "-8 C"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Un ion est un atome qui a :",
-                    "options": [
-                      "changé de noyau",
-                      "perdu ou gagné des électrons",
-                      "perdu son noyau"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Un cation est formé quand l'atome :",
-                    "options": [
-                      "perd des électrons",
-                      "gagne des électrons",
-                      "ne change pas"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Un anion est formé quand l'atome :",
-                    "options": [
-                      "perd des électrons",
-                      "gagne des électrons",
-                      "perd son noyau"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "La charge d'un cation est :",
-                    "options": [
-                      "négative",
-                      "nulle",
-                      "positive"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge d'un anion est :",
-                    "options": [
-                      "négative",
-                      "positive",
-                      "nulle"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Quand un atome devient un ion, son noyau :",
-                    "options": [
-                      "change",
-                      "disparaît",
-                      "ne change pas"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Na⁺ est un ion :",
-                    "options": [
-                      "polyatomique négatif",
-                      "monoatomique positif",
-                      "neutre"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "SO₄²⁻ est un ion :",
-                    "options": [
-                      "monoatomique positif",
-                      "polyatomique négatif",
-                      "polyatomique positif"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "NH₄⁺ est un ion :",
-                    "options": [
-                      "polyatomique positif",
-                      "monoatomique négatif",
-                      "neutre"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "OH⁻ est un ion :",
-                    "options": [
-                      "monoatomique positif",
-                      "polyatomique négatif",
-                      "polyatomique positif"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "L'atome Na perd 1 électron, il devient :",
-                    "options": [
-                      "Na⁻",
-                      "Na⁺",
-                      "Na²⁺"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "L'atome Cl gagne 1 électron, il devient :",
-                    "options": [
-                      "Cl⁺",
-                      "Cl²⁻",
-                      "Cl⁻"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "L'atome Al perd 3 électrons, il devient :",
-                    "options": [
-                      "Al³⁺",
-                      "Al³⁻",
-                      "Al⁺"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "L'atome O gagne 2 électrons, il devient :",
-                    "options": [
-                      "O²⁺",
-                      "O²⁻",
-                      "O⁻"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "L'atome Fe perd 2 électrons, il devient :",
-                    "options": [
-                      "Fe²⁻",
-                      "Fe⁺",
-                      "Fe²⁺"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "L'atome Fe perd 3 électrons, il devient :",
-                    "options": [
-                      "Fe³⁺",
-                      "Fe³⁻",
-                      "Fe²⁺"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Pour former Cu²⁺, l'atome Cu a :",
-                    "options": [
-                      "gagné 2 électrons",
-                      "perdu 2 électrons",
-                      "perdu 1 électron"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Pour former S²⁻, l'atome S a :",
-                    "options": [
-                      "perdu 2 électrons",
-                      "gagné 1 électron",
-                      "gagné 2 électrons"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Zn²⁺ (Z=30) possède :",
-                    "options": [
-                      "30 électrons",
-                      "28 électrons",
-                      "32 électrons"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "Cl⁻ (Z=17) possède :",
-                    "options": [
-                      "16 électrons",
-                      "17 électrons",
-                      "18 électrons"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Al³⁺ (Z=13) possède :",
-                    "options": [
-                      "10 électrons",
-                      "13 électrons",
-                      "16 électrons"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "O²⁻ (Z=8) possède :",
-                    "options": [
-                      "6 électrons",
-                      "8 électrons",
-                      "10 électrons"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "La charge des électrons de Zn²⁺ est :",
-                    "options": [
-                      "-30e",
-                      "-28e",
-                      "+28e"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "La charge du noyau de Zn²⁺ est :",
-                    "options": [
-                      "+28e",
-                      "+30e",
-                      "+2e"
-                    ],
-                    "answer": 1
-                  },
-                  {
-                    "q": "La charge de l'ion Zn²⁺ est :",
-                    "options": [
-                      "+2e",
-                      "-2e",
-                      "0"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "La charge de l'ion O²⁻ est :",
-                    "options": [
-                      "+2e",
-                      "0",
-                      "-2e"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Charge de Al³⁺ en coulomb (e = 1,6×10⁻¹⁹ C) :",
-                    "options": [
-                      "+4,8×10⁻¹⁹ C",
-                      "-4,8×10⁻¹⁹ C",
-                      "+3 C"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Ion Fe : charge des électrons -24e, perte de 2 électrons. Z =",
-                    "options": [
-                      "22",
-                      "24",
-                      "26"
-                    ],
-                    "answer": 2
-                  },
-                  {
-                    "q": "Na (Z=11) perd 1 électron : l'ion a",
-                    "options": [
-                      "10 e⁻, charge +e",
-                      "11 e⁻, charge 0",
-                      "12 e⁻, charge -e"
-                    ],
-                    "answer": 0
-                  },
-                  {
-                    "q": "Une solution contenant Na⁺ et Cl⁻ en même nombre est :",
-                    "options": [
-                      "positive",
-                      "neutre",
-                      "négative"
-                    ],
-                    "answer": 1
-                  }
-                ]
-              }
-            }
-          ],
-          "exams": [
-            {
-              "id": "3cr-atome-ion-controle1",
-              "kind": "controle",
-              "year": 2026,
-              "pages": [
-                "images/3c-atome-ion-controle1-p1.jpg",
-                "images/3c-atome-ion-controle1-p2.jpg"
-              ],
-              "pdf": "images/3c-atome-ion-controle1.pdf",
-              "correctionPages": [
-                "images/3c-atome-ion-controle1-correction-p1.jpg",
-                "images/3c-atome-ion-controle1-correction-p2.jpg",
-                "images/3c-atome-ion-controle1-correction-p3.jpg"
-              ],
-              "correctionPdf": "images/3c-atome-ion-controle1-correction.pdf",
-              "fr": {
-                "title": "Contrôle 1 — 1er semestre",
-                "corrige": ""
-              },
-              "ar": {
-                "title": "الفرض 1 — الدورة الأولى",
-                "corrige": ""
-              }
-            }
-          ],
-          "timetable": {
-            "days": [
-              {
-                "dow": 2,
-                "slots": [
-                  {
-                    "start": "16:00",
-                    "end": "18:00",
-                    "subject": "Physique",
-                    "group": "3AC-R",
-                    "room": "Labo"
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      }
-    },
-    "1c": {
-      "subjects": {
-        "maths": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": [
-            {
-              "id": "1c-2025-local",
-              "year": "2025",
-              "session": "",
-              "pages": [
-                "images/1c-2025-p1.jpg"
-              ],
-              "fr": {
-                "title": "Examen 2025",
-                "corrige": "Corrigé 2025."
-              },
-              "ar": {
-                "title": "امتحان 2025",
-                "corrige": "تصحيح 2025."
-              },
-              "kind": "controle"
-            }
-          ]
-        },
-        "physics": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        }
-      },
-      "timetable": {
-        "days": [
-          {
-            "dow": 1,
-            "slots": [
-              {
-                "start": "20:00",
-                "end": "21:30",
-                "subject": "Maths"
-              }
-            ]
-          },
-          {
-            "dow": 3,
-            "slots": [
-              {
-                "start": "19:00",
-                "end": "20:30",
-                "subject": "Physique"
-              }
-            ]
-          },
-          {
-            "dow": 5,
-            "slots": [
-              {
-                "start": "19:00",
-                "end": "21:00",
-                "subject": "Maths"
-              }
-            ]
-          },
-          {
-            "dow": 6,
-            "slots": [
-              {
-                "start": "14:30",
-                "end": "16:00",
-                "subject": "Physique"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    "1cr": {
-      "subjects": {
-        "maths": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        },
-        "physics": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        }
-      }
-    },
-    "2c": {
-      "subjects": {
-        "maths": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        },
-        "physics": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        }
-      },
-      "timetable": {
-        "days": [
-          {
-            "dow": 1,
-            "slots": [
-              {
-                "start": "20:00",
-                "end": "21:30",
-                "subject": "Maths"
-              }
-            ]
-          },
-          {
-            "dow": 3,
-            "slots": [
-              {
-                "start": "19:00",
-                "end": "20:30",
-                "subject": "Physique"
-              }
-            ]
-          },
-          {
-            "dow": 5,
-            "slots": [
-              {
-                "start": "19:00",
-                "end": "21:00",
-                "subject": "Maths"
-              }
-            ]
-          },
-          {
-            "dow": 6,
-            "slots": [
-              {
-                "start": "14:30",
-                "end": "16:00",
-                "subject": "Physique"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    "2cr": {
-      "subjects": {
-        "maths": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        },
-        "physics": {
-          "lessons": [],
-          "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": []
-        }
-      }
-    }
-  }
+ "version": 15,
+ "updated_at": "2026-12-22T17:04:34Z",
+ "levels": {
+ "tc": {
+ "subjects": {
+ "maths": {
+ "lessons": [
+ {
+ "id": "tc-sets",
+ "cover": "images/tc-sets.jpg",
+ "diagram": "images/tc-sets-diagram.png",
+ "video": "https://www.facebook.com/ProfHamzaYoussoufia",
+ "fr": {
+ "title": "Les ensembles",
+ "kicker": "Tronc commun · Leçon 1",
+ "blocks": [
+ {
+ "t": "p",
+ "x": "Un ensemble est une collection d'objets appelés éléments."
+ },
+ {
+ "t": "fx",
+ "x": "x ∈ A · x ∉ A · A ⊂ B"
+ }
+ ],
+ "summary": [
+ "Un ensemble s'écrit entre accolades { }.",
+ "ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ."
+ ]
+ },
+ "ar": {
+ "title": "المجموعات",
+ "kicker": "الجذع المشترك · الدرس 1",
+ "blocks": [
+ {
+ "t": "p",
+ "x": "المجموعة هي تجميعة ديال أشياء."
+ },
+ {
+ "t": "fx",
+ "x": "x ∈ A · x ∉ A · A ⊂ B"
+ }
+ ],
+ "summary": [
+ "المجموعة كتكتب بين قوسين { }."
+ ]
+ }
+ }
+ ],
+ "series": [
+ {
+ "id": "tc-sets-s1",
+ "fr": {
+ "title": "Série 1 — Les ensembles",
+ "exercises": [
+ {
+ "q": "Soit A = {1, 3, 5, 7} et B = {3, 5}. A-t-on B ⊂ A ?",
+ "a": "Oui : 3 ∈ A et 5 ∈ A."
+ }
+ ]
+ },
+ "ar": {
+ "title": "السلسلة 1 — المجموعات",
+ "exercises": [
+ {
+ "q": "خدينا A = {1,3,5,7} و B = {3,5}. واش B ⊂ A؟",
+ "a": "إيه، حيت 3 و 5 كاينين ف A."
+ }
+ ]
+ }
+ }
+ ],
+ "exercises": [],
+ "quizzes": [
+ {
+ "id": "tc-sets-q1",
+ "fr": {
+ "title": "Quiz — Les ensembles",
+ "questions": [
+ {
+ "q": "Combien vaut 2 + 2 ?",
+ "options": [
+ "3",
+ "4",
+ "5"
+ ],
+ "answer": 1,
+ "why": "2 + 2 = 4."
+ }
+ ]
+ },
+ "ar": {
+ "title": "كويز — المجموعات",
+ "questions": [
+ {
+ "q": "شحال كيدير 2 + 2؟",
+ "options": [
+ "3",
+ "4",
+ "5"
+ ],
+ "answer": 1,
+ "why": "2 + 2 = 4."
+ }
+ ]
+ }
+ }
+ ],
+ "exams": []
+ },
+ "physics": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ }
+ },
+ "timetable": {
+ "days": [
+ {
+ "dow": 2,
+ "slots": [
+ {
+ "start": "19:00",
+ "end": "20:30",
+ "subject": "Maths"
+ }
+ ]
+ },
+ {
+ "dow": 4,
+ "slots": [
+ {
+ "start": "19:00",
+ "end": "20:30",
+ "subject": "Physique"
+ }
+ ]
+ },
+ {
+ "dow": 6,
+ "slots": [
+ {
+ "start": "16:00",
+ "end": "18:00",
+ "subject": "Maths"
+ }
+ ]
+ },
+ {
+ "dow": 7,
+ "slots": [
+ {
+ "start": "18:00",
+ "end": "20:00",
+ "subject": "Physique"
+ }
+ ]
+ }
+ ]
+ }
+ },
+ "3c": {
+ "subjects": {
+ "maths": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": [
+ {
+ "id": "3c-controle-1",
+ "kind": "controle",
+ "year": "2025",
+ "session": "1er semestre",
+ "pages": [
+ "images/3c-controle-1-p1.jpg"
+ ],
+ "fr": {
+ "title": "Contrôle 1 — 1er semestre",
+ "corrige": "Exercice 1 : …"
+ },
+ "ar": {
+ "title": "الفرض 1 — الدورة الأولى",
+ "corrige": "التمرين 1: …"
+ }
+ },
+ {
+ "id": "3c-2025-local",
+ "kind": "local",
+ "year": "2025",
+ "session": "Session normale",
+ "pages": [
+ "images/3c-2025-local-p1.jpg",
+ "images/3c-2025-local-p2.jpg",
+ "images/3c-2025-local-p3.jpg"
+ ],
+ "pdf": "images/3c-2025-local.pdf",
+ "fr": {
+ "title": "Examen local 2025 — Youssoufia",
+ "corrige": "Exercice 1 : a = 3 et b = -2."
+ },
+ "ar": {
+ "title": "امتحان محلي 2025 — اليوسفية",
+ "corrige": "التمرين 1: a = 3 و b = -2."
+ }
+ },
+ {
+ "id": "3c-2024-regional",
+ "kind": "regional",
+ "year": "2024",
+ "session": "Session normale",
+ "pages": [
+ "images/3c-2024-regional-p1.jpg",
+ "images/3c-2024-regional-p2.jpg"
+ ],
+ "pdf": "images/3c-2024-regional.pdf",
+ "fr": {
+ "title": "Examen régional 2024 — Marrakech-Safi",
+ "corrige": "Corrigé régional 2024."
+ },
+ "ar": {
+ "title": "امتحان جهوي 2024 — مراكش آسفي",
+ "corrige": "تصحيح جهوي 2024."
+ }
+ }
+ ]
+ },
+ "physics": {
+ "lessons": [
+ {
+ "id": "3c-atome-ion",
+ "pages": [
+ "images/3c-atome-ion-p1.jpg",
+ "images/3c-atome-ion-p2.jpg",
+ "images/3c-atome-ion-p3.jpg",
+ "images/3c-atome-ion-p4.jpg"
+ ],
+ "pdf": "images/3c-atome-ion.pdf",
+ "fr": {
+ "title": "L'atome et les ions",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+ "Un atome = un noyau (charge +Z e) et des électrons (charge -Z e).",
+ "Z, le numéro atomique, est le nombre d'électrons de l'atome.",
+ "La charge de l'atome est nulle : +Z e - Z e = 0.",
+ "Un ion est un atome qui a perdu ou gagné des électrons.",
+ "Perd des électrons → cation (+) : Al³⁺. Gagne des électrons → anion (-) : O²⁻.",
+ "Charge de l'ion = charge du noyau + charge des électrons de l'ion."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "L'atome est constitué d'un noyau (charge positive +Z e) et d'électrons (charge négative -Z e)."
+ },
+ {
+ "t": "p",
+ "x": "Z est le numéro atomique : c'est le nombre d'électrons de l'atome. Exemples : Z(O) = 8, Z(Al) = 13, Z(H) = 1."
+ },
+ {
+ "t": "fx",
+ "x": "charge de l'atome : +Z e - Z e = 0"
+ },
+ {
+ "t": "p",
+ "x": "Un ion est un atome qui a perdu ou gagné des électrons : s'il perd des électrons il devient un cation (+), s'il en gagne il devient un anion (-)."
+ },
+ {
+ "t": "fx",
+ "x": "charge de l'ion = charge du noyau + charge des électrons de l'ion"
+ }
+ ]
+ },
+ "ar": {
+ "title": "الذرة والأيونات",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+ "الذرة = نواة (شحنتها +Z e) وحواليها إلكترونات (شحنتها -Z e).",
+ "Z هو العدد الذري: عدد الإلكترونات فالذرة.",
+ "شحنة الذرة صفر: +Z e - Z e = 0.",
+ "الأيون هو ذرة فقدات ولا ربحات إلكترونات.",
+ "فقدان الإلكترونات → كاتيون (+): Al³⁺. ربحان الإلكترونات → أنيون (-): O²⁻.",
+ "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "الذرة كتكوّن من نواة (شحنتها موجبة +Z e) وإلكترونات (شحنتها سالبة -Z e)."
+ },
+ {
+ "t": "p",
+ "x": "Z هو العدد الذري: عدد الإلكترونات فالذرة. أمثلة: Z(O) = 8، Z(Al) = 13، Z(H) = 1."
+ },
+ {
+ "t": "fx",
+ "x": "شحنة الذرة: +Z e - Z e = 0"
+ },
+ {
+ "t": "p",
+ "x": "الأيون هو ذرة فقدات ولا ربحات إلكترونات: إلا فقدات كتولّي كاتيون (+)، وإلا ربحات كتولّي أنيون (-)."
+ },
+ {
+ "t": "fx",
+ "x": "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون"
+ }
+ ]
+ },
+ "diagram": "images/3c-atome-ion-schema.jpg"
+ }
+ ],
+ "series": [],
+ "exercises": [
+ {
+ "id": "3c-atome-ion-ex1",
+ "pages": [
+ "images/3c-atome-ion-ex1-p1.jpg",
+ "images/3c-atome-ion-ex1-p2.jpg",
+ "images/3c-atome-ion-ex1-p3.jpg"
+ ],
+ "pdf": "images/3c-atome-ion-ex1.pdf",
+ "fr": {
+ "title": "Série d'exercices 1 — Les atomes et les ions",
+ "kicker": "3ème collège · Physique-Chimie",
+ "exercises": []
+ },
+ "ar": {
+ "title": "سلسلة تمارين 1 — الذرة والأيونات",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "exercises": []
+ }
+ }
+ ],
+ "quizzes": [
+ {
+ "id": "3c-atome-ion-quiz",
+ "fr": {
+ "title": "Quiz — Atome et ion (50 questions)",
+ "questions": [
+ {
+ "q": "Un atome est constitué :",
+ "options": [
+ "d'un noyau et d'électrons",
+ "de neutrons seulement",
+ "d'ions"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Le noyau se trouve :",
+ "options": [
+ "autour de l'atome",
+ "au centre de l'atome",
+ "dans le nuage"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "La charge du noyau est :",
+ "options": [
+ "négative",
+ "nulle",
+ "positive"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge d'un électron est :",
+ "options": [
+ "-e",
+ "+e",
+ "0"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Le nuage électronique est formé par :",
+ "options": [
+ "le noyau",
+ "les électrons",
+ "les protons"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "L'atome est électriquement :",
+ "options": [
+ "positif",
+ "négatif",
+ "neutre"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Structure lacunaire signifie que l'atome est :",
+ "options": [
+ "plein",
+ "surtout vide",
+ "sans noyau"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Le diamètre d'un atome est de l'ordre de :",
+ "options": [
+ "10⁻¹⁰ m",
+ "10⁻⁵ m",
+ "1 m"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Le noyau est environ :",
+ "options": [
+ "10 fois plus petit",
+ "100 000 fois plus petit",
+ "plus grand"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Presque toute la masse de l'atome est dans :",
+ "options": [
+ "les électrons",
+ "le vide",
+ "le noyau"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Le numéro atomique Z est le nombre :",
+ "options": [
+ "de charges positives du noyau",
+ "de neutrons",
+ "d'ions"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Z(O) = 8, l'atome d'oxygène a :",
+ "options": [
+ "6 électrons",
+ "8 électrons",
+ "10 électrons"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Z(Al) = 13, la charge de son noyau est :",
+ "options": [
+ "-13e",
+ "+13e",
+ "0"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Z(H) = 1, la charge de ses électrons est :",
+ "options": [
+ "+e",
+ "-e",
+ "0"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Z(Fe) = 26, l'atome de fer a :",
+ "options": [
+ "24 électrons",
+ "26 électrons",
+ "28 électrons"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Z(Cl) = 17, la charge de ses électrons est :",
+ "options": [
+ "-17e",
+ "+17e",
+ "-1e"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Z(Cu) = 29, la charge de son noyau est :",
+ "options": [
+ "+2e",
+ "-29e",
+ "+29e"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge totale d'un atome vaut :",
+ "options": [
+ "+Ze",
+ "-Ze",
+ "0"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge élémentaire e vaut :",
+ "options": [
+ "1,6×10⁻¹⁹ C",
+ "1,6×10¹⁹ C",
+ "9,1×10⁻³¹ C"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Charge des électrons de O (Z=8) en coulomb :",
+ "options": [
+ "+12,8×10⁻¹⁹ C",
+ "-12,8×10⁻¹⁹ C",
+ "-8 C"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Un ion est un atome qui a :",
+ "options": [
+ "changé de noyau",
+ "perdu ou gagné des électrons",
+ "perdu son noyau"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Un cation est formé quand l'atome :",
+ "options": [
+ "perd des électrons",
+ "gagne des électrons",
+ "ne change pas"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Un anion est formé quand l'atome :",
+ "options": [
+ "perd des électrons",
+ "gagne des électrons",
+ "perd son noyau"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "La charge d'un cation est :",
+ "options": [
+ "négative",
+ "nulle",
+ "positive"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge d'un anion est :",
+ "options": [
+ "négative",
+ "positive",
+ "nulle"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Quand un atome devient un ion, son noyau :",
+ "options": [
+ "change",
+ "disparaît",
+ "ne change pas"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Na⁺ est un ion :",
+ "options": [
+ "polyatomique négatif",
+ "monoatomique positif",
+ "neutre"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "SO₄²⁻ est un ion :",
+ "options": [
+ "monoatomique positif",
+ "polyatomique négatif",
+ "polyatomique positif"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "NH₄⁺ est un ion :",
+ "options": [
+ "polyatomique positif",
+ "monoatomique négatif",
+ "neutre"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "OH⁻ est un ion :",
+ "options": [
+ "monoatomique positif",
+ "polyatomique négatif",
+ "polyatomique positif"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "L'atome Na perd 1 électron, il devient :",
+ "options": [
+ "Na⁻",
+ "Na⁺",
+ "Na²⁺"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "L'atome Cl gagne 1 électron, il devient :",
+ "options": [
+ "Cl⁺",
+ "Cl²⁻",
+ "Cl⁻"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "L'atome Al perd 3 électrons, il devient :",
+ "options": [
+ "Al³⁺",
+ "Al³⁻",
+ "Al⁺"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "L'atome O gagne 2 électrons, il devient :",
+ "options": [
+ "O²⁺",
+ "O²⁻",
+ "O⁻"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "L'atome Fe perd 2 électrons, il devient :",
+ "options": [
+ "Fe²⁻",
+ "Fe⁺",
+ "Fe²⁺"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "L'atome Fe perd 3 électrons, il devient :",
+ "options": [
+ "Fe³⁺",
+ "Fe³⁻",
+ "Fe²⁺"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Pour former Cu²⁺, l'atome Cu a :",
+ "options": [
+ "gagné 2 électrons",
+ "perdu 2 électrons",
+ "perdu 1 électron"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Pour former S²⁻, l'atome S a :",
+ "options": [
+ "perdu 2 électrons",
+ "gagné 1 électron",
+ "gagné 2 électrons"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Zn²⁺ (Z=30) possède :",
+ "options": [
+ "30 électrons",
+ "28 électrons",
+ "32 électrons"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Cl⁻ (Z=17) possède :",
+ "options": [
+ "16 électrons",
+ "17 électrons",
+ "18 électrons"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Al³⁺ (Z=13) possède :",
+ "options": [
+ "10 électrons",
+ "13 électrons",
+ "16 électrons"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "O²⁻ (Z=8) possède :",
+ "options": [
+ "6 électrons",
+ "8 électrons",
+ "10 électrons"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge des électrons de Zn²⁺ est :",
+ "options": [
+ "-30e",
+ "-28e",
+ "+28e"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "La charge du noyau de Zn²⁺ est :",
+ "options": [
+ "+28e",
+ "+30e",
+ "+2e"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "La charge de l'ion Zn²⁺ est :",
+ "options": [
+ "+2e",
+ "-2e",
+ "0"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "La charge de l'ion O²⁻ est :",
+ "options": [
+ "+2e",
+ "0",
+ "-2e"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Charge de Al³⁺ en coulomb (e = 1,6×10⁻¹⁹ C) :",
+ "options": [
+ "+4,8×10⁻¹⁹ C",
+ "-4,8×10⁻¹⁹ C",
+ "+3 C"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Ion Fe : charge des électrons -24e, perte de 2 électrons. Z =",
+ "options": [
+ "22",
+ "24",
+ "26"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Na (Z=11) perd 1 électron : l'ion a",
+ "options": [
+ "10 e⁻, charge +e",
+ "11 e⁻, charge 0",
+ "12 e⁻, charge -e"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Une solution contenant Na⁺ et Cl⁻ en même nombre est :",
+ "options": [
+ "positive",
+ "neutre",
+ "négative"
+ ],
+ "answer": 1
+ }
+ ]
+ }
+ },
+ {
+ "id": "3c-oxydation-quiz",
+ "fr": {
+ "title": "Quiz — Oxydation des métaux dans l'air",
+ "questions": [
+ {
+ "q": "L'oxydation d'un métal est sa réaction avec :",
+ "options": [
+ "l'eau seulement",
+ "le dioxygène de l'air",
+ "le diazote"
+ ],
+ "answer": 1,
+ "why": "L'oxydation est la réaction d'un métal avec le dioxygène de l'air."
+ },
+ {
+ "q": "Le dioxygène est noté :",
+ "options": [
+ "O2",
+ "O",
+ "CO2"
+ ],
+ "answer": 0,
+ "why": "Le dioxygène est la molécule O2."
+ },
+ {
+ "q": "Le dioxygène représente environ dans l'air :",
+ "options": [
+ "la moitié",
+ "1/5 de l'air",
+ "tout l'air"
+ ],
+ "answer": 1,
+ "why": "L'air contient environ 1/5 de dioxygène."
+ },
+ {
+ "q": "L'air humide est un air qui contient :",
+ "options": [
+ "du dioxyde de carbone",
+ "du sel",
+ "vapeur d'eau"
+ ],
+ "answer": 2,
+ "why": "L'air humide contient de la vapeur d'eau."
+ },
+ {
+ "q": "La corrosion est :",
+ "options": [
+ "avec flamme",
+ "fusion",
+ "attaque lente, air humide"
+ ],
+ "answer": 2,
+ "why": "La corrosion est une attaque lente du métal par l'air humide."
+ },
+ {
+ "q": "Un oxyde est :",
+ "options": [
+ "métal + oxygène",
+ "un métal pur",
+ "un gaz"
+ ],
+ "answer": 0,
+ "why": "Un oxyde est le produit de la réaction d'un métal avec l'oxygène."
+ },
+ {
+ "q": "Une couche poreuse :",
+ "options": [
+ "est toujours verte",
+ "l'air et l'eau passent",
+ "bloque air et eau"
+ ],
+ "answer": 1,
+ "why": "Une couche poreuse laisse passer l'air et l'eau."
+ },
+ {
+ "q": "Une couche imperméable :",
+ "options": [
+ "bloque air et eau",
+ "est pleine de trous",
+ "laisse passer l'eau"
+ ],
+ "answer": 0,
+ "why": "Une couche imperméable empêche l'air et l'eau de passer."
+ },
+ {
+ "q": "Dans une équation-bilan, à gauche on écrit :",
+ "options": [
+ "les réactifs",
+ "rien",
+ "les produits"
+ ],
+ "answer": 0,
+ "why": "À gauche on écrit les réactifs, à droite les produits."
+ },
+ {
+ "q": "La flèche → dans une équation veut dire :",
+ "options": [
+ "égal à zéro",
+ "donne",
+ "plus petit que"
+ ],
+ "answer": 1,
+ "why": "La flèche se lit « donne »."
+ },
+ {
+ "q": "La rouille se forme sur :",
+ "options": [
+ "l'aluminium",
+ "le fer",
+ "le cuivre"
+ ],
+ "answer": 1,
+ "why": "La rouille est l'oxyde du fer."
+ },
+ {
+ "q": "La couleur de la rouille est :",
+ "options": [
+ "brun-rouge",
+ "verte",
+ "blanche"
+ ],
+ "answer": 0,
+ "why": "La rouille est brun-rouge."
+ },
+ {
+ "q": "La formule simplifiée de la rouille est :",
+ "options": [
+ "Fe3O4",
+ "FeO",
+ "Fe2O3"
+ ],
+ "answer": 2,
+ "why": "La rouille est l'oxyde de fer Fe2O3."
+ },
+ {
+ "q": "Pour rouiller, le fer a besoin de :",
+ "options": [
+ "eau seulement",
+ "dioxygène seulement",
+ "dioxygène et eau"
+ ],
+ "answer": 2,
+ "why": "Il faut à la fois le dioxygène et l'eau."
+ },
+ {
+ "q": "Un clou dans l'air sec (sans eau) :",
+ "options": [
+ "devient vert",
+ "rouille vite",
+ "ne rouille pas"
+ ],
+ "answer": 2,
+ "why": "Sans eau, le fer ne rouille pas."
+ },
+ {
+ "q": "Un clou dans l'eau bouillie couverte d'huile :",
+ "options": [
+ "rouille",
+ "ne rouille pas",
+ "fond"
+ ],
+ "answer": 1,
+ "why": "L'eau bouillie n'a plus de dioxygène dissous : le fer ne rouille pas."
+ },
+ {
+ "q": "L'eau salée, pour la rouille :",
+ "options": [
+ "l'accélère",
+ "l'empêche",
+ "ne change rien"
+ ],
+ "answer": 0,
+ "why": "Le sel accélère la rouille."
+ },
+ {
+ "q": "La rouille est une couche :",
+ "options": [
+ "imperméable",
+ "poreuse",
+ "protectrice"
+ ],
+ "answer": 1,
+ "why": "La rouille est une couche poreuse."
+ },
+ {
+ "q": "À cause de la rouille poreuse, le fer :",
+ "options": [
+ "devient inox",
+ "est protégé",
+ "se corrode en profondeur"
+ ],
+ "answer": 2,
+ "why": "L'air et l'eau traversent la rouille, le fer se corrode en profondeur."
+ },
+ {
+ "q": "La laine de fer brûlée dans O2 donne :",
+ "options": [
+ "la rouille Fe2O3",
+ "l'alumine",
+ "oxyde magnétique Fe3O4"
+ ],
+ "answer": 2,
+ "why": "La combustion du fer dans O2 donne l'oxyde magnétique Fe3O4."
+ },
+ {
+ "q": "L'aluminium à l'air se couvre :",
+ "options": [
+ "de vert-de-gris",
+ "de rouille",
+ "d'alumine"
+ ],
+ "answer": 2,
+ "why": "L'aluminium se recouvre d'une couche d'alumine."
+ },
+ {
+ "q": "La formule de l'alumine est :",
+ "options": [
+ "Al2O3",
+ "Al3O2",
+ "AlO"
+ ],
+ "answer": 0,
+ "why": "L'alumine est Al2O3."
+ },
+ {
+ "q": "La couche d'alumine est :",
+ "options": [
+ "poreuse",
+ "imperméable, protège",
+ "brun-rouge"
+ ],
+ "answer": 1,
+ "why": "L'alumine est imperméable et protège le métal."
+ },
+ {
+ "q": "Une casserole aluminium dure longtemps car :",
+ "options": [
+ "pas de réaction",
+ "elle est peinte",
+ "l'alumine protège"
+ ],
+ "answer": 2,
+ "why": "La couche d'alumine protège l'aluminium."
+ },
+ {
+ "q": "Le cuivre à l'air humide se couvre :",
+ "options": [
+ "de rouille",
+ "d'alumine",
+ "couche verte (vert-de-gris)"
+ ],
+ "answer": 2,
+ "why": "Le cuivre se couvre de vert-de-gris à l'air humide."
+ },
+ {
+ "q": "Le vert-de-gris protège :",
+ "options": [
+ "le cuivre",
+ "le zinc",
+ "le fer"
+ ],
+ "answer": 0,
+ "why": "Le vert-de-gris protège le cuivre."
+ },
+ {
+ "q": "Le cuivre chauffé dans l'air devient :",
+ "options": [
+ "vert",
+ "blanc",
+ "noir, oxyde CuO"
+ ],
+ "answer": 2,
+ "why": "Le cuivre chauffé donne l'oxyde noir CuO."
+ },
+ {
+ "q": "La formule de l'oxyde de cuivre II noir est :",
+ "options": [
+ "Cu2O",
+ "CuO",
+ "CuO2"
+ ],
+ "answer": 1,
+ "why": "L'oxyde de cuivre II est CuO."
+ },
+ {
+ "q": "La poudre de zinc chauffée donne :",
+ "options": [
+ "une fumée blanche, ZnO",
+ "de la rouille",
+ "un gaz vert"
+ ],
+ "answer": 0,
+ "why": "Le zinc chauffé donne une fumée blanche de ZnO."
+ },
+ {
+ "q": "La formule de l'oxyde de zinc est :",
+ "options": [
+ "Zn2O",
+ "ZnO2",
+ "ZnO"
+ ],
+ "answer": 2,
+ "why": "L'oxyde de zinc est ZnO."
+ },
+ {
+ "q": "Équation de la rouille équilibrée :",
+ "options": [
+ "4Fe + 3O2 → 2Fe2O3",
+ "2Fe + O2 → Fe2O3",
+ "Fe + O2 → Fe2O3"
+ ],
+ "answer": 0,
+ "why": "Il faut 4 Fe et 3 O2 pour donner 2 Fe2O3."
+ },
+ {
+ "q": "Dans 4Fe + 3O2 → 2Fe2O3, les atomes de fer :",
+ "options": [
+ "4 et 2",
+ "4 et 4",
+ "3 et 3"
+ ],
+ "answer": 1,
+ "why": "4 atomes de fer à gauche et 4 à droite."
+ },
+ {
+ "q": "Équation de l'alumine équilibrée :",
+ "options": [
+ "Al + O2 → Al2O3",
+ "2Al + 3O2 → Al2O3",
+ "4Al + 3O2 → 2Al2O3"
+ ],
+ "answer": 2,
+ "why": "4Al + 3O2 → 2Al2O3 conserve les atomes."
+ },
+ {
+ "q": "Équation du cuivre chauffé :",
+ "options": [
+ "Cu + O2 → CuO",
+ "Cu + 2O2 → CuO",
+ "2Cu + O2 → 2CuO"
+ ],
+ "answer": 2,
+ "why": "2Cu + O2 → 2CuO."
+ },
+ {
+ "q": "Équation du zinc chauffé :",
+ "options": [
+ "Zn + O2 → ZnO",
+ "Zn + 2O2 → ZnO",
+ "2Zn + O2 → 2ZnO"
+ ],
+ "answer": 2,
+ "why": "2Zn + O2 → 2ZnO."
+ },
+ {
+ "q": "Équation de la laine de fer brûlée :",
+ "options": [
+ "Fe + O2 → Fe3O4",
+ "3Fe + 2O2 → Fe3O4",
+ "4Fe + 3O2 → Fe3O4"
+ ],
+ "answer": 1,
+ "why": "3Fe + 2O2 → Fe3O4."
+ },
+ {
+ "q": "Dans 2Zn + O2 → 2ZnO, les atomes d'oxygène :",
+ "options": [
+ "2 et 2",
+ "1 et 2",
+ "2 et 1"
+ ],
+ "answer": 0,
+ "why": "2 atomes d'oxygène à gauche et 2 à droite."
+ },
+ {
+ "q": "Les coefficients devant les formules servent à :",
+ "options": [
+ "faire joli",
+ "conserver les atomes",
+ "changer formules"
+ ],
+ "answer": 1,
+ "why": "Ils servent à équilibrer pour conserver les atomes."
+ },
+ {
+ "q": "Dans une réaction chimique, les atomes :",
+ "options": [
+ "sont créés",
+ "disparaissent",
+ "sont conservés"
+ ],
+ "answer": 2,
+ "why": "Les atomes sont conservés."
+ },
+ {
+ "q": "Le symbole chimique du fer est :",
+ "options": [
+ "Fer",
+ "Fe",
+ "F"
+ ],
+ "answer": 1,
+ "why": "Le symbole du fer est Fe."
+ },
+ {
+ "q": "Pour protéger le fer, il faut éviter le contact avec :",
+ "options": [
+ "la lumière",
+ "le froid",
+ "l'air humide"
+ ],
+ "answer": 2,
+ "why": "C'est l'air humide qui fait rouiller le fer."
+ },
+ {
+ "q": "La peinture protège le fer car elle :",
+ "options": [
+ "plus lourd",
+ "isole de l'air humide",
+ "devient inox"
+ ],
+ "answer": 1,
+ "why": "La peinture isole le fer de l'air humide."
+ },
+ {
+ "q": "La galvanisation consiste à recouvrir le fer :",
+ "options": [
+ "de peinture",
+ "d'une couche de zinc",
+ "de plastique"
+ ],
+ "answer": 1,
+ "why": "La galvanisation recouvre le fer d'une couche de zinc."
+ },
+ {
+ "q": "Un alliage est :",
+ "options": [
+ "un métal pur",
+ "métaux fondus ensemble",
+ "un oxyde"
+ ],
+ "answer": 1,
+ "why": "Un alliage est un mélange de métaux fondus ensemble."
+ },
+ {
+ "q": "L'acier est un alliage de :",
+ "options": [
+ "fer et carbone",
+ "aluminium et fer",
+ "cuivre et zinc"
+ ],
+ "answer": 0,
+ "why": "L'acier est du fer avec un peu de carbone."
+ },
+ {
+ "q": "L'inox est :",
+ "options": [
+ "un acier qui ne rouille pas",
+ "une peinture",
+ "un plastique"
+ ],
+ "answer": 0,
+ "why": "L'inox est un acier qui ne rouille pas."
+ },
+ {
+ "q": "On brûle 5,6 g de fer avec 2,1 g de O2. Masse de Fe3O4 :",
+ "options": [
+ "7,7 g",
+ "3,5 g",
+ "11,2 g"
+ ],
+ "answer": 0,
+ "why": "5,6 + 2,1 = 7,7 g : la masse se conserve."
+ },
+ {
+ "q": "8,4 g de fer + 3,2 g de dioxygène donnent :",
+ "options": [
+ "11,6 g d'oxyde",
+ "5,2 g d'oxyde",
+ "8,4 g d'oxyde"
+ ],
+ "answer": 0,
+ "why": "8,4 + 3,2 = 11,6 g d'oxyde."
+ },
+ {
+ "q": "Un portail en fer près de la mer rouille plus vite car :",
+ "options": [
+ "l'air est salé et humide",
+ "le soleil brille",
+ "il fait froid"
+ ],
+ "answer": 0,
+ "why": "Le sel et l'humidité accélèrent la rouille."
+ },
+ {
+ "q": "Lequel de ces objets rouille ?",
+ "options": [
+ "clou en fer dehors",
+ "tuyau en cuivre",
+ "casserole aluminium"
+ ],
+ "answer": 0,
+ "why": "Seul le fer rouille : le cuivre et l'aluminium forment une couche protectrice."
+ }
+ ]
+ },
+ "ar": {
+ "title": "كويز — أكسدة المعادن في الهواء",
+ "questions": [
+ {
+ "q": "أكسدة معدن هي تفاعلو مع :",
+ "options": [
+ "الماء فقط",
+ "ثنائي الأوكسجين ديال الهواء",
+ "الآزوت"
+ ],
+ "answer": 1,
+ "why": "الأكسدة هي تفاعل المعدن مع ثنائي الأوكسجين ديال الهواء."
+ },
+ {
+ "q": "ثنائي الأوكسجين كيتكتب :",
+ "options": [
+ "O2",
+ "O",
+ "CO2"
+ ],
+ "answer": 0,
+ "why": "ثنائي الأوكسجين هو الجزيء O2."
+ },
+ {
+ "q": "ثنائي الأوكسجين كيمثل تقريبا فـالهواء :",
+ "options": [
+ "النص",
+ "1/5 ديال الهواء",
+ "كل الهواء"
+ ],
+ "answer": 1,
+ "why": "الهواء فيه تقريبا 1/5 ديال ثنائي الأوكسجين."
+ },
+ {
+ "q": "الهواء الرطب هو هواء فيه :",
+ "options": [
+ "ثنائي أوكسيد الكاربون",
+ "الملح",
+ "بخار الماء"
+ ],
+ "answer": 2,
+ "why": "الهواء الرطب فيه بخار الماء."
+ },
+ {
+ "q": "التآكل هو :",
+ "options": [
+ "مع اللهب",
+ "الانصهار",
+ "هجوم بطيء، هواء رطب"
+ ],
+ "answer": 2,
+ "why": "التآكل هو هجوم بطيء ديال المعدن بالهواء الرطب."
+ },
+ {
+ "q": "الأوكسيد هو :",
+ "options": [
+ "معدن + أوكسجين",
+ "معدن صافي",
+ "غاز"
+ ],
+ "answer": 0,
+ "why": "الأوكسيد هو الناتج ديال تفاعل المعدن مع الأوكسجين."
+ },
+ {
+ "q": "طبقة مسامية :",
+ "options": [
+ "دايما خضراء",
+ "الهواء والماء كيدوزو",
+ "كتسد الهواء والماء"
+ ],
+ "answer": 1,
+ "why": "الطبقة المسامية كتخلي الهواء والماء يدوزو."
+ },
+ {
+ "q": "طبقة غير مسامية :",
+ "options": [
+ "كتسد الهواء والماء",
+ "عامرة بالتقوب",
+ "كتخلي الماء يدوز"
+ ],
+ "answer": 0,
+ "why": "الطبقة غير المسامية كتمنع الهواء والماء."
+ },
+ {
+ "q": "فمعادلة الحصيلة، على اليسار كنكتبو :",
+ "options": [
+ "المتفاعلات",
+ "والو",
+ "النواتج"
+ ],
+ "answer": 0,
+ "why": "على اليسار المتفاعلات وعلى اليمين النواتج."
+ },
+ {
+ "q": "السهم → فمعادلة كيعني :",
+ "options": [
+ "يساوي صفر",
+ "كيعطي",
+ "أصغر من"
+ ],
+ "answer": 1,
+ "why": "السهم كيتقرا «كيعطي»."
+ },
+ {
+ "q": "الصدأ كيتكون على :",
+ "options": [
+ "الألومنيوم",
+ "الحديد",
+ "النحاس"
+ ],
+ "answer": 1,
+ "why": "الصدأ هو أوكسيد الحديد."
+ },
+ {
+ "q": "لون الصدأ هو :",
+ "options": [
+ "بني محمر",
+ "أخضر",
+ "أبيض"
+ ],
+ "answer": 0,
+ "why": "الصدأ لونو بني محمر."
+ },
+ {
+ "q": "الصيغة المبسطة ديال الصدأ هي :",
+ "options": [
+ "Fe3O4",
+ "FeO",
+ "Fe2O3"
+ ],
+ "answer": 2,
+ "why": "الصدأ هو أوكسيد الحديد Fe2O3."
+ },
+ {
+ "q": "باش يصدأ، الحديد محتاج :",
+ "options": [
+ "الماء فقط",
+ "ثنائي الأوكسجين فقط",
+ "ثنائي الأوكسجين والماء"
+ ],
+ "answer": 2,
+ "why": "خاص يكونو بجوج: ثنائي الأوكسجين والماء."
+ },
+ {
+ "q": "مسمار فالهواء الناشف (بلا ماء) :",
+ "options": [
+ "كيوَلّي أخضر",
+ "كيصدأ بسرعة",
+ "ما كيصداش"
+ ],
+ "answer": 2,
+ "why": "بلا ماء، الحديد ما كيصداش."
+ },
+ {
+ "q": "مسمار فماء مغلي مغطى بالزيت :",
+ "options": [
+ "كيصدأ",
+ "ما كيصداش",
+ "كيدوب"
+ ],
+ "answer": 1,
+ "why": "الماء المغلي ما بقاش فيه أوكسجين مداب، إذن ما كاينش الصدأ."
+ },
+ {
+ "q": "الماء المالح، بالنسبة للصدأ :",
+ "options": [
+ "كيسرّعو",
+ "كيمنعو",
+ "ما كيبدل والو"
+ ],
+ "answer": 0,
+ "why": "الملح كيسرّع الصدأ."
+ },
+ {
+ "q": "الصدأ طبقة :",
+ "options": [
+ "غير مسامية",
+ "مسامية",
+ "حامية"
+ ],
+ "answer": 1,
+ "why": "الصدأ طبقة مسامية."
+ },
+ {
+ "q": "بسباب الصدأ المسامي، الحديد :",
+ "options": [
+ "كيوَلّي inox",
+ "محمي",
+ "كيتآكل من الداخل"
+ ],
+ "answer": 2,
+ "why": "الهواء والماء كيدوزو من الصدأ، والحديد كيتآكل من الداخل."
+ },
+ {
+ "q": "الصوف ديال الحديد المحروق فـO2 كيعطي :",
+ "options": [
+ "الصدأ Fe2O3",
+ "الألومين",
+ "أوكسيد مغناطيسي Fe3O4"
+ ],
+ "answer": 2,
+ "why": "احتراق الحديد فـO2 كيعطي الأوكسيد المغناطيسي Fe3O4."
+ },
+ {
+ "q": "الألومنيوم فالهواء كيتغطى :",
+ "options": [
+ "بـ vert-de-gris",
+ "بالصدأ",
+ "بالألومين"
+ ],
+ "answer": 2,
+ "why": "الألومنيوم كيتغطى بطبقة ديال الألومين."
+ },
+ {
+ "q": "الصيغة ديال الألومين هي :",
+ "options": [
+ "Al2O3",
+ "Al3O2",
+ "AlO"
+ ],
+ "answer": 0,
+ "why": "الألومين هو Al2O3."
+ },
+ {
+ "q": "الطبقة ديال الألومين :",
+ "options": [
+ "مسامية",
+ "غير مسامية، كتحمي",
+ "بني محمر"
+ ],
+ "answer": 1,
+ "why": "الألومين غير مسامي وكيحمي المعدن."
+ },
+ {
+ "q": "طنجرة الألومنيوم كتدوم مدة طويلة حيت :",
+ "options": [
+ "ما كاينش تفاعل",
+ "مصبوغة",
+ "الألومين كيحميها"
+ ],
+ "answer": 2,
+ "why": "طبقة الألومين كتحمي الألومنيوم."
+ },
+ {
+ "q": "النحاس فالهواء الرطب كيتغطى :",
+ "options": [
+ "بالصدأ",
+ "بالألومين",
+ "بطبقة خضراء (vert-de-gris)"
+ ],
+ "answer": 2,
+ "why": "النحاس كيتغطى بـ vert-de-gris فالهواء الرطب."
+ },
+ {
+ "q": "vert-de-gris كيحمي :",
+ "options": [
+ "النحاس",
+ "الزنك",
+ "الحديد"
+ ],
+ "answer": 0,
+ "why": "vert-de-gris كيحمي النحاس."
+ },
+ {
+ "q": "النحاس المسخّن فالهواء كيوَلّي :",
+ "options": [
+ "أخضر",
+ "أبيض",
+ "كحل، أوكسيد CuO"
+ ],
+ "answer": 2,
+ "why": "النحاس المسخّن كيعطي الأوكسيد الكحل CuO."
+ },
+ {
+ "q": "الصيغة ديال أوكسيد النحاس II الكحل هي :",
+ "options": [
+ "Cu2O",
+ "CuO",
+ "CuO2"
+ ],
+ "answer": 1,
+ "why": "أوكسيد النحاس II هو CuO."
+ },
+ {
+ "q": "مسحوق الزنك المسخّن كيعطي :",
+ "options": [
+ "دخان أبيض، ZnO",
+ "الصدأ",
+ "غاز أخضر"
+ ],
+ "answer": 0,
+ "why": "الزنك المسخّن كيعطي دخان أبيض ديال ZnO."
+ },
+ {
+ "q": "الصيغة ديال أوكسيد الزنك هي :",
+ "options": [
+ "Zn2O",
+ "ZnO2",
+ "ZnO"
+ ],
+ "answer": 2,
+ "why": "أوكسيد الزنك هو ZnO."
+ },
+ {
+ "q": "معادلة الصدأ موزونة :",
+ "options": [
+ "4Fe + 3O2 → 2Fe2O3",
+ "2Fe + O2 → Fe2O3",
+ "Fe + O2 → Fe2O3"
+ ],
+ "answer": 0,
+ "why": "خاصنا 4 Fe و3 O2 باش نعطيو 2 Fe2O3."
+ },
+ {
+ "q": "فـ4Fe + 3O2 → 2Fe2O3، ذرات الحديد :",
+ "options": [
+ "4 و2",
+ "4 و4",
+ "3 و3"
+ ],
+ "answer": 1,
+ "why": "4 ذرات حديد على اليسار و4 على اليمين."
+ },
+ {
+ "q": "معادلة الألومين موزونة :",
+ "options": [
+ "Al + O2 → Al2O3",
+ "2Al + 3O2 → Al2O3",
+ "4Al + 3O2 → 2Al2O3"
+ ],
+ "answer": 2,
+ "why": "4Al + 3O2 → 2Al2O3 كتحافظ على الذرات."
+ },
+ {
+ "q": "معادلة النحاس المسخّن :",
+ "options": [
+ "Cu + O2 → CuO",
+ "Cu + 2O2 → CuO",
+ "2Cu + O2 → 2CuO"
+ ],
+ "answer": 2,
+ "why": "2Cu + O2 → 2CuO."
+ },
+ {
+ "q": "معادلة الزنك المسخّن :",
+ "options": [
+ "Zn + O2 → ZnO",
+ "Zn + 2O2 → ZnO",
+ "2Zn + O2 → 2ZnO"
+ ],
+ "answer": 2,
+ "why": "2Zn + O2 → 2ZnO."
+ },
+ {
+ "q": "معادلة الصوف ديال الحديد المحروق :",
+ "options": [
+ "Fe + O2 → Fe3O4",
+ "3Fe + 2O2 → Fe3O4",
+ "4Fe + 3O2 → Fe3O4"
+ ],
+ "answer": 1,
+ "why": "3Fe + 2O2 → Fe3O4."
+ },
+ {
+ "q": "فـ2Zn + O2 → 2ZnO، ذرات الأوكسجين :",
+ "options": [
+ "2 و2",
+ "1 و2",
+ "2 و1"
+ ],
+ "answer": 0,
+ "why": "2 ذرات أوكسجين على اليسار و2 على اليمين."
+ },
+ {
+ "q": "المعاملات اللي قبل الصيغ كتخدم باش :",
+ "options": [
+ "الزين",
+ "نحافظو على الذرات",
+ "نبدلو الصيغ"
+ ],
+ "answer": 1,
+ "why": "كتخدم باش نوازنو المعادلة ونحافظو على الذرات."
+ },
+ {
+ "q": "فتفاعل كيميائي، الذرات :",
+ "options": [
+ "كتخلق",
+ "كتغبر",
+ "كتبقى محفوظة"
+ ],
+ "answer": 2,
+ "why": "الذرات كتبقى محفوظة."
+ },
+ {
+ "q": "الرمز الكيميائي ديال الحديد هو :",
+ "options": [
+ "Fer",
+ "Fe",
+ "F"
+ ],
+ "answer": 1,
+ "why": "الرمز ديال الحديد هو Fe."
+ },
+ {
+ "q": "باش نحميو الحديد، خاصنا نتجنبو الاتصال مع :",
+ "options": [
+ "الضوء",
+ "البرد",
+ "الهواء الرطب"
+ ],
+ "answer": 2,
+ "why": "الهواء الرطب هو اللي كيصدّي الحديد."
+ },
+ {
+ "q": "الصباغة كتحمي الحديد حيت :",
+ "options": [
+ "كتزيدو ثقل",
+ "كتعزلو على الهواء الرطب",
+ "كترجعو inox"
+ ],
+ "answer": 1,
+ "why": "الصباغة كتعزل الحديد على الهواء الرطب."
+ },
+ {
+ "q": "الغلفنة هي تغطية الحديد :",
+ "options": [
+ "بالصباغة",
+ "بطبقة ديال الزنك",
+ "بالبلاستيك"
+ ],
+ "answer": 1,
+ "why": "الغلفنة كتغطي الحديد بطبقة ديال الزنك."
+ },
+ {
+ "q": "السبيكة هي :",
+ "options": [
+ "معدن صافي",
+ "معادن مدابين مع بعضهم",
+ "أوكسيد"
+ ],
+ "answer": 1,
+ "why": "السبيكة هي خليط ديال معادن مدابين مع بعضهم."
+ },
+ {
+ "q": "الفولاذ هو سبيكة ديال :",
+ "options": [
+ "الحديد والكاربون",
+ "الألومنيوم والحديد",
+ "النحاس والزنك"
+ ],
+ "answer": 0,
+ "why": "الفولاذ هو الحديد مع شوية ديال الكاربون."
+ },
+ {
+ "q": "الـinox هو :",
+ "options": [
+ "فولاذ ما كيصداش",
+ "صباغة",
+ "بلاستيك"
+ ],
+ "answer": 0,
+ "why": "الـinox هو فولاذ ما كيصداش."
+ },
+ {
+ "q": "كنحرقو 5,6 g ديال الحديد مع 2,1 g ديال O2. الكتلة ديال Fe3O4 :",
+ "options": [
+ "7,7 g",
+ "3,5 g",
+ "11,2 g"
+ ],
+ "answer": 0,
+ "why": "5,6 + 2,1 = 7,7 g، الكتلة كتبقى محفوظة."
+ },
+ {
+ "q": "8,4 g ديال الحديد + 3,2 g ديال ثنائي الأوكسجين كيعطيو :",
+ "options": [
+ "11,6 g ديال الأوكسيد",
+ "5,2 g ديال الأوكسيد",
+ "8,4 g ديال الأوكسيد"
+ ],
+ "answer": 0,
+ "why": "8,4 + 3,2 = 11,6 g ديال الأوكسيد."
+ },
+ {
+ "q": "بوابة ديال الحديد قريبة من البحر كتصدا بسرعة حيت :",
+ "options": [
+ "الهواء مالح ورطب",
+ "الشمس كتشعل",
+ "كاين البرد"
+ ],
+ "answer": 0,
+ "why": "الملح والرطوبة كيسرّعو الصدأ."
+ },
+ {
+ "q": "أشمن واحد من هاد الحوايج كيصدأ؟",
+ "options": [
+ "مسمار ديال الحديد فالبرا",
+ "أنبوب ديال النحاس",
+ "طنجرة ديال الألومنيوم"
+ ],
+ "answer": 0,
+ "why": "غير الحديد كيصدأ، النحاس والألومنيوم كيكوّنو طبقة حامية."
+ }
+ ]
+ }
+ }
+ ],
+ "exams": [
+ {
+ "id": "3c-atome-ion-controle1",
+ "kind": "controle",
+ "year": 2026,
+ "pages": [
+ "images/3c-atome-ion-controle1-p1.jpg",
+ "images/3c-atome-ion-controle1-p2.jpg"
+ ],
+ "pdf": "images/3c-atome-ion-controle1.pdf",
+ "correctionPages": [
+ "images/3c-atome-ion-controle1-correction-p1.jpg",
+ "images/3c-atome-ion-controle1-correction-p2.jpg",
+ "images/3c-atome-ion-controle1-correction-p3.jpg"
+ ],
+ "correctionPdf": "images/3c-atome-ion-controle1-correction.pdf",
+ "fr": {
+ "title": "Contrôle 1 — 1er semestre",
+ "corrige": ""
+ },
+ "ar": {
+ "title": "الفرض 1 — الدورة الأولى",
+ "corrige": ""
+ }
+ }
+ ]
+ }
+ },
+ "timetable": {
+ "days": [
+ {
+ "dow": 2,
+ "slots": [
+ {
+ "start": "20:15",
+ "end": "22:00",
+ "subject": "Maths"
+ }
+ ]
+ },
+ {
+ "dow": 4,
+ "slots": [
+ {
+ "start": "20:15",
+ "end": "22:00",
+ "subject": "Physique"
+ }
+ ]
+ },
+ {
+ "dow": 6,
+ "slots": [
+ {
+ "start": "18:00",
+ "end": "20:00",
+ "subject": "Maths"
+ }
+ ]
+ },
+ {
+ "dow": 7,
+ "slots": [
+ {
+ "start": "16:00",
+ "end": "18:00",
+ "subject": "Physique"
+ }
+ ]
+ }
+ ]
+ }
+ },
+ "3cr": {
+ "subjects": {
+ "maths": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ },
+ "physics": {
+ "lessons": [
+ {
+ "id": "3cr-phy-ohm",
+ "fr": {
+ "title": "La loi d'Ohm",
+ "kicker": "3ème année الرائد · Physique · Leçon 1",
+ "blocks": [
+ {
+ "t": "p",
+ "x": "U = R × I"
+ }
+ ],
+ "summary": [
+ "U en volts, R en ohms, I en ampères."
+ ]
+ },
+ "ar": {
+ "title": "قانون أوم",
+ "kicker": "الثالثة إعدادي الرائد · فيزياء · الدرس 1",
+ "blocks": [
+ {
+ "t": "p",
+ "x": "U = R × I"
+ }
+ ],
+ "summary": [
+ "U بالفولط، R بالأوم، I بالأمبير."
+ ]
+ }
+ },
+ {
+ "id": "3cr-atome-ion",
+ "pages": [
+ "images/3c-atome-ion-p1.jpg",
+ "images/3c-atome-ion-p2.jpg",
+ "images/3c-atome-ion-p3.jpg",
+ "images/3c-atome-ion-p4.jpg"
+ ],
+ "pdf": "images/3c-atome-ion.pdf",
+ "fr": {
+ "title": "L'atome et les ions",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+ "Un atome = un noyau (charge +Z e) et des électrons (charge -Z e).",
+ "Z, le numéro atomique, est le nombre d'électrons de l'atome.",
+ "La charge de l'atome est nulle : +Z e - Z e = 0.",
+ "Un ion est un atome qui a perdu ou gagné des électrons.",
+ "Perd des électrons → cation (+) : Al³⁺. Gagne des électrons → anion (-) : O²⁻.",
+ "Charge de l'ion = charge du noyau + charge des électrons de l'ion."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "L'atome est constitué d'un noyau (charge positive +Z e) et d'électrons (charge négative -Z e)."
+ },
+ {
+ "t": "p",
+ "x": "Z est le numéro atomique : c'est le nombre d'électrons de l'atome. Exemples : Z(O) = 8, Z(Al) = 13, Z(H) = 1."
+ },
+ {
+ "t": "fx",
+ "x": "charge de l'atome : +Z e - Z e = 0"
+ },
+ {
+ "t": "p",
+ "x": "Un ion est un atome qui a perdu ou gagné des électrons : s'il perd des électrons il devient un cation (+), s'il en gagne il devient un anion (-)."
+ },
+ {
+ "t": "fx",
+ "x": "charge de l'ion = charge du noyau + charge des électrons de l'ion"
+ }
+ ]
+ },
+ "ar": {
+ "title": "الذرة والأيونات",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+ "الذرة = نواة (شحنتها +Z e) وحواليها إلكترونات (شحنتها -Z e).",
+ "Z هو العدد الذري: عدد الإلكترونات فالذرة.",
+ "شحنة الذرة صفر: +Z e - Z e = 0.",
+ "الأيون هو ذرة فقدات ولا ربحات إلكترونات.",
+ "فقدان الإلكترونات → كاتيون (+): Al³⁺. ربحان الإلكترونات → أنيون (-): O²⁻.",
+ "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "الذرة كتكوّن من نواة (شحنتها موجبة +Z e) وإلكترونات (شحنتها سالبة -Z e)."
+ },
+ {
+ "t": "p",
+ "x": "Z هو العدد الذري: عدد الإلكترونات فالذرة. أمثلة: Z(O) = 8، Z(Al) = 13، Z(H) = 1."
+ },
+ {
+ "t": "fx",
+ "x": "شحنة الذرة: +Z e - Z e = 0"
+ },
+ {
+ "t": "p",
+ "x": "الأيون هو ذرة فقدات ولا ربحات إلكترونات: إلا فقدات كتولّي كاتيون (+)، وإلا ربحات كتولّي أنيون (-)."
+ },
+ {
+ "t": "fx",
+ "x": "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون"
+ }
+ ]
+ },
+ "diagram": "images/3c-atome-ion-schema.jpg"
+ }
+ ],
+ "series": [],
+ "exercises": [
+ {
+ "id": "3cr-atome-ion-ex1",
+ "pages": [
+ "images/3c-atome-ion-ex1-p1.jpg",
+ "images/3c-atome-ion-ex1-p2.jpg",
+ "images/3c-atome-ion-ex1-p3.jpg"
+ ],
+ "pdf": "images/3c-atome-ion-ex1.pdf",
+ "fr": {
+ "title": "Série d'exercices 1 — Les atomes et les ions",
+ "kicker": "3ème collège · Physique-Chimie",
+ "exercises": []
+ },
+ "ar": {
+ "title": "سلسلة تمارين 1 — الذرة والأيونات",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "exercises": []
+ }
+ }
+ ],
+ "quizzes": [
+ {
+ "id": "3cr-atome-ion-quiz",
+ "fr": {
+ "title": "Quiz — Atome et ion (50 questions)",
+ "questions": [
+ {
+ "q": "Un atome est constitué :",
+ "options": [
+ "d'un noyau et d'électrons",
+ "de neutrons seulement",
+ "d'ions"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Le noyau se trouve :",
+ "options": [
+ "autour de l'atome",
+ "au centre de l'atome",
+ "dans le nuage"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "La charge du noyau est :",
+ "options": [
+ "négative",
+ "nulle",
+ "positive"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge d'un électron est :",
+ "options": [
+ "-e",
+ "+e",
+ "0"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Le nuage électronique est formé par :",
+ "options": [
+ "le noyau",
+ "les électrons",
+ "les protons"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "L'atome est électriquement :",
+ "options": [
+ "positif",
+ "négatif",
+ "neutre"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Structure lacunaire signifie que l'atome est :",
+ "options": [
+ "plein",
+ "surtout vide",
+ "sans noyau"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Le diamètre d'un atome est de l'ordre de :",
+ "options": [
+ "10⁻¹⁰ m",
+ "10⁻⁵ m",
+ "1 m"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Le noyau est environ :",
+ "options": [
+ "10 fois plus petit",
+ "100 000 fois plus petit",
+ "plus grand"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Presque toute la masse de l'atome est dans :",
+ "options": [
+ "les électrons",
+ "le vide",
+ "le noyau"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Le numéro atomique Z est le nombre :",
+ "options": [
+ "de charges positives du noyau",
+ "de neutrons",
+ "d'ions"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Z(O) = 8, l'atome d'oxygène a :",
+ "options": [
+ "6 électrons",
+ "8 électrons",
+ "10 électrons"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Z(Al) = 13, la charge de son noyau est :",
+ "options": [
+ "-13e",
+ "+13e",
+ "0"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Z(H) = 1, la charge de ses électrons est :",
+ "options": [
+ "+e",
+ "-e",
+ "0"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Z(Fe) = 26, l'atome de fer a :",
+ "options": [
+ "24 électrons",
+ "26 électrons",
+ "28 électrons"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Z(Cl) = 17, la charge de ses électrons est :",
+ "options": [
+ "-17e",
+ "+17e",
+ "-1e"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Z(Cu) = 29, la charge de son noyau est :",
+ "options": [
+ "+2e",
+ "-29e",
+ "+29e"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge totale d'un atome vaut :",
+ "options": [
+ "+Ze",
+ "-Ze",
+ "0"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge élémentaire e vaut :",
+ "options": [
+ "1,6×10⁻¹⁹ C",
+ "1,6×10¹⁹ C",
+ "9,1×10⁻³¹ C"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Charge des électrons de O (Z=8) en coulomb :",
+ "options": [
+ "+12,8×10⁻¹⁹ C",
+ "-12,8×10⁻¹⁹ C",
+ "-8 C"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Un ion est un atome qui a :",
+ "options": [
+ "changé de noyau",
+ "perdu ou gagné des électrons",
+ "perdu son noyau"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Un cation est formé quand l'atome :",
+ "options": [
+ "perd des électrons",
+ "gagne des électrons",
+ "ne change pas"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Un anion est formé quand l'atome :",
+ "options": [
+ "perd des électrons",
+ "gagne des électrons",
+ "perd son noyau"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "La charge d'un cation est :",
+ "options": [
+ "négative",
+ "nulle",
+ "positive"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge d'un anion est :",
+ "options": [
+ "négative",
+ "positive",
+ "nulle"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Quand un atome devient un ion, son noyau :",
+ "options": [
+ "change",
+ "disparaît",
+ "ne change pas"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Na⁺ est un ion :",
+ "options": [
+ "polyatomique négatif",
+ "monoatomique positif",
+ "neutre"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "SO₄²⁻ est un ion :",
+ "options": [
+ "monoatomique positif",
+ "polyatomique négatif",
+ "polyatomique positif"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "NH₄⁺ est un ion :",
+ "options": [
+ "polyatomique positif",
+ "monoatomique négatif",
+ "neutre"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "OH⁻ est un ion :",
+ "options": [
+ "monoatomique positif",
+ "polyatomique négatif",
+ "polyatomique positif"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "L'atome Na perd 1 électron, il devient :",
+ "options": [
+ "Na⁻",
+ "Na⁺",
+ "Na²⁺"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "L'atome Cl gagne 1 électron, il devient :",
+ "options": [
+ "Cl⁺",
+ "Cl²⁻",
+ "Cl⁻"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "L'atome Al perd 3 électrons, il devient :",
+ "options": [
+ "Al³⁺",
+ "Al³⁻",
+ "Al⁺"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "L'atome O gagne 2 électrons, il devient :",
+ "options": [
+ "O²⁺",
+ "O²⁻",
+ "O⁻"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "L'atome Fe perd 2 électrons, il devient :",
+ "options": [
+ "Fe²⁻",
+ "Fe⁺",
+ "Fe²⁺"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "L'atome Fe perd 3 électrons, il devient :",
+ "options": [
+ "Fe³⁺",
+ "Fe³⁻",
+ "Fe²⁺"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Pour former Cu²⁺, l'atome Cu a :",
+ "options": [
+ "gagné 2 électrons",
+ "perdu 2 électrons",
+ "perdu 1 électron"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Pour former S²⁻, l'atome S a :",
+ "options": [
+ "perdu 2 électrons",
+ "gagné 1 électron",
+ "gagné 2 électrons"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Zn²⁺ (Z=30) possède :",
+ "options": [
+ "30 électrons",
+ "28 électrons",
+ "32 électrons"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "Cl⁻ (Z=17) possède :",
+ "options": [
+ "16 électrons",
+ "17 électrons",
+ "18 électrons"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Al³⁺ (Z=13) possède :",
+ "options": [
+ "10 électrons",
+ "13 électrons",
+ "16 électrons"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "O²⁻ (Z=8) possède :",
+ "options": [
+ "6 électrons",
+ "8 électrons",
+ "10 électrons"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "La charge des électrons de Zn²⁺ est :",
+ "options": [
+ "-30e",
+ "-28e",
+ "+28e"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "La charge du noyau de Zn²⁺ est :",
+ "options": [
+ "+28e",
+ "+30e",
+ "+2e"
+ ],
+ "answer": 1
+ },
+ {
+ "q": "La charge de l'ion Zn²⁺ est :",
+ "options": [
+ "+2e",
+ "-2e",
+ "0"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "La charge de l'ion O²⁻ est :",
+ "options": [
+ "+2e",
+ "0",
+ "-2e"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Charge de Al³⁺ en coulomb (e = 1,6×10⁻¹⁹ C) :",
+ "options": [
+ "+4,8×10⁻¹⁹ C",
+ "-4,8×10⁻¹⁹ C",
+ "+3 C"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Ion Fe : charge des électrons -24e, perte de 2 électrons. Z =",
+ "options": [
+ "22",
+ "24",
+ "26"
+ ],
+ "answer": 2
+ },
+ {
+ "q": "Na (Z=11) perd 1 électron : l'ion a",
+ "options": [
+ "10 e⁻, charge +e",
+ "11 e⁻, charge 0",
+ "12 e⁻, charge -e"
+ ],
+ "answer": 0
+ },
+ {
+ "q": "Une solution contenant Na⁺ et Cl⁻ en même nombre est :",
+ "options": [
+ "positive",
+ "neutre",
+ "négative"
+ ],
+ "answer": 1
+ }
+ ]
+ }
+ },
+ {
+ "id": "3cr-oxydation-quiz",
+ "fr": {
+ "title": "Quiz — Oxydation des métaux dans l'air",
+ "questions": [
+ {
+ "q": "L'oxydation d'un métal est sa réaction avec :",
+ "options": [
+ "l'eau seulement",
+ "le dioxygène de l'air",
+ "le diazote"
+ ],
+ "answer": 1,
+ "why": "L'oxydation est la réaction d'un métal avec le dioxygène de l'air."
+ },
+ {
+ "q": "Le dioxygène est noté :",
+ "options": [
+ "O2",
+ "O",
+ "CO2"
+ ],
+ "answer": 0,
+ "why": "Le dioxygène est la molécule O2."
+ },
+ {
+ "q": "Le dioxygène représente environ dans l'air :",
+ "options": [
+ "la moitié",
+ "1/5 de l'air",
+ "tout l'air"
+ ],
+ "answer": 1,
+ "why": "L'air contient environ 1/5 de dioxygène."
+ },
+ {
+ "q": "L'air humide est un air qui contient :",
+ "options": [
+ "du dioxyde de carbone",
+ "du sel",
+ "vapeur d'eau"
+ ],
+ "answer": 2,
+ "why": "L'air humide contient de la vapeur d'eau."
+ },
+ {
+ "q": "La corrosion est :",
+ "options": [
+ "avec flamme",
+ "fusion",
+ "attaque lente, air humide"
+ ],
+ "answer": 2,
+ "why": "La corrosion est une attaque lente du métal par l'air humide."
+ },
+ {
+ "q": "Un oxyde est :",
+ "options": [
+ "métal + oxygène",
+ "un métal pur",
+ "un gaz"
+ ],
+ "answer": 0,
+ "why": "Un oxyde est le produit de la réaction d'un métal avec l'oxygène."
+ },
+ {
+ "q": "Une couche poreuse :",
+ "options": [
+ "est toujours verte",
+ "l'air et l'eau passent",
+ "bloque air et eau"
+ ],
+ "answer": 1,
+ "why": "Une couche poreuse laisse passer l'air et l'eau."
+ },
+ {
+ "q": "Une couche imperméable :",
+ "options": [
+ "bloque air et eau",
+ "est pleine de trous",
+ "laisse passer l'eau"
+ ],
+ "answer": 0,
+ "why": "Une couche imperméable empêche l'air et l'eau de passer."
+ },
+ {
+ "q": "Dans une équation-bilan, à gauche on écrit :",
+ "options": [
+ "les réactifs",
+ "rien",
+ "les produits"
+ ],
+ "answer": 0,
+ "why": "À gauche on écrit les réactifs, à droite les produits."
+ },
+ {
+ "q": "La flèche → dans une équation veut dire :",
+ "options": [
+ "égal à zéro",
+ "donne",
+ "plus petit que"
+ ],
+ "answer": 1,
+ "why": "La flèche se lit « donne »."
+ },
+ {
+ "q": "La rouille se forme sur :",
+ "options": [
+ "l'aluminium",
+ "le fer",
+ "le cuivre"
+ ],
+ "answer": 1,
+ "why": "La rouille est l'oxyde du fer."
+ },
+ {
+ "q": "La couleur de la rouille est :",
+ "options": [
+ "brun-rouge",
+ "verte",
+ "blanche"
+ ],
+ "answer": 0,
+ "why": "La rouille est brun-rouge."
+ },
+ {
+ "q": "La formule simplifiée de la rouille est :",
+ "options": [
+ "Fe3O4",
+ "FeO",
+ "Fe2O3"
+ ],
+ "answer": 2,
+ "why": "La rouille est l'oxyde de fer Fe2O3."
+ },
+ {
+ "q": "Pour rouiller, le fer a besoin de :",
+ "options": [
+ "eau seulement",
+ "dioxygène seulement",
+ "dioxygène et eau"
+ ],
+ "answer": 2,
+ "why": "Il faut à la fois le dioxygène et l'eau."
+ },
+ {
+ "q": "Un clou dans l'air sec (sans eau) :",
+ "options": [
+ "devient vert",
+ "rouille vite",
+ "ne rouille pas"
+ ],
+ "answer": 2,
+ "why": "Sans eau, le fer ne rouille pas."
+ },
+ {
+ "q": "Un clou dans l'eau bouillie couverte d'huile :",
+ "options": [
+ "rouille",
+ "ne rouille pas",
+ "fond"
+ ],
+ "answer": 1,
+ "why": "L'eau bouillie n'a plus de dioxygène dissous : le fer ne rouille pas."
+ },
+ {
+ "q": "L'eau salée, pour la rouille :",
+ "options": [
+ "l'accélère",
+ "l'empêche",
+ "ne change rien"
+ ],
+ "answer": 0,
+ "why": "Le sel accélère la rouille."
+ },
+ {
+ "q": "La rouille est une couche :",
+ "options": [
+ "imperméable",
+ "poreuse",
+ "protectrice"
+ ],
+ "answer": 1,
+ "why": "La rouille est une couche poreuse."
+ },
+ {
+ "q": "À cause de la rouille poreuse, le fer :",
+ "options": [
+ "devient inox",
+ "est protégé",
+ "se corrode en profondeur"
+ ],
+ "answer": 2,
+ "why": "L'air et l'eau traversent la rouille, le fer se corrode en profondeur."
+ },
+ {
+ "q": "La laine de fer brûlée dans O2 donne :",
+ "options": [
+ "la rouille Fe2O3",
+ "l'alumine",
+ "oxyde magnétique Fe3O4"
+ ],
+ "answer": 2,
+ "why": "La combustion du fer dans O2 donne l'oxyde magnétique Fe3O4."
+ },
+ {
+ "q": "L'aluminium à l'air se couvre :",
+ "options": [
+ "de vert-de-gris",
+ "de rouille",
+ "d'alumine"
+ ],
+ "answer": 2,
+ "why": "L'aluminium se recouvre d'une couche d'alumine."
+ },
+ {
+ "q": "La formule de l'alumine est :",
+ "options": [
+ "Al2O3",
+ "Al3O2",
+ "AlO"
+ ],
+ "answer": 0,
+ "why": "L'alumine est Al2O3."
+ },
+ {
+ "q": "La couche d'alumine est :",
+ "options": [
+ "poreuse",
+ "imperméable, protège",
+ "brun-rouge"
+ ],
+ "answer": 1,
+ "why": "L'alumine est imperméable et protège le métal."
+ },
+ {
+ "q": "Une casserole aluminium dure longtemps car :",
+ "options": [
+ "pas de réaction",
+ "elle est peinte",
+ "l'alumine protège"
+ ],
+ "answer": 2,
+ "why": "La couche d'alumine protège l'aluminium."
+ },
+ {
+ "q": "Le cuivre à l'air humide se couvre :",
+ "options": [
+ "de rouille",
+ "d'alumine",
+ "couche verte (vert-de-gris)"
+ ],
+ "answer": 2,
+ "why": "Le cuivre se couvre de vert-de-gris à l'air humide."
+ },
+ {
+ "q": "Le vert-de-gris protège :",
+ "options": [
+ "le cuivre",
+ "le zinc",
+ "le fer"
+ ],
+ "answer": 0,
+ "why": "Le vert-de-gris protège le cuivre."
+ },
+ {
+ "q": "Le cuivre chauffé dans l'air devient :",
+ "options": [
+ "vert",
+ "blanc",
+ "noir, oxyde CuO"
+ ],
+ "answer": 2,
+ "why": "Le cuivre chauffé donne l'oxyde noir CuO."
+ },
+ {
+ "q": "La formule de l'oxyde de cuivre II noir est :",
+ "options": [
+ "Cu2O",
+ "CuO",
+ "CuO2"
+ ],
+ "answer": 1,
+ "why": "L'oxyde de cuivre II est CuO."
+ },
+ {
+ "q": "La poudre de zinc chauffée donne :",
+ "options": [
+ "une fumée blanche, ZnO",
+ "de la rouille",
+ "un gaz vert"
+ ],
+ "answer": 0,
+ "why": "Le zinc chauffé donne une fumée blanche de ZnO."
+ },
+ {
+ "q": "La formule de l'oxyde de zinc est :",
+ "options": [
+ "Zn2O",
+ "ZnO2",
+ "ZnO"
+ ],
+ "answer": 2,
+ "why": "L'oxyde de zinc est ZnO."
+ },
+ {
+ "q": "Équation de la rouille équilibrée :",
+ "options": [
+ "4Fe + 3O2 → 2Fe2O3",
+ "2Fe + O2 → Fe2O3",
+ "Fe + O2 → Fe2O3"
+ ],
+ "answer": 0,
+ "why": "Il faut 4 Fe et 3 O2 pour donner 2 Fe2O3."
+ },
+ {
+ "q": "Dans 4Fe + 3O2 → 2Fe2O3, les atomes de fer :",
+ "options": [
+ "4 et 2",
+ "4 et 4",
+ "3 et 3"
+ ],
+ "answer": 1,
+ "why": "4 atomes de fer à gauche et 4 à droite."
+ },
+ {
+ "q": "Équation de l'alumine équilibrée :",
+ "options": [
+ "Al + O2 → Al2O3",
+ "2Al + 3O2 → Al2O3",
+ "4Al + 3O2 → 2Al2O3"
+ ],
+ "answer": 2,
+ "why": "4Al + 3O2 → 2Al2O3 conserve les atomes."
+ },
+ {
+ "q": "Équation du cuivre chauffé :",
+ "options": [
+ "Cu + O2 → CuO",
+ "Cu + 2O2 → CuO",
+ "2Cu + O2 → 2CuO"
+ ],
+ "answer": 2,
+ "why": "2Cu + O2 → 2CuO."
+ },
+ {
+ "q": "Équation du zinc chauffé :",
+ "options": [
+ "Zn + O2 → ZnO",
+ "Zn + 2O2 → ZnO",
+ "2Zn + O2 → 2ZnO"
+ ],
+ "answer": 2,
+ "why": "2Zn + O2 → 2ZnO."
+ },
+ {
+ "q": "Équation de la laine de fer brûlée :",
+ "options": [
+ "Fe + O2 → Fe3O4",
+ "3Fe + 2O2 → Fe3O4",
+ "4Fe + 3O2 → Fe3O4"
+ ],
+ "answer": 1,
+ "why": "3Fe + 2O2 → Fe3O4."
+ },
+ {
+ "q": "Dans 2Zn + O2 → 2ZnO, les atomes d'oxygène :",
+ "options": [
+ "2 et 2",
+ "1 et 2",
+ "2 et 1"
+ ],
+ "answer": 0,
+ "why": "2 atomes d'oxygène à gauche et 2 à droite."
+ },
+ {
+ "q": "Les coefficients devant les formules servent à :",
+ "options": [
+ "faire joli",
+ "conserver les atomes",
+ "changer formules"
+ ],
+ "answer": 1,
+ "why": "Ils servent à équilibrer pour conserver les atomes."
+ },
+ {
+ "q": "Dans une réaction chimique, les atomes :",
+ "options": [
+ "sont créés",
+ "disparaissent",
+ "sont conservés"
+ ],
+ "answer": 2,
+ "why": "Les atomes sont conservés."
+ },
+ {
+ "q": "Le symbole chimique du fer est :",
+ "options": [
+ "Fer",
+ "Fe",
+ "F"
+ ],
+ "answer": 1,
+ "why": "Le symbole du fer est Fe."
+ },
+ {
+ "q": "Pour protéger le fer, il faut éviter le contact avec :",
+ "options": [
+ "la lumière",
+ "le froid",
+ "l'air humide"
+ ],
+ "answer": 2,
+ "why": "C'est l'air humide qui fait rouiller le fer."
+ },
+ {
+ "q": "La peinture protège le fer car elle :",
+ "options": [
+ "plus lourd",
+ "isole de l'air humide",
+ "devient inox"
+ ],
+ "answer": 1,
+ "why": "La peinture isole le fer de l'air humide."
+ },
+ {
+ "q": "La galvanisation consiste à recouvrir le fer :",
+ "options": [
+ "de peinture",
+ "d'une couche de zinc",
+ "de plastique"
+ ],
+ "answer": 1,
+ "why": "La galvanisation recouvre le fer d'une couche de zinc."
+ },
+ {
+ "q": "Un alliage est :",
+ "options": [
+ "un métal pur",
+ "métaux fondus ensemble",
+ "un oxyde"
+ ],
+ "answer": 1,
+ "why": "Un alliage est un mélange de métaux fondus ensemble."
+ },
+ {
+ "q": "L'acier est un alliage de :",
+ "options": [
+ "fer et carbone",
+ "aluminium et fer",
+ "cuivre et zinc"
+ ],
+ "answer": 0,
+ "why": "L'acier est du fer avec un peu de carbone."
+ },
+ {
+ "q": "L'inox est :",
+ "options": [
+ "un acier qui ne rouille pas",
+ "une peinture",
+ "un plastique"
+ ],
+ "answer": 0,
+ "why": "L'inox est un acier qui ne rouille pas."
+ },
+ {
+ "q": "On brûle 5,6 g de fer avec 2,1 g de O2. Masse de Fe3O4 :",
+ "options": [
+ "7,7 g",
+ "3,5 g",
+ "11,2 g"
+ ],
+ "answer": 0,
+ "why": "5,6 + 2,1 = 7,7 g : la masse se conserve."
+ },
+ {
+ "q": "8,4 g de fer + 3,2 g de dioxygène donnent :",
+ "options": [
+ "11,6 g d'oxyde",
+ "5,2 g d'oxyde",
+ "8,4 g d'oxyde"
+ ],
+ "answer": 0,
+ "why": "8,4 + 3,2 = 11,6 g d'oxyde."
+ },
+ {
+ "q": "Un portail en fer près de la mer rouille plus vite car :",
+ "options": [
+ "l'air est salé et humide",
+ "le soleil brille",
+ "il fait froid"
+ ],
+ "answer": 0,
+ "why": "Le sel et l'humidité accélèrent la rouille."
+ },
+ {
+ "q": "Lequel de ces objets rouille ?",
+ "options": [
+ "clou en fer dehors",
+ "tuyau en cuivre",
+ "casserole aluminium"
+ ],
+ "answer": 0,
+ "why": "Seul le fer rouille : le cuivre et l'aluminium forment une couche protectrice."
+ }
+ ]
+ },
+ "ar": {
+ "title": "كويز — أكسدة المعادن في الهواء",
+ "questions": [
+ {
+ "q": "أكسدة معدن هي تفاعلو مع :",
+ "options": [
+ "الماء فقط",
+ "ثنائي الأوكسجين ديال الهواء",
+ "الآزوت"
+ ],
+ "answer": 1,
+ "why": "الأكسدة هي تفاعل المعدن مع ثنائي الأوكسجين ديال الهواء."
+ },
+ {
+ "q": "ثنائي الأوكسجين كيتكتب :",
+ "options": [
+ "O2",
+ "O",
+ "CO2"
+ ],
+ "answer": 0,
+ "why": "ثنائي الأوكسجين هو الجزيء O2."
+ },
+ {
+ "q": "ثنائي الأوكسجين كيمثل تقريبا فـالهواء :",
+ "options": [
+ "النص",
+ "1/5 ديال الهواء",
+ "كل الهواء"
+ ],
+ "answer": 1,
+ "why": "الهواء فيه تقريبا 1/5 ديال ثنائي الأوكسجين."
+ },
+ {
+ "q": "الهواء الرطب هو هواء فيه :",
+ "options": [
+ "ثنائي أوكسيد الكاربون",
+ "الملح",
+ "بخار الماء"
+ ],
+ "answer": 2,
+ "why": "الهواء الرطب فيه بخار الماء."
+ },
+ {
+ "q": "التآكل هو :",
+ "options": [
+ "مع اللهب",
+ "الانصهار",
+ "هجوم بطيء، هواء رطب"
+ ],
+ "answer": 2,
+ "why": "التآكل هو هجوم بطيء ديال المعدن بالهواء الرطب."
+ },
+ {
+ "q": "الأوكسيد هو :",
+ "options": [
+ "معدن + أوكسجين",
+ "معدن صافي",
+ "غاز"
+ ],
+ "answer": 0,
+ "why": "الأوكسيد هو الناتج ديال تفاعل المعدن مع الأوكسجين."
+ },
+ {
+ "q": "طبقة مسامية :",
+ "options": [
+ "دايما خضراء",
+ "الهواء والماء كيدوزو",
+ "كتسد الهواء والماء"
+ ],
+ "answer": 1,
+ "why": "الطبقة المسامية كتخلي الهواء والماء يدوزو."
+ },
+ {
+ "q": "طبقة غير مسامية :",
+ "options": [
+ "كتسد الهواء والماء",
+ "عامرة بالتقوب",
+ "كتخلي الماء يدوز"
+ ],
+ "answer": 0,
+ "why": "الطبقة غير المسامية كتمنع الهواء والماء."
+ },
+ {
+ "q": "فمعادلة الحصيلة، على اليسار كنكتبو :",
+ "options": [
+ "المتفاعلات",
+ "والو",
+ "النواتج"
+ ],
+ "answer": 0,
+ "why": "على اليسار المتفاعلات وعلى اليمين النواتج."
+ },
+ {
+ "q": "السهم → فمعادلة كيعني :",
+ "options": [
+ "يساوي صفر",
+ "كيعطي",
+ "أصغر من"
+ ],
+ "answer": 1,
+ "why": "السهم كيتقرا «كيعطي»."
+ },
+ {
+ "q": "الصدأ كيتكون على :",
+ "options": [
+ "الألومنيوم",
+ "الحديد",
+ "النحاس"
+ ],
+ "answer": 1,
+ "why": "الصدأ هو أوكسيد الحديد."
+ },
+ {
+ "q": "لون الصدأ هو :",
+ "options": [
+ "بني محمر",
+ "أخضر",
+ "أبيض"
+ ],
+ "answer": 0,
+ "why": "الصدأ لونو بني محمر."
+ },
+ {
+ "q": "الصيغة المبسطة ديال الصدأ هي :",
+ "options": [
+ "Fe3O4",
+ "FeO",
+ "Fe2O3"
+ ],
+ "answer": 2,
+ "why": "الصدأ هو أوكسيد الحديد Fe2O3."
+ },
+ {
+ "q": "باش يصدأ، الحديد محتاج :",
+ "options": [
+ "الماء فقط",
+ "ثنائي الأوكسجين فقط",
+ "ثنائي الأوكسجين والماء"
+ ],
+ "answer": 2,
+ "why": "خاص يكونو بجوج: ثنائي الأوكسجين والماء."
+ },
+ {
+ "q": "مسمار فالهواء الناشف (بلا ماء) :",
+ "options": [
+ "كيوَلّي أخضر",
+ "كيصدأ بسرعة",
+ "ما كيصداش"
+ ],
+ "answer": 2,
+ "why": "بلا ماء، الحديد ما كيصداش."
+ },
+ {
+ "q": "مسمار فماء مغلي مغطى بالزيت :",
+ "options": [
+ "كيصدأ",
+ "ما كيصداش",
+ "كيدوب"
+ ],
+ "answer": 1,
+ "why": "الماء المغلي ما بقاش فيه أوكسجين مداب، إذن ما كاينش الصدأ."
+ },
+ {
+ "q": "الماء المالح، بالنسبة للصدأ :",
+ "options": [
+ "كيسرّعو",
+ "كيمنعو",
+ "ما كيبدل والو"
+ ],
+ "answer": 0,
+ "why": "الملح كيسرّع الصدأ."
+ },
+ {
+ "q": "الصدأ طبقة :",
+ "options": [
+ "غير مسامية",
+ "مسامية",
+ "حامية"
+ ],
+ "answer": 1,
+ "why": "الصدأ طبقة مسامية."
+ },
+ {
+ "q": "بسباب الصدأ المسامي، الحديد :",
+ "options": [
+ "كيوَلّي inox",
+ "محمي",
+ "كيتآكل من الداخل"
+ ],
+ "answer": 2,
+ "why": "الهواء والماء كيدوزو من الصدأ، والحديد كيتآكل من الداخل."
+ },
+ {
+ "q": "الصوف ديال الحديد المحروق فـO2 كيعطي :",
+ "options": [
+ "الصدأ Fe2O3",
+ "الألومين",
+ "أوكسيد مغناطيسي Fe3O4"
+ ],
+ "answer": 2,
+ "why": "احتراق الحديد فـO2 كيعطي الأوكسيد المغناطيسي Fe3O4."
+ },
+ {
+ "q": "الألومنيوم فالهواء كيتغطى :",
+ "options": [
+ "بـ vert-de-gris",
+ "بالصدأ",
+ "بالألومين"
+ ],
+ "answer": 2,
+ "why": "الألومنيوم كيتغطى بطبقة ديال الألومين."
+ },
+ {
+ "q": "الصيغة ديال الألومين هي :",
+ "options": [
+ "Al2O3",
+ "Al3O2",
+ "AlO"
+ ],
+ "answer": 0,
+ "why": "الألومين هو Al2O3."
+ },
+ {
+ "q": "الطبقة ديال الألومين :",
+ "options": [
+ "مسامية",
+ "غير مسامية، كتحمي",
+ "بني محمر"
+ ],
+ "answer": 1,
+ "why": "الألومين غير مسامي وكيحمي المعدن."
+ },
+ {
+ "q": "طنجرة الألومنيوم كتدوم مدة طويلة حيت :",
+ "options": [
+ "ما كاينش تفاعل",
+ "مصبوغة",
+ "الألومين كيحميها"
+ ],
+ "answer": 2,
+ "why": "طبقة الألومين كتحمي الألومنيوم."
+ },
+ {
+ "q": "النحاس فالهواء الرطب كيتغطى :",
+ "options": [
+ "بالصدأ",
+ "بالألومين",
+ "بطبقة خضراء (vert-de-gris)"
+ ],
+ "answer": 2,
+ "why": "النحاس كيتغطى بـ vert-de-gris فالهواء الرطب."
+ },
+ {
+ "q": "vert-de-gris كيحمي :",
+ "options": [
+ "النحاس",
+ "الزنك",
+ "الحديد"
+ ],
+ "answer": 0,
+ "why": "vert-de-gris كيحمي النحاس."
+ },
+ {
+ "q": "النحاس المسخّن فالهواء كيوَلّي :",
+ "options": [
+ "أخضر",
+ "أبيض",
+ "كحل، أوكسيد CuO"
+ ],
+ "answer": 2,
+ "why": "النحاس المسخّن كيعطي الأوكسيد الكحل CuO."
+ },
+ {
+ "q": "الصيغة ديال أوكسيد النحاس II الكحل هي :",
+ "options": [
+ "Cu2O",
+ "CuO",
+ "CuO2"
+ ],
+ "answer": 1,
+ "why": "أوكسيد النحاس II هو CuO."
+ },
+ {
+ "q": "مسحوق الزنك المسخّن كيعطي :",
+ "options": [
+ "دخان أبيض، ZnO",
+ "الصدأ",
+ "غاز أخضر"
+ ],
+ "answer": 0,
+ "why": "الزنك المسخّن كيعطي دخان أبيض ديال ZnO."
+ },
+ {
+ "q": "الصيغة ديال أوكسيد الزنك هي :",
+ "options": [
+ "Zn2O",
+ "ZnO2",
+ "ZnO"
+ ],
+ "answer": 2,
+ "why": "أوكسيد الزنك هو ZnO."
+ },
+ {
+ "q": "معادلة الصدأ موزونة :",
+ "options": [
+ "4Fe + 3O2 → 2Fe2O3",
+ "2Fe + O2 → Fe2O3",
+ "Fe + O2 → Fe2O3"
+ ],
+ "answer": 0,
+ "why": "خاصنا 4 Fe و3 O2 باش نعطيو 2 Fe2O3."
+ },
+ {
+ "q": "فـ4Fe + 3O2 → 2Fe2O3، ذرات الحديد :",
+ "options": [
+ "4 و2",
+ "4 و4",
+ "3 و3"
+ ],
+ "answer": 1,
+ "why": "4 ذرات حديد على اليسار و4 على اليمين."
+ },
+ {
+ "q": "معادلة الألومين موزونة :",
+ "options": [
+ "Al + O2 → Al2O3",
+ "2Al + 3O2 → Al2O3",
+ "4Al + 3O2 → 2Al2O3"
+ ],
+ "answer": 2,
+ "why": "4Al + 3O2 → 2Al2O3 كتحافظ على الذرات."
+ },
+ {
+ "q": "معادلة النحاس المسخّن :",
+ "options": [
+ "Cu + O2 → CuO",
+ "Cu + 2O2 → CuO",
+ "2Cu + O2 → 2CuO"
+ ],
+ "answer": 2,
+ "why": "2Cu + O2 → 2CuO."
+ },
+ {
+ "q": "معادلة الزنك المسخّن :",
+ "options": [
+ "Zn + O2 → ZnO",
+ "Zn + 2O2 → ZnO",
+ "2Zn + O2 → 2ZnO"
+ ],
+ "answer": 2,
+ "why": "2Zn + O2 → 2ZnO."
+ },
+ {
+ "q": "معادلة الصوف ديال الحديد المحروق :",
+ "options": [
+ "Fe + O2 → Fe3O4",
+ "3Fe + 2O2 → Fe3O4",
+ "4Fe + 3O2 → Fe3O4"
+ ],
+ "answer": 1,
+ "why": "3Fe + 2O2 → Fe3O4."
+ },
+ {
+ "q": "فـ2Zn + O2 → 2ZnO، ذرات الأوكسجين :",
+ "options": [
+ "2 و2",
+ "1 و2",
+ "2 و1"
+ ],
+ "answer": 0,
+ "why": "2 ذرات أوكسجين على اليسار و2 على اليمين."
+ },
+ {
+ "q": "المعاملات اللي قبل الصيغ كتخدم باش :",
+ "options": [
+ "الزين",
+ "نحافظو على الذرات",
+ "نبدلو الصيغ"
+ ],
+ "answer": 1,
+ "why": "كتخدم باش نوازنو المعادلة ونحافظو على الذرات."
+ },
+ {
+ "q": "فتفاعل كيميائي، الذرات :",
+ "options": [
+ "كتخلق",
+ "كتغبر",
+ "كتبقى محفوظة"
+ ],
+ "answer": 2,
+ "why": "الذرات كتبقى محفوظة."
+ },
+ {
+ "q": "الرمز الكيميائي ديال الحديد هو :",
+ "options": [
+ "Fer",
+ "Fe",
+ "F"
+ ],
+ "answer": 1,
+ "why": "الرمز ديال الحديد هو Fe."
+ },
+ {
+ "q": "باش نحميو الحديد، خاصنا نتجنبو الاتصال مع :",
+ "options": [
+ "الضوء",
+ "البرد",
+ "الهواء الرطب"
+ ],
+ "answer": 2,
+ "why": "الهواء الرطب هو اللي كيصدّي الحديد."
+ },
+ {
+ "q": "الصباغة كتحمي الحديد حيت :",
+ "options": [
+ "كتزيدو ثقل",
+ "كتعزلو على الهواء الرطب",
+ "كترجعو inox"
+ ],
+ "answer": 1,
+ "why": "الصباغة كتعزل الحديد على الهواء الرطب."
+ },
+ {
+ "q": "الغلفنة هي تغطية الحديد :",
+ "options": [
+ "بالصباغة",
+ "بطبقة ديال الزنك",
+ "بالبلاستيك"
+ ],
+ "answer": 1,
+ "why": "الغلفنة كتغطي الحديد بطبقة ديال الزنك."
+ },
+ {
+ "q": "السبيكة هي :",
+ "options": [
+ "معدن صافي",
+ "معادن مدابين مع بعضهم",
+ "أوكسيد"
+ ],
+ "answer": 1,
+ "why": "السبيكة هي خليط ديال معادن مدابين مع بعضهم."
+ },
+ {
+ "q": "الفولاذ هو سبيكة ديال :",
+ "options": [
+ "الحديد والكاربون",
+ "الألومنيوم والحديد",
+ "النحاس والزنك"
+ ],
+ "answer": 0,
+ "why": "الفولاذ هو الحديد مع شوية ديال الكاربون."
+ },
+ {
+ "q": "الـinox هو :",
+ "options": [
+ "فولاذ ما كيصداش",
+ "صباغة",
+ "بلاستيك"
+ ],
+ "answer": 0,
+ "why": "الـinox هو فولاذ ما كيصداش."
+ },
+ {
+ "q": "كنحرقو 5,6 g ديال الحديد مع 2,1 g ديال O2. الكتلة ديال Fe3O4 :",
+ "options": [
+ "7,7 g",
+ "3,5 g",
+ "11,2 g"
+ ],
+ "answer": 0,
+ "why": "5,6 + 2,1 = 7,7 g، الكتلة كتبقى محفوظة."
+ },
+ {
+ "q": "8,4 g ديال الحديد + 3,2 g ديال ثنائي الأوكسجين كيعطيو :",
+ "options": [
+ "11,6 g ديال الأوكسيد",
+ "5,2 g ديال الأوكسيد",
+ "8,4 g ديال الأوكسيد"
+ ],
+ "answer": 0,
+ "why": "8,4 + 3,2 = 11,6 g ديال الأوكسيد."
+ },
+ {
+ "q": "بوابة ديال الحديد قريبة من البحر كتصدا بسرعة حيت :",
+ "options": [
+ "الهواء مالح ورطب",
+ "الشمس كتشعل",
+ "كاين البرد"
+ ],
+ "answer": 0,
+ "why": "الملح والرطوبة كيسرّعو الصدأ."
+ },
+ {
+ "q": "أشمن واحد من هاد الحوايج كيصدأ؟",
+ "options": [
+ "مسمار ديال الحديد فالبرا",
+ "أنبوب ديال النحاس",
+ "طنجرة ديال الألومنيوم"
+ ],
+ "answer": 0,
+ "why": "غير الحديد كيصدأ، النحاس والألومنيوم كيكوّنو طبقة حامية."
+ }
+ ]
+ }
+ }
+ ],
+ "exams": [
+ {
+ "id": "3cr-atome-ion-controle1",
+ "kind": "controle",
+ "year": 2026,
+ "pages": [
+ "images/3c-atome-ion-controle1-p1.jpg",
+ "images/3c-atome-ion-controle1-p2.jpg"
+ ],
+ "pdf": "images/3c-atome-ion-controle1.pdf",
+ "correctionPages": [
+ "images/3c-atome-ion-controle1-correction-p1.jpg",
+ "images/3c-atome-ion-controle1-correction-p2.jpg",
+ "images/3c-atome-ion-controle1-correction-p3.jpg"
+ ],
+ "correctionPdf": "images/3c-atome-ion-controle1-correction.pdf",
+ "fr": {
+ "title": "Contrôle 1 — 1er semestre",
+ "corrige": ""
+ },
+ "ar": {
+ "title": "الفرض 1 — الدورة الأولى",
+ "corrige": ""
+ }
+ }
+ ],
+ "timetable": {
+ "days": [
+ {
+ "dow": 2,
+ "slots": [
+ {
+ "start": "16:00",
+ "end": "18:00",
+ "subject": "Physique",
+ "group": "3AC-R",
+ "room": "Labo"
+ }
+ ]
+ }
+ ]
+ }
+ }
+ }
+ },
+ "1c": {
+ "subjects": {
+ "maths": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": [
+ {
+ "id": "1c-2025-local",
+ "year": "2025",
+ "session": "",
+ "pages": [
+ "images/1c-2025-p1.jpg"
+ ],
+ "fr": {
+ "title": "Examen 2025",
+ "corrige": "Corrigé 2025."
+ },
+ "ar": {
+ "title": "امتحان 2025",
+ "corrige": "تصحيح 2025."
+ },
+ "kind": "controle"
+ }
+ ]
+ },
+ "physics": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ }
+ },
+ "timetable": {
+ "days": [
+ {
+ "dow": 1,
+ "slots": [
+ {
+ "start": "20:00",
+ "end": "21:30",
+ "subject": "Maths"
+ }
+ ]
+ },
+ {
+ "dow": 3,
+ "slots": [
+ {
+ "start": "19:00",
+ "end": "20:30",
+ "subject": "Physique"
+ }
+ ]
+ },
+ {
+ "dow": 5,
+ "slots": [
+ {
+ "start": "19:00",
+ "end": "21:00",
+ "subject": "Maths"
+ }
+ ]
+ },
+ {
+ "dow": 6,
+ "slots": [
+ {
+ "start": "14:30",
+ "end": "16:00",
+ "subject": "Physique"
+ }
+ ]
+ }
+ ]
+ }
+ },
+ "1cr": {
+ "subjects": {
+ "maths": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ },
+ "physics": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ }
+ }
+ },
+ "2c": {
+ "subjects": {
+ "maths": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ },
+ "physics": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ }
+ },
+ "timetable": {
+ "days": [
+ {
+ "dow": 1,
+ "slots": [
+ {
+ "start": "20:00",
+ "end": "21:30",
+ "subject": "Maths"
+ }
+ ]
+ },
+ {
+ "dow": 3,
+ "slots": [
+ {
+ "start": "19:00",
+ "end": "20:30",
+ "subject": "Physique"
+ }
+ ]
+ },
+ {
+ "dow": 5,
+ "slots": [
+ {
+ "start": "19:00",
+ "end": "21:00",
+ "subject": "Maths"
+ }
+ ]
+ },
+ {
+ "dow": 6,
+ "slots": [
+ {
+ "start": "14:30",
+ "end": "16:00",
+ "subject": "Physique"
+ }
+ ]
+ }
+ ]
+ }
+ },
+ "2cr": {
+ "subjects": {
+ "maths": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ },
+ "physics": {
+ "lessons": [],
+ "series": [],
+ "exercises": [],
+ "quizzes": [],
+ "exams": []
+ }
+ }
+ }
+ }
 }
