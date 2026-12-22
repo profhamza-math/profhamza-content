@@ -1,6 +1,6 @@
 {
- "version": 17,
- "updated_at": "2026-12-22T17:27:13Z",
+ "version": 18,
+ "updated_at": "2026-12-22T23:38:26Z",
  "levels": {
  "tc": {
  "subjects": {
@@ -410,6 +410,198 @@
  ]
  },
  "diagram": "images/3c-oxydation-schema.jpg"
+ },
+ {
+ "id": "3c-combustion",
+ "pages": [
+ "images/3c-combustion-p1.jpg",
+ "images/3c-combustion-p2.jpg"
+ ],
+ "pdf": "images/3c-combustion.pdf",
+ "fr": {
+ "title": "Combustion organique",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+ "Matériaux organiques : origine végétale (charbon, bois, coton...), animale (cuir, laine...) ou artificielle (plastique).",
+ "Papier brûlé : flamme jaune, gouttelettes d'eau sur les parois du tube, eau de chaux troublée (CO2), fumée noire (carbone).",
+ "Combustion incomplète du papier : Papier + O2 → H2O + CO2 + ...",
+ "Les atomes C et H des produits étaient dans le papier (conservation des atomes).",
+ "PE brûlé : flamme bleue qui devient jaune, eau de chaux troublée (CO2), buée sur le tube (eau), fumée noire (carbone).",
+ "Polyéthylène + O2 → H2O + CO2 + autres produits. PE : essentiellement atomes d'hydrogène et de carbone.",
+ "Dangers : PVC → HCl (gaz toxique, pluies acides), nylon → HCN (gaz mortel), PE → CO2 (effet de serre).",
+ "Matériau organique : essentiellement atomes H et C, souvent associés à O, parfois N, Cl..."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "Combustion de quelques matériaux organiques. Matériaux organiques : origine végétale (charbon, bois, coton...), animale (cuir, laine...) ou artificielle (plastique)."
+ },
+ {
+ "t": "p",
+ "x": "I. La combustion du papier dans l'air. 1. Expérience : brûler un morceau de papier, tube à essai au-dessus de la flamme (goutte d'eau dans le tube, eau de chaux)."
+ },
+ {
+ "t": "p",
+ "x": "2. Observation et interprétation : flamme jaune ; gouttelettes d'eau sur les parois intérieures du tube ; eau de chaux troublée : dioxyde de carbone CO2 ; fumée noire : formation du carbone."
+ },
+ {
+ "t": "p",
+ "x": "3. Conclusion : combustion incomplète, produit essentiellement eau + dioxyde de carbone."
+ },
+ {
+ "t": "fx",
+ "x": "Papier + dioxygène → eau + dioxyde de carbone + autres produits"
+ },
+ {
+ "t": "fx",
+ "x": "Papier + O2 → H2O + CO2 + ..."
+ },
+ {
+ "t": "p",
+ "x": "Atomes C et H des produits : ils étaient dans le papier (conservation des atomes)."
+ },
+ {
+ "t": "p",
+ "x": "II. La combustion du plastique : polyéthylène (PE). 1. Expérience : brûler un morceau de PE dans l'air (goutte d'eau dans le tube, eau de chaux)."
+ },
+ {
+ "t": "p",
+ "x": "2. Observation : flamme bleue qui devient jaune ; eau de chaux troublée (CO2) ; buée sur le tube (eau) ; fumée noire sur la coupelle : formation du carbone."
+ },
+ {
+ "t": "p",
+ "x": "3. Conclusion : la combustion du polyéthylène produit essentiellement de l'eau et du dioxyde de carbone. Bilan :"
+ },
+ {
+ "t": "fx",
+ "x": "Polyéthylène + dioxygène → eau + dioxyde de carbone + autres produits"
+ },
+ {
+ "t": "fx",
+ "x": "Polyéthylène + O2 → H2O + CO2 + autres produits"
+ },
+ {
+ "t": "p",
+ "x": "PE : essentiellement atomes d'hydrogène et de carbone."
+ },
+ {
+ "t": "p",
+ "x": "III. Dangers de la combustion des matériaux organiques. Certains produits sont négatifs pour la santé et l'environnement :"
+ },
+ {
+ "t": "p",
+ "x": "Polychlorure de vinyle (PVC) → chlorure d'hydrogène HCl : gaz toxique, attaque les poumons ; pluies acides, détruit la végétation."
+ },
+ {
+ "t": "p",
+ "x": "Nylon → cyanure d'hydrogène HCN : gaz mortel pour l'être humain."
+ },
+ {
+ "t": "p",
+ "x": "Polyéthylène (PE) → dioxyde de carbone CO2 : favorise l'effet de serre."
+ },
+ {
+ "t": "p",
+ "x": "Conclusion générale. Combustion d'un matériau organique : produit CO2, vapeur d'eau H2O et parfois substances toxiques (carbone, acide chlorhydrique, acide cyanhydrique...). Matériau organique : essentiellement atomes H et C, souvent associés à O, parfois N, Cl..."
+ },
+ {
+ "t": "p",
+ "x": "Exercice d'application. Résultat de la combustion du nylon : vapeur d'eau, dioxyde de carbone et cyanure d'hydrogène HCN. 1. Comment détecter le dioxyde de carbone ? 2. Quels atomes entrent dans le nylon ? 3. Le nylon est-il organique ? Justifier. 4. Où est le danger de brûler le nylon ?"
+ }
+ ]
+ },
+ "ar": {
+ "title": "الاحتراق العضوي",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+ "المواد العضوية: أصل نباتي (الفحم، الخشب، القطن...)، حيواني (الجلد، الصوف...) ولا اصطناعي (البلاستيك).",
+ "الورق المحروق: لهب أصفر، قطرات ماء على جوانب الأنبوب، ماء الجير تعكّر (CO2)، دخان أسود (الكربون).",
+ "احتراق غير كامل ديال الورق: الورق + O2 → H2O + CO2 + ...",
+ "ذرات C و H فالنواتج كانت فالورق (انحفاظ الذرات).",
+ "PE المحروق: لهب أزرق كيولّي أصفر، ماء الجير تعكّر (CO2)، ضبابة على الأنبوب (ماء)، دخان أسود (الكربون).",
+ "البولي إيثيلين + O2 → H2O + CO2 + مواد أخرى. PE: بالأساس ذرات الهيدروجين والكربون.",
+ "الأخطار: PVC → HCl (غاز سام، أمطار حمضية)، النيلون → HCN (غاز قاتل)، PE → CO2 (مفعول الدفيئة).",
+ "المادة العضوية: بالأساس ذرات H و C، غالباً مرتبطة بـ O، وأحياناً N و Cl..."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "احتراق بعض المواد العضوية. المواد العضوية: أصل نباتي (الفحم، الخشب، القطن...)، حيواني (الجلد، الصوف...) ولا اصطناعي (البلاستيك)."
+ },
+ {
+ "t": "p",
+ "x": "I. احتراق الورق في الهواء. 1. التجربة: نحرق قطعة ديال الورق، وأنبوب الاختبار فوق اللهب (قطرة ماء فالأنبوب، ماء الجير)."
+ },
+ {
+ "t": "p",
+ "x": "2. الملاحظة والتفسير: لهب أصفر؛ قطرات ماء على الجوانب الداخلية ديال الأنبوب؛ ماء الجير تعكّر: ثنائي أوكسيد الكربون CO2؛ دخان أسود: تكوّن الكربون."
+ },
+ {
+ "t": "p",
+ "x": "3. الاستنتاج: احتراق غير كامل، كينتج بالأساس الماء + ثنائي أوكسيد الكربون."
+ },
+ {
+ "t": "fx",
+ "x": "الورق + ثنائي الأوكسجين → ماء + ثنائي أوكسيد الكربون + مواد أخرى"
+ },
+ {
+ "t": "fx",
+ "x": "الورق + O2 → H2O + CO2 + ..."
+ },
+ {
+ "t": "p",
+ "x": "ذرات C و H فالنواتج: كانت فالورق (انحفاظ الذرات)."
+ },
+ {
+ "t": "p",
+ "x": "II. احتراق البلاستيك: البولي إيثيلين (PE). 1. التجربة: نحرق قطعة ديال PE فالهواء (قطرة ماء فالأنبوب، ماء الجير)."
+ },
+ {
+ "t": "p",
+ "x": "2. الملاحظة: لهب أزرق كيولّي أصفر؛ ماء الجير تعكّر (CO2)؛ ضبابة على الأنبوب (ماء)؛ دخان أسود على الكوبيل: تكوّن الكربون."
+ },
+ {
+ "t": "p",
+ "x": "3. الاستنتاج: احتراق البولي إيثيلين كينتج بالأساس الماء وثنائي أوكسيد الكربون. الحصيلة:"
+ },
+ {
+ "t": "fx",
+ "x": "البولي إيثيلين + ثنائي الأوكسجين → ماء + ثنائي أوكسيد الكربون + مواد أخرى"
+ },
+ {
+ "t": "fx",
+ "x": "البولي إيثيلين + O2 → H2O + CO2 + مواد أخرى"
+ },
+ {
+ "t": "p",
+ "x": "PE: بالأساس ذرات الهيدروجين والكربون."
+ },
+ {
+ "t": "p",
+ "x": "III. أخطار احتراق المواد العضوية. بعض النواتج ضارة بالصحة والبيئة:"
+ },
+ {
+ "t": "p",
+ "x": "بولي كلوريد الفينيل (PVC) → كلوريد الهيدروجين HCl: غاز سام، كيهجم على الرئتين؛ أمطار حمضية، كتخرب النبات."
+ },
+ {
+ "t": "p",
+ "x": "النيلون → سيانيد الهيدروجين HCN: غاز قاتل للإنسان."
+ },
+ {
+ "t": "p",
+ "x": "البولي إيثيلين (PE) → ثنائي أوكسيد الكربون CO2: كيشجّع مفعول الدفيئة."
+ },
+ {
+ "t": "p",
+ "x": "الاستنتاج العام. احتراق مادة عضوية: كينتج CO2، بخار الماء H2O وأحياناً مواد سامة (الكربون، حمض كلور الماء، حمض السيانيد...). المادة العضوية: بالأساس ذرات H و C، غالباً مرتبطة بـ O، وأحياناً N و Cl..."
+ },
+ {
+ "t": "p",
+ "x": "تمرين تطبيقي. نتيجة احتراق النيلون: بخار الماء، ثنائي أوكسيد الكربون وسيانيد الهيدروجين HCN. 1. كيفاش نكشفو على ثنائي أوكسيد الكربون؟ 2. أشمن ذرات كاينة فالنيلون؟ 3. واش النيلون عضوي؟ علّل. 4. فين كاين الخطر فحرق النيلون؟"
+ }
+ ]
+ }
  }
  ],
  "series": [],
