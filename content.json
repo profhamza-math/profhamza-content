@@ -1,5 +1,527 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-22T12:25:00Z",
-  "levels": {}
+  "version": 6,
+  "updated_at": "2026-12-22T12:55:55Z",
+  "levels": {
+    "tc": {
+      "subjects": {
+        "maths": {
+          "lessons": [
+            {
+              "id": "tc-sets",
+              "cover": "images/tc-sets.jpg",
+              "diagram": "images/tc-sets-diagram.png",
+              "video": "https://www.facebook.com/ProfHamzaYoussoufia",
+              "fr": {
+                "title": "Les ensembles",
+                "kicker": "Tronc commun · Leçon 1",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "x": "Un ensemble est une collection d'objets appelés éléments."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "x ∈ A    ·    x ∉ A    ·    A ⊂ B"
+                  }
+                ],
+                "summary": [
+                  "Un ensemble s'écrit entre accolades { }.",
+                  "ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ."
+                ]
+              },
+              "ar": {
+                "title": "المجموعات",
+                "kicker": "الجذع المشترك · الدرس 1",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "x": "المجموعة هي تجميعة ديال أشياء."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "x ∈ A    ·    x ∉ A    ·    A ⊂ B"
+                  }
+                ],
+                "summary": [
+                  "المجموعة كتكتب بين قوسين { }."
+                ]
+              }
+            }
+          ],
+          "series": [
+            {
+              "id": "tc-sets-s1",
+              "fr": {
+                "title": "Série 1 — Les ensembles",
+                "exercises": [
+                  {
+                    "q": "Soit A = {1, 3, 5, 7} et B = {3, 5}. A-t-on B ⊂ A ?",
+                    "a": "Oui : 3 ∈ A et 5 ∈ A."
+                  }
+                ]
+              },
+              "ar": {
+                "title": "السلسلة 1 — المجموعات",
+                "exercises": [
+                  {
+                    "q": "خدينا A = {1,3,5,7} و B = {3,5}. واش B ⊂ A؟",
+                    "a": "إيه، حيت 3 و 5 كاينين ف A."
+                  }
+                ]
+              }
+            }
+          ],
+          "exercises": [],
+          "quizzes": [
+            {
+              "id": "tc-sets-q1",
+              "fr": {
+                "title": "Quiz — Les ensembles",
+                "questions": [
+                  {
+                    "q": "Combien vaut 2 + 2 ?",
+                    "options": [
+                      "3",
+                      "4",
+                      "5"
+                    ],
+                    "answer": 1,
+                    "why": "2 + 2 = 4."
+                  }
+                ]
+              },
+              "ar": {
+                "title": "كويز — المجموعات",
+                "questions": [
+                  {
+                    "q": "شحال كيدير 2 + 2؟",
+                    "options": [
+                      "3",
+                      "4",
+                      "5"
+                    ],
+                    "answer": 1,
+                    "why": "2 + 2 = 4."
+                  }
+                ]
+              }
+            }
+          ],
+          "exams": []
+        },
+        "physics": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        }
+      },
+      "timetable": {
+        "days": [
+          {
+            "dow": 2,
+            "slots": [
+              {
+                "start": "19:00",
+                "end": "20:30",
+                "subject": "Maths"
+              }
+            ]
+          },
+          {
+            "dow": 4,
+            "slots": [
+              {
+                "start": "19:00",
+                "end": "20:30",
+                "subject": "Physique"
+              }
+            ]
+          },
+          {
+            "dow": 6,
+            "slots": [
+              {
+                "start": "16:00",
+                "end": "18:00",
+                "subject": "Maths"
+              }
+            ]
+          },
+          {
+            "dow": 7,
+            "slots": [
+              {
+                "start": "18:00",
+                "end": "20:00",
+                "subject": "Physique"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "3c": {
+      "subjects": {
+        "maths": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": [
+            {
+              "id": "3c-controle-1",
+              "kind": "controle",
+              "year": "2025",
+              "session": "1er semestre",
+              "pages": [
+                "images/3c-controle-1-p1.jpg"
+              ],
+              "fr": {
+                "title": "Contrôle 1 — 1er semestre",
+                "corrige": "Exercice 1 : …"
+              },
+              "ar": {
+                "title": "الفرض 1 — الدورة الأولى",
+                "corrige": "التمرين 1: …"
+              }
+            },
+            {
+              "id": "3c-2025-local",
+              "kind": "local",
+              "year": "2025",
+              "session": "Session normale",
+              "pages": [
+                "images/3c-2025-local-p1.jpg",
+                "images/3c-2025-local-p2.jpg",
+                "images/3c-2025-local-p3.jpg"
+              ],
+              "pdf": "images/3c-2025-local.pdf",
+              "fr": {
+                "title": "Examen local 2025 — Youssoufia",
+                "corrige": "Exercice 1 : a = 3 et b = -2."
+              },
+              "ar": {
+                "title": "امتحان محلي 2025 — اليوسفية",
+                "corrige": "التمرين 1: a = 3 و b = -2."
+              }
+            },
+            {
+              "id": "3c-2024-regional",
+              "kind": "regional",
+              "year": "2024",
+              "session": "Session normale",
+              "pages": [
+                "images/3c-2024-regional-p1.jpg",
+                "images/3c-2024-regional-p2.jpg"
+              ],
+              "pdf": "images/3c-2024-regional.pdf",
+              "fr": {
+                "title": "Examen régional 2024 — Marrakech-Safi",
+                "corrige": "Corrigé régional 2024."
+              },
+              "ar": {
+                "title": "امتحان جهوي 2024 — مراكش آسفي",
+                "corrige": "تصحيح جهوي 2024."
+              }
+            }
+          ]
+        },
+        "physics": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        }
+      },
+      "timetable": {
+        "days": [
+          {
+            "dow": 2,
+            "slots": [
+              {
+                "start": "20:15",
+                "end": "22:00",
+                "subject": "Maths"
+              }
+            ]
+          },
+          {
+            "dow": 4,
+            "slots": [
+              {
+                "start": "20:15",
+                "end": "22:00",
+                "subject": "Physique"
+              }
+            ]
+          },
+          {
+            "dow": 6,
+            "slots": [
+              {
+                "start": "18:00",
+                "end": "20:00",
+                "subject": "Maths"
+              }
+            ]
+          },
+          {
+            "dow": 7,
+            "slots": [
+              {
+                "start": "16:00",
+                "end": "18:00",
+                "subject": "Physique"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "3cr": {
+      "subjects": {
+        "maths": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        },
+        "physics": {
+          "lessons": [
+            {
+              "id": "3cr-phy-ohm",
+              "fr": {
+                "title": "La loi d'Ohm",
+                "kicker": "3ème année الرائد · Physique · Leçon 1",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "x": "U = R × I"
+                  }
+                ],
+                "summary": [
+                  "U en volts, R en ohms, I en ampères."
+                ]
+              },
+              "ar": {
+                "title": "قانون أوم",
+                "kicker": "الثالثة إعدادي الرائد · فيزياء · الدرس 1",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "x": "U = R × I"
+                  }
+                ],
+                "summary": [
+                  "U بالفولط، R بالأوم، I بالأمبير."
+                ]
+              }
+            }
+          ],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": [],
+          "timetable": {
+            "days": [
+              {
+                "dow": 2,
+                "slots": [
+                  {
+                    "start": "16:00",
+                    "end": "18:00",
+                    "subject": "Physique",
+                    "group": "3AC-R",
+                    "room": "Labo"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "1c": {
+      "subjects": {
+        "maths": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": [
+            {
+              "id": "1c-2025-local",
+              "year": "2025",
+              "session": "",
+              "pages": [
+                "images/1c-2025-p1.jpg"
+              ],
+              "fr": {
+                "title": "Examen 2025",
+                "corrige": "Corrigé 2025."
+              },
+              "ar": {
+                "title": "امتحان 2025",
+                "corrige": "تصحيح 2025."
+              },
+              "kind": "controle"
+            }
+          ]
+        },
+        "physics": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        }
+      },
+      "timetable": {
+        "days": [
+          {
+            "dow": 1,
+            "slots": [
+              {
+                "start": "20:00",
+                "end": "21:30",
+                "subject": "Maths"
+              }
+            ]
+          },
+          {
+            "dow": 3,
+            "slots": [
+              {
+                "start": "19:00",
+                "end": "20:30",
+                "subject": "Physique"
+              }
+            ]
+          },
+          {
+            "dow": 5,
+            "slots": [
+              {
+                "start": "19:00",
+                "end": "21:00",
+                "subject": "Maths"
+              }
+            ]
+          },
+          {
+            "dow": 6,
+            "slots": [
+              {
+                "start": "14:30",
+                "end": "16:00",
+                "subject": "Physique"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "1cr": {
+      "subjects": {
+        "maths": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        },
+        "physics": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        }
+      }
+    },
+    "2c": {
+      "subjects": {
+        "maths": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        },
+        "physics": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        }
+      },
+      "timetable": {
+        "days": [
+          {
+            "dow": 1,
+            "slots": [
+              {
+                "start": "20:00",
+                "end": "21:30",
+                "subject": "Maths"
+              }
+            ]
+          },
+          {
+            "dow": 3,
+            "slots": [
+              {
+                "start": "19:00",
+                "end": "20:30",
+                "subject": "Physique"
+              }
+            ]
+          },
+          {
+            "dow": 5,
+            "slots": [
+              {
+                "start": "19:00",
+                "end": "21:00",
+                "subject": "Maths"
+              }
+            ]
+          },
+          {
+            "dow": 6,
+            "slots": [
+              {
+                "start": "14:30",
+                "end": "16:00",
+                "subject": "Physique"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "2cr": {
+      "subjects": {
+        "maths": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        },
+        "physics": {
+          "lessons": [],
+          "series": [],
+          "exercises": [],
+          "quizzes": [],
+          "exams": []
+        }
+      }
+    }
+  }
 }
