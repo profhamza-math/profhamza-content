@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updated_at": "2026-12-22T15:20:00Z",
+  "version": 8,
+  "updated_at": "2026-12-22T15:22:56Z",
   "levels": {
     "tc": {
       "subjects": {
@@ -309,8 +309,140 @@
               }
             }
           ],
-          "series": [],
-          "exercises": [],
+          "series": [
+            {
+              "id": "3c-atome-ion-ex1-sol",
+              "fr": {
+                "title": "Série 1 — corrigé",
+                "kicker": "3ème collège · Physique-Chimie",
+                "exercises": [
+                  {
+                    "q": "Dire si chaque affirmation est vraie ou fausse.",
+                    "a": "1) Faux : l'atome est beaucoup plus grand que son noyau. 2) Faux : un atome est neutre. 3) Vrai : l'électron se note e⁻ et porte la charge −e. 4) Vrai : un ion monoatomique contient un seul atome. 5) Faux : un anion a gagné un ou plusieurs électrons. 6) Faux : un cation a perdu un ou plusieurs électrons."
+                  },
+                  {
+                    "q": "Compléter les phrases sur l'atome, ses charges et Z.",
+                    "a": "a) Un noyau ; un nuage électronique. b) Positive. c) Négative ; notée −e. d) Nulle. e) Le numéro atomique. f) Gagné ou perdu un ou plusieurs électrons."
+                  },
+                  {
+                    "q": "Compléter le tableau des charges pour H, C, Fe, Ca et Cl.",
+                    "a": "Pour un atome neutre, Z est le nombre d'électrons et le nombre de charges positives du noyau ; charge des électrons = −Z·e, charge du noyau = +Z·e et charge totale = 0. H : Z=1, électrons −1e, noyau +1e, total 0e. C : −6e d'électrons donne Z=6, noyau +6e, total 0e. Fe : Z=26, électrons −26e, noyau +26e, total 0e. Ca : Z=20, électrons −20e, noyau +20e, total 0e. Cl : noyau +17e donne Z=17, électrons −17e, total 0e."
+                  },
+                  {
+                    "q": "Relier chaque notion à son symbole.",
+                    "a": "Symbole de l'électron → e⁻ ; charge d'un électron → −e ; charge élémentaire → e ; symbole de l'atome d'hydrogène → H."
+                  },
+                  {
+                    "q": "Pour l'atome neutre O de Z=8, trouver le nombre et la charge des électrons, puis la charge du noyau.",
+                    "a": "Un atome neutre a Z électrons : O a donc 8 électrons. Leur charge est −8e. Le noyau porte +8e. La somme vaut +8e−8e=0, ce qui confirme la neutralité."
+                  },
+                  {
+                    "q": "Classer les ions comme cations ou anions, monoatomiques ou polyatomiques.",
+                    "a": "Cations monoatomiques : Cu²⁺, Fe³⁺. Cations polyatomiques : H₃O⁺, NH₄⁺. Anions monoatomiques : S²⁻, N³⁻. Anions polyatomiques : OH⁻, CO₃²⁻. Un cation est positif ; un anion est négatif."
+                  },
+                  {
+                    "q": "Déterminer les charges et la formule de l'ion obtenu quand Al (Z=13) perd 3 électrons.",
+                    "a": "L'atome neutre a 13 électrons, de charge −13e, et son noyau porte +13e puisque Z=13. Après la perte de 3 électrons, l'ion garde 13 protons au noyau et possède 13−3=10 électrons, de charge −10e. Charge de l'ion = +13e+(−10e)=+3e ; sa formule est Al³⁺."
+                  },
+                  {
+                    "q": "Pour Fe (Z=26), déterminer la charge électronique de l'atome et la charge du noyau de l'ion après perte de 3 électrons.",
+                    "a": "L'atome neutre possède 26 électrons, donc leur charge est −26e. En perdant 3 électrons, il devient Fe³⁺ et garde le même noyau, de charge +26e. L'ion a 23 électrons (charge −23e) ; sa charge totale est +26e−23e=+3e."
+                  },
+                  {
+                    "q": "Pour Zn (Z=30), déterminer la charge électronique de l'atome et la formule de l'ion après perte de 2 électrons.",
+                    "a": "L'atome neutre a 30 électrons, de charge −30e. Après la perte de 2 électrons, il en reste 28, de charge −28e ; le noyau reste à +30e. La charge totale vaut +30e−28e=+2e : l'ion est Zn²⁺."
+                  },
+                  {
+                    "q": "Le soufre (Z=16) gagne 2 électrons. Donner la formule et le type de l'ion.",
+                    "a": "Après le gain, l'ion possède 16+2=18 électrons, de charge −18e. Son noyau porte +16e. La charge totale est +16e−18e=−2e : sa formule est S²⁻ et c'est un anion."
+                  },
+                  {
+                    "q": "Pour Cu (Z=29), trouver les charges de l'atome et de l'ion formé après perte de 2 électrons.",
+                    "a": "L'atome neutre a 29 électrons, de charge −29e, et son noyau porte +29e. Après la perte de 2 électrons, l'ion a 27 électrons, de charge −27e ; son noyau reste à +29e. Charge totale = +29e−27e=+2e. L'ion est Cu²⁺, un cation."
+                  },
+                  {
+                    "q": "Compléter le tableau récapitulatif pour Zn, Cl, N et F.",
+                    "a": "Règles : Z donne le nombre d'électrons de l'atome neutre et les charges positives du noyau ; charge électronique = −Z·e ; charge du noyau = +Z·e ; charge de l'ion = charge du noyau + charge de ses électrons. Zn : Z=30, atome −30e/+30e ; ion à 28 électrons, −28e/+30e, Zn²⁺, charge +2e. Cl : Z=17, atome −17e/+17e ; ion à 18 électrons, −18e/+17e, Cl⁻, charge −1e. N : noyau +7e donne Z=7, atome −7e ; N³⁻ a 10 électrons, −10e/+7e, charge −3e. F : charge atomique −9e donne Z=9 et noyau +9e ; l'ion à 10 électrons a une charge électronique −10e, donc F⁻, charge −1e."
+                  }
+                ]
+              },
+              "ar": {
+                "title": "السلسلة 1 — التصحيح",
+                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+                "exercises": [
+                  {
+                    "q": "بيّن هل كل عبارة صحيحة أم خاطئة.",
+                    "a": "1) خاطئة: الذرة أكبر بكثير من نواتها. 2) خاطئة: الذرة متعادلة كهربائيا. 3) صحيحة: رمز الإلكترون e⁻ وشحنته −e. 4) صحيحة: الأيون الأحادي الذرة يتكون من ذرة واحدة. 5) خاطئة: الأنيون اكتسب إلكترونا أو أكثر. 6) خاطئة: الكاتيون فقد إلكترونا أو أكثر."
+                  },
+                  {
+                    "q": "أكمل العبارات حول الذرة وشحناتها والعدد Z.",
+                    "a": "أ) نواة؛ سحابة إلكترونية. ب) موجبة. ج) سالبة؛ ويرمز لها بـ −e. د) منعدمة. هـ) العدد الذري. و) اكتسب أو فقد إلكترونا أو أكثر."
+                  },
+                  {
+                    "q": "أكمل جدول الشحنات للذرات H وC وFe وCa وCl.",
+                    "a": "في الذرة المتعادلة، Z هو عدد الإلكترونات وعدد الشحنات الموجبة في النواة؛ شحنة الإلكترونات = −Z·e، وشحنة النواة = +Z·e، والشحنة الكلية = 0. H: ‏Z=1، الإلكترونات −1e، النواة +1e، المجموع 0e. C: شحنة الإلكترونات −6e، إذن Z=6، والنواة +6e، والمجموع 0e. Fe: ‏Z=26، الإلكترونات −26e، النواة +26e، والمجموع 0e. Ca: ‏Z=20، الإلكترونات −20e، النواة +20e، والمجموع 0e. Cl: النواة +17e، إذن Z=17، والإلكترونات −17e، والمجموع 0e."
+                  },
+                  {
+                    "q": "صل كل مفهوم برمزه المناسب.",
+                    "a": "رمز الإلكترون → e⁻؛ شحنة الإلكترون → −e؛ الشحنة الأولية → e؛ رمز ذرة الهيدروجين → H."
+                  },
+                  {
+                    "q": "لذرة الأكسجين المتعادلة O ذات Z=8، حدّد عدد الإلكترونات وشحناتها وشحنة النواة.",
+                    "a": "للذرة المتعادلة Z إلكترونات، إذن للأكسجين 8 إلكترونات. شحنتها −8e، وشحنة النواة +8e. المجموع +8e−8e=0، وهذا يؤكد تعادل الذرة."
+                  },
+                  {
+                    "q": "صنّف الأيونات إلى كاتيونات أو أنيونات، وأحادية أو متعددة الذرات.",
+                    "a": "كاتيونات أحادية الذرة: Cu²⁺ وFe³⁺. كاتيونات متعددة الذرات: H₃O⁺ وNH₄⁺. أنيونات أحادية الذرة: S²⁻ وN³⁻. أنيونات متعددة الذرات: OH⁻ وCO₃²⁻. الكاتيون موجب، والأنيون سالب."
+                  },
+                  {
+                    "q": "حدّد الشحنات وصيغة الأيون الناتج عن فقدان Al (Z=13) ثلاثة إلكترونات.",
+                    "a": "للذرة المتعادلة 13 إلكترونا، شحنتها −13e، والنواة شحنتها +13e لأن Z=13. بعد فقدان 3 إلكترونات تبقى النواة كما هي، ويصبح عدد الإلكترونات 13−3=10، وشحنتها −10e. شحنة الأيون = +13e+(−10e)=+3e؛ صيغته Al³⁺."
+                  },
+                  {
+                    "q": "لـFe (Z=26)، حدّد شحنة إلكترونات الذرة وشحنة نواة الأيون بعد فقدان 3 إلكترونات.",
+                    "a": "للذرة المتعادلة 26 إلكترونا، فشحنة إلكتروناتها −26e. بعد فقدان 3 إلكترونات تصبح Fe³⁺ وتبقى شحنة نواتها +26e. للأيون 23 إلكترونا، شحنتها −23e؛ والشحنة الكلية +26e−23e=+3e."
+                  },
+                  {
+                    "q": "لـZn (Z=30)، حدّد شحنة إلكترونات الذرة وصيغة الأيون بعد فقدان إلكترونين.",
+                    "a": "للذرة المتعادلة 30 إلكترونا، وشحنتها −30e. بعد فقدان إلكترونين يبقى 28 إلكترونا، شحنتها −28e، وتظل شحنة النواة +30e. الشحنة الكلية +30e−28e=+2e؛ إذن الأيون Zn²⁺."
+                  },
+                  {
+                    "q": "اكتسب الكبريت (Z=16) إلكترونين. أعط صيغة الأيون ونوعه.",
+                    "a": "بعد الاكتساب يصبح للأيون 16+2=18 إلكترونا، وشحنتها −18e. شحنة النواة +16e. الشحنة الكلية +16e−18e=−2e؛ إذن صيغته S²⁻ وهو أنيون."
+                  },
+                  {
+                    "q": "لـCu (Z=29)، احسب شحنات الذرة والأيون الناتج بعد فقدان إلكترونين.",
+                    "a": "للذرة المتعادلة 29 إلكترونا، شحنتها −29e، والنواة شحنتها +29e. بعد فقدان إلكترونين يصبح للأيون 27 إلكترونا، شحنتها −27e، وتبقى النواة +29e. الشحنة الكلية +29e−27e=+2e؛ الأيون Cu²⁺ وهو كاتيون."
+                  },
+                  {
+                    "q": "أكمل الجدول التلخيصي للعناصر Zn وCl وN وF.",
+                    "a": "القواعد: في الذرة المتعادلة يساوي Z عدد الإلكترونات وعدد الشحنات الموجبة للنواة؛ شحنة الإلكترونات = −Z·e؛ شحنة النواة = +Z·e؛ شحنة الأيون = شحنة النواة + شحنة إلكتروناته. Zn: ‏Z=30؛ الذرة −30e/+30e؛ للأيون 28 إلكترونا، −28e/+30e، صيغته Zn²⁺ وشحنته +2e. Cl: ‏Z=17؛ الذرة −17e/+17e؛ للأيون 18 إلكترونا، −18e/+17e، صيغته Cl⁻ وشحنته −1e. N: النواة +7e، إذن Z=7 والذرة −7e؛ للأيون N³⁻ عشرة إلكترونات، −10e/+7e، وشحنته −3e. F: شحنة الذرة −9e، إذن Z=9 والنواة +9e؛ للأيون 10 إلكترونات وشحنتها −10e، لذا صيغته F⁻ وشحنته −1e."
+                  }
+                ]
+              }
+            }
+          ],
+          "exercises": [
+            {
+              "id": "3c-atome-ion-ex1",
+              "pages": [
+                "images/3c-atome-ion-ex1-p1.jpg",
+                "images/3c-atome-ion-ex1-p2.jpg",
+                "images/3c-atome-ion-ex1-p3.jpg"
+              ],
+              "pdf": "images/3c-atome-ion-ex1.pdf",
+              "fr": {
+                "title": "Série d'exercices 1 — Les atomes et les ions",
+                "kicker": "3ème collège · Physique-Chimie",
+                "exercises": []
+              },
+              "ar": {
+                "title": "سلسلة تمارين 1 — الذرة والأيونات",
+                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+                "exercises": []
+              }
+            }
+          ],
           "quizzes": [],
           "exams": []
         }
