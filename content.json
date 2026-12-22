@@ -1,6 +1,6 @@
 {
- "version": 18,
- "updated_at": "2026-12-22T23:38:26Z",
+ "version": 19,
+ "updated_at": "2026-12-22T23:44:01Z",
  "levels": {
  "tc": {
  "subjects": {
@@ -2115,6 +2115,1019 @@
  }
  ]
  }
+ },
+ {
+  "id": "3c-combustion-quiz",
+  "fr": {
+   "title": "Quiz — Combustion organique",
+   "questions": [
+    {
+     "q": "Un matériau organique contient surtout :",
+     "options": [
+      "fer et zinc",
+      "carbone et hydrogène",
+      "sel et sable"
+     ],
+     "answer": 1,
+     "why": "Un matériau organique contient essentiellement des atomes de carbone et d'hydrogène."
+    },
+    {
+     "q": "Lequel est un matériau organique ?",
+     "options": [
+      "le verre",
+      "le fer",
+      "le papier"
+     ],
+     "answer": 2,
+     "why": "Le papier est organique (origine végétale) ; le verre et le fer ne le sont pas."
+    },
+    {
+     "q": "Lequel n'est pas organique ?",
+     "options": [
+      "le sable",
+      "le bois",
+      "le plastique"
+     ],
+     "answer": 0,
+     "why": "Le sable est un matériau minéral (silice) ; le bois et le plastique sont organiques."
+    },
+    {
+     "q": "Origine végétale :",
+     "options": [
+      "cuir et laine",
+      "bois et coton",
+      "plastique"
+     ],
+     "answer": 1,
+     "why": "Le bois et le coton viennent des végétaux ; le cuir et la laine viennent des animaux."
+    },
+    {
+     "q": "Origine animale :",
+     "options": [
+      "cuir et laine",
+      "bois et charbon",
+      "polyéthylène"
+     ],
+     "answer": 0,
+     "why": "Le cuir et la laine viennent des animaux ; le bois et le charbon sont végétaux."
+    },
+    {
+     "q": "Le plastique est un matériau :",
+     "options": [
+      "naturel minéral",
+      "métallique",
+      "artificiel organique"
+     ],
+     "answer": 2,
+     "why": "Le plastique est un matériau organique fabriqué par l'homme, donc artificiel."
+    },
+    {
+     "q": "Une combustion est une réaction avec :",
+     "options": [
+      "le dioxygène O2",
+      "le diazote",
+      "l'eau"
+     ],
+     "answer": 0,
+     "why": "Une combustion est une réaction chimique avec le dioxygène O2."
+    },
+    {
+     "q": "Le combustible est la matière qui :",
+     "options": [
+      "brûle",
+      "donne O2",
+      "éteint le feu"
+     ],
+     "answer": 0,
+     "why": "Le combustible est la matière qui brûle ; le dioxygène est le comburant."
+    },
+    {
+     "q": "Le comburant de l'air est :",
+     "options": [
+      "le diazote",
+      "le dioxygène",
+      "le CO2"
+     ],
+     "answer": 1,
+     "why": "Le comburant est le dioxygène de l'air, qui entretient la combustion."
+    },
+    {
+     "q": "La combustion dégage surtout :",
+     "options": [
+      "du froid",
+      "de la chaleur",
+      "de l'électricité"
+     ],
+     "answer": 1,
+     "why": "La combustion est exothermique : elle dégage surtout de la chaleur."
+    },
+    {
+     "q": "Le papier brûle avec une flamme :",
+     "options": [
+      "bleue",
+      "verte",
+      "jaune"
+     ],
+     "answer": 2,
+     "why": "Dans l'expérience du papier, la flamme observée est jaune."
+    },
+    {
+     "q": "Gouttelettes sur le tube froid = formation :",
+     "options": [
+      "de CO2",
+      "d'oxygène",
+      "d'eau"
+     ],
+     "answer": 2,
+     "why": "Les gouttelettes sur les parois du tube froid sont de l'eau."
+    },
+    {
+     "q": "L'eau de chaux troublée prouve :",
+     "options": [
+      "l'eau",
+      "le CO2",
+      "le carbone"
+     ],
+     "answer": 1,
+     "why": "L'eau de chaux se trouble en présence de dioxyde de carbone CO2."
+    },
+    {
+     "q": "La fumée noire indique la formation :",
+     "options": [
+      "du carbone",
+      "de l'eau",
+      "du dioxygène"
+     ],
+     "answer": 0,
+     "why": "La fumée noire est due à la formation de carbone."
+    },
+    {
+     "q": "La combustion du papier est :",
+     "options": [
+      "incomplète",
+      "complète",
+      "sans O2"
+     ],
+     "answer": 0,
+     "why": "La fumée noire montre qu'une partie du carbone n'est pas brûlée : combustion incomplète."
+    },
+    {
+     "q": "Bilan : Papier + O2 →",
+     "options": [
+      "CO2 seulement",
+      "O2 + H2",
+      "H2O + CO2 + autres"
+     ],
+     "answer": 2,
+     "why": "Le bilan est : papier + O2 → H2O + CO2 + autres produits."
+    },
+    {
+     "q": "Les atomes C et H des produits viennent :",
+     "options": [
+      "de l'air",
+      "du papier",
+      "du tube"
+     ],
+     "answer": 1,
+     "why": "Les atomes C et H des produits venaient du papier : ils s'y trouvaient."
+    },
+    {
+     "q": "Ceci prouve la loi de :",
+     "options": [
+      "conservation des atomes",
+      "gravitation",
+      "fusion"
+     ],
+     "answer": 0,
+     "why": "Les atomes se retrouvent dans les produits : c'est la conservation des atomes."
+    },
+    {
+     "q": "Dans l'expérience, le tube est placé :",
+     "options": [
+      "dans l'eau",
+      "au-dessus de la flamme",
+      "sous le papier"
+     ],
+     "answer": 1,
+     "why": "Le tube à essai est tenu au-dessus de la flamme pour recueillir l'eau et le CO2."
+    },
+    {
+     "q": "Le papier contient des atomes de :",
+     "options": [
+      "fer et cuivre",
+      "chlore seulement",
+      "carbone et hydrogène"
+     ],
+     "answer": 2,
+     "why": "Le papier est organique : il contient du carbone et de l'hydrogène."
+    },
+    {
+     "q": "P.E signifie :",
+     "options": [
+      "polychlorure",
+      "polyester",
+      "polyéthylène"
+     ],
+     "answer": 2,
+     "why": "PE est l'abréviation de polyéthylène."
+    },
+    {
+     "q": "Le polyéthylène brûle d'abord avec flamme :",
+     "options": [
+      "verte",
+      "bleue puis jaune",
+      "rouge seulement"
+     ],
+     "answer": 1,
+     "why": "La flamme du PE est d'abord bleue, puis devient jaune."
+    },
+    {
+     "q": "La buée sur le tube prouve :",
+     "options": [
+      "le CO2",
+      "le carbone",
+      "l'eau"
+     ],
+     "answer": 2,
+     "why": "La buée sur le tube est de la vapeur d'eau condensée : elle prouve la formation d'eau."
+    },
+    {
+     "q": "La suie sur la coupelle prouve :",
+     "options": [
+      "le carbone",
+      "l'eau",
+      "l'oxygène"
+     ],
+     "answer": 0,
+     "why": "La suie (fumée noire) déposée sur la coupelle est du carbone."
+    },
+    {
+     "q": "Bilan : Polyéthylène + O2 →",
+     "options": [
+      "HCl + H2O",
+      "HCN + CO2",
+      "H2O + CO2 + autres"
+     ],
+     "answer": 2,
+     "why": "Le bilan est : polyéthylène + O2 → H2O + CO2 + autres produits."
+    },
+    {
+     "q": "Le polyéthylène est constitué surtout de :",
+     "options": [
+      "Cl et N",
+      "C et H",
+      "Fe et O"
+     ],
+     "answer": 1,
+     "why": "Le polyéthylène est formé essentiellement d'atomes de carbone et d'hydrogène."
+    },
+    {
+     "q": "PVC signifie polychlorure de :",
+     "options": [
+      "méthane",
+      "vinyle",
+      "sodium"
+     ],
+     "answer": 1,
+     "why": "PVC signifie polychlorure de vinyle."
+    },
+    {
+     "q": "Le PVC brûlé dégage :",
+     "options": [
+      "HCl",
+      "HCN",
+      "O2"
+     ],
+     "answer": 0,
+     "why": "La combustion du PVC dégage du chlorure d'hydrogène HCl, gaz toxique."
+    },
+    {
+     "q": "Le nylon brûlé dégage :",
+     "options": [
+      "HCl",
+      "H2 seulement",
+      "HCN"
+     ],
+     "answer": 2,
+     "why": "La combustion du nylon dégage du cyanure d'hydrogène HCN, gaz mortel."
+    },
+    {
+     "q": "Brûler les plastiques à la maison est :",
+     "options": [
+      "sans danger",
+      "dangereux",
+      "recommandé"
+     ],
+     "answer": 1,
+     "why": "Brûler les plastiques dégage des gaz toxiques : c'est dangereux."
+    },
+    {
+     "q": "HCl est le chlorure :",
+     "options": [
+      "de carbone",
+      "de sodium",
+      "d'hydrogène"
+     ],
+     "answer": 2,
+     "why": "HCl est le chlorure d'hydrogène (acide chlorhydrique)."
+    },
+    {
+     "q": "HCl attaque surtout :",
+     "options": [
+      "les poumons",
+      "les os",
+      "les cheveux"
+     ],
+     "answer": 0,
+     "why": "HCl est un gaz toxique qui attaque surtout les poumons."
+    },
+    {
+     "q": "HCl rend les pluies :",
+     "options": [
+      "douces",
+      "salées",
+      "acides"
+     ],
+     "answer": 2,
+     "why": "HCl rejeté dans l'air rend les pluies acides et détruit la végétation."
+    },
+    {
+     "q": "HCN est le cyanure :",
+     "options": [
+      "de carbone",
+      "d'hydrogène",
+      "d'oxygène"
+     ],
+     "answer": 1,
+     "why": "HCN est le cyanure d'hydrogène (acide cyanhydrique)."
+    },
+    {
+     "q": "HCN est un gaz :",
+     "options": [
+      "sans danger",
+      "mortel",
+      "coloré vert"
+     ],
+     "answer": 1,
+     "why": "HCN est un gaz mortel pour l'être humain."
+    },
+    {
+     "q": "Le CO2 favorise :",
+     "options": [
+      "l'effet de serre",
+      "la pluie douce",
+      "le froid"
+     ],
+     "answer": 0,
+     "why": "Le CO2 dégagé favorise l'effet de serre."
+    },
+    {
+     "q": "Le monoxyde de carbone CO est :",
+     "options": [
+      "toxique et inodore",
+      "visible et coloré",
+      "sans danger"
+     ],
+     "answer": 0,
+     "why": "Le monoxyde de carbone CO est un gaz toxique et inodore, donc très dangereux."
+    },
+    {
+     "q": "CO se forme lors d'une combustion :",
+     "options": [
+      "incomplète",
+      "complète",
+      "sans combustible"
+     ],
+     "answer": 0,
+     "why": "Le CO se forme quand le dioxygène manque : combustion incomplète."
+    },
+    {
+     "q": "Pour détecter CO2 on utilise :",
+     "options": [
+      "le sulfate bleu",
+      "l'eau de chaux",
+      "une bougie"
+     ],
+     "answer": 1,
+     "why": "On détecte le CO2 avec l'eau de chaux, qui se trouble."
+    },
+    {
+     "q": "Le nylon contient aussi l'atome :",
+     "options": [
+      "fer Fe",
+      "zinc Zn",
+      "azote N"
+     ],
+     "answer": 2,
+     "why": "Le nylon contient de l'azote N, d'où la formation de HCN à la combustion."
+    },
+    {
+     "q": "La formule du butane est :",
+     "options": [
+      "CH4",
+      "CO2",
+      "C4H10"
+     ],
+     "answer": 2,
+     "why": "La formule du butane est C4H10 (le méthane est CH4)."
+    },
+    {
+     "q": "Flamme bleue du butane = combustion :",
+     "options": [
+      "incomplète",
+      "complète",
+      "sans O2"
+     ],
+     "answer": 1,
+     "why": "Une flamme bleue indique un dioxygène suffisant : combustion complète."
+    },
+    {
+     "q": "Flamme jaune + suie = combustion :",
+     "options": [
+      "incomplète",
+      "complète",
+      "sans combustible"
+     ],
+     "answer": 0,
+     "why": "La flamme jaune avec de la suie (carbone) indique une combustion incomplète."
+    },
+    {
+     "q": "Butane complet donne :",
+     "options": [
+      "CO seulement",
+      "C et O2",
+      "CO2 et H2O"
+     ],
+     "answer": 2,
+     "why": "La combustion complète du butane donne du CO2 et de l'eau H2O."
+    },
+    {
+     "q": "2C4H10 + 13O2 → 8CO2 + ?H2O, ? =",
+     "options": [
+      "10",
+      "5",
+      "13"
+     ],
+     "answer": 0,
+     "why": "Il y a 20 atomes H à gauche, donc 10 H2O : ? = 10."
+    },
+    {
+     "q": "Sulfate de cuivre anhydre blanc + eau :",
+     "options": [
+      "devient bleu",
+      "reste blanc",
+      "devient noir"
+     ],
+     "answer": 0,
+     "why": "Le sulfate de cuivre anhydre blanc devient bleu en présence d'eau."
+    },
+    {
+     "q": "Ce test prouve la présence de :",
+     "options": [
+      "CO2",
+      "O2",
+      "l'eau"
+     ],
+     "answer": 2,
+     "why": "Le sulfate de cuivre anhydre qui bleuit prouve la présence d'eau."
+    },
+    {
+     "q": "Une combustion complète demande O2 :",
+     "options": [
+      "insuffisant",
+      "suffisant",
+      "absent"
+     ],
+     "answer": 1,
+     "why": "Une combustion complète demande une quantité de dioxygène suffisante."
+    },
+    {
+     "q": "Avec un chauffage au gaz il faut :",
+     "options": [
+      "aérer la pièce",
+      "fermer les fenêtres",
+      "bloquer l'air"
+     ],
+     "answer": 0,
+     "why": "Il faut aérer la pièce pour éviter le CO d'une combustion incomplète."
+    },
+    {
+     "q": "En cas de fuite de gaz, d'abord :",
+     "options": [
+      "allumer une bougie",
+      "aérer sans flamme",
+      "fermer la pièce"
+     ],
+     "answer": 1,
+     "why": "On aère sans flamme ni étincelle, puis on coupe le gaz ; jamais d'allumette."
+    }
+   ]
+  },
+  "ar": {
+   "title": "كويز — الاحتراق العضوي",
+   "questions": [
+    {
+     "q": "المادة العضوية كتحتوي بالأساس على:",
+     "options": [
+      "الحديد والزنك",
+      "الكربون والهيدروجين",
+      "الملح والرمل"
+     ],
+     "answer": 1,
+     "why": "المادة العضوية كتحتوي بالأساس على ذرات الكربون والهيدروجين."
+    },
+    {
+     "q": "أشمن واحد مادة عضوية؟",
+     "options": [
+      "الزجاج",
+      "الحديد",
+      "الورق"
+     ],
+     "answer": 2,
+     "why": "الورق عضوي (أصل نباتي)؛ الزجاج والحديد ماشي عضويين."
+    },
+    {
+     "q": "أشمن واحد ماشي عضوي؟",
+     "options": [
+      "الرمل",
+      "الخشب",
+      "البلاستيك"
+     ],
+     "answer": 0,
+     "why": "الرمل مادة معدنية (سيليس)؛ الخشب والبلاستيك عضويين."
+    },
+    {
+     "q": "أصل نباتي:",
+     "options": [
+      "الجلد والصوف",
+      "الخشب والقطن",
+      "البلاستيك"
+     ],
+     "answer": 1,
+     "why": "الخشب والقطن كيجيو من النبات؛ الجلد والصوف كيجيو من الحيوان."
+    },
+    {
+     "q": "أصل حيواني:",
+     "options": [
+      "الجلد والصوف",
+      "الخشب والفحم",
+      "البولي إيثيلين"
+     ],
+     "answer": 0,
+     "why": "الجلد والصوف كيجيو من الحيوان؛ الخشب والفحم أصلهم نباتي."
+    },
+    {
+     "q": "البلاستيك مادة:",
+     "options": [
+      "طبيعية معدنية",
+      "فلزية",
+      "اصطناعية عضوية"
+     ],
+     "answer": 2,
+     "why": "البلاستيك مادة عضوية كيصنعها الإنسان، إذن اصطناعية."
+    },
+    {
+     "q": "الاحتراق هو تفاعل مع:",
+     "options": [
+      "ثنائي الأوكسجين O2",
+      "الآزوت",
+      "الماء"
+     ],
+     "answer": 0,
+     "why": "الاحتراق هو تفاعل كيميائي مع ثنائي الأوكسجين O2."
+    },
+    {
+     "q": "الوقود هو المادة اللي:",
+     "options": [
+      "كتحرق",
+      "كتعطي O2",
+      "كتطفي النار"
+     ],
+     "answer": 0,
+     "why": "الوقود هو المادة اللي كتحرق؛ ثنائي الأوكسجين هو المؤكسد."
+    },
+    {
+     "q": "المؤكسد فالهواء هو:",
+     "options": [
+      "الآزوت",
+      "ثنائي الأوكسجين",
+      "CO2"
+     ],
+     "answer": 1,
+     "why": "المؤكسد هو ثنائي الأوكسجين ديال الهواء، وهو اللي كيغذّي الاحتراق."
+    },
+    {
+     "q": "الاحتراق كيطلق بالأساس:",
+     "options": [
+      "البرودة",
+      "الحرارة",
+      "الكهرباء"
+     ],
+     "answer": 1,
+     "why": "الاحتراق كيطلق حرارة، وهي اللي كنحسّو بيها فاللهب."
+    },
+    {
+     "q": "الورق كيحترق بلهب:",
+     "options": [
+      "أزرق",
+      "أخضر",
+      "أصفر"
+     ],
+     "answer": 2,
+     "why": "فالتجربة ديال الورق، اللهب اللي كنلاحظو أصفر."
+    },
+    {
+     "q": "قطرات على الأنبوب البارد = تكوّن:",
+     "options": [
+      "CO2",
+      "الأوكسجين",
+      "الماء"
+     ],
+     "answer": 2,
+     "why": "القطرات اللي على جوانب الأنبوب البارد هي ماء."
+    },
+    {
+     "q": "ماء الجير اللي تعكّر كيثبت:",
+     "options": [
+      "الماء",
+      "CO2",
+      "الكربون"
+     ],
+     "answer": 1,
+     "why": "ماء الجير كيتعكّر ملي كيكون ثنائي أوكسيد الكربون CO2."
+    },
+    {
+     "q": "الدخان الأسود كيدل على تكوّن:",
+     "options": [
+      "الكربون",
+      "الماء",
+      "ثنائي الأوكسجين"
+     ],
+     "answer": 0,
+     "why": "الدخان الأسود سببو تكوّن الكربون."
+    },
+    {
+     "q": "احتراق الورق هو:",
+     "options": [
+      "غير كامل",
+      "كامل",
+      "بلا O2"
+     ],
+     "answer": 0,
+     "why": "الدخان الأسود كيبين أن جزء من الكربون مازال ما احترقش: احتراق غير كامل."
+    },
+    {
+     "q": "الحصيلة: الورق + O2 →",
+     "options": [
+      "CO2 فقط",
+      "O2 + H2",
+      "H2O + CO2 + مواد أخرى"
+     ],
+     "answer": 2,
+     "why": "الحصيلة هي: الورق + O2 → H2O + CO2 + مواد أخرى."
+    },
+    {
+     "q": "ذرات C و H فالنواتج كتجي من:",
+     "options": [
+      "الهواء",
+      "الورق",
+      "الأنبوب"
+     ],
+     "answer": 1,
+     "why": "ذرات C و H فالنواتج كانت فالورق."
+    },
+    {
+     "q": "هادشي كيثبت قانون:",
+     "options": [
+      "انحفاظ الذرات",
+      "الجذب",
+      "الاندماج"
+     ],
+     "answer": 0,
+     "why": "الذرات كنلقاوها فالنواتج: هادا هو قانون انحفاظ الذرات."
+    },
+    {
+     "q": "فالتجربة، الأنبوب كيتحط:",
+     "options": [
+      "فالماء",
+      "فوق اللهب",
+      "تحت الورق"
+     ],
+     "answer": 1,
+     "why": "أنبوب الاختبار كيتحط فوق اللهب باش نجمعو الماء و CO2."
+    },
+    {
+     "q": "الورق كيحتوي على ذرات:",
+     "options": [
+      "الحديد والنحاس",
+      "الكلور فقط",
+      "الكربون والهيدروجين"
+     ],
+     "answer": 2,
+     "why": "الورق عضوي: كيحتوي على الكربون والهيدروجين."
+    },
+    {
+     "q": "P.E كتعني:",
+     "options": [
+      "بولي كلورور",
+      "بوليستر",
+      "بولي إيثيلين"
+     ],
+     "answer": 2,
+     "why": "PE هي اختصار البولي إيثيلين."
+    },
+    {
+     "q": "البولي إيثيلين كيحترق فالبداية بلهب:",
+     "options": [
+      "أخضر",
+      "أزرق ومن بعد أصفر",
+      "أحمر فقط"
+     ],
+     "answer": 1,
+     "why": "لهب PE فالبداية أزرق، ومن بعد كيولّي أصفر."
+    },
+    {
+     "q": "الضبابة على الأنبوب كتثبت:",
+     "options": [
+      "CO2",
+      "الكربون",
+      "الماء"
+     ],
+     "answer": 2,
+     "why": "الضبابة على الأنبوب هي بخار ماء تكثّف: كتثبت تكوّن الماء."
+    },
+    {
+     "q": "السخام على الكوبيل كيثبت:",
+     "options": [
+      "الكربون",
+      "الماء",
+      "الأوكسجين"
+     ],
+     "answer": 0,
+     "why": "السخام (الدخان الأسود) اللي كيتجمّع على الكوبيل هو كربون."
+    },
+    {
+     "q": "الحصيلة: البولي إيثيلين + O2 →",
+     "options": [
+      "HCl + H2O",
+      "HCN + CO2",
+      "H2O + CO2 + مواد أخرى"
+     ],
+     "answer": 2,
+     "why": "الحصيلة هي: البولي إيثيلين + O2 → H2O + CO2 + مواد أخرى."
+    },
+    {
+     "q": "البولي إيثيلين مكوّن بالأساس من:",
+     "options": [
+      "Cl و N",
+      "C و H",
+      "Fe و O"
+     ],
+     "answer": 1,
+     "why": "البولي إيثيلين مكوّن بالأساس من ذرات الكربون والهيدروجين."
+    },
+    {
+     "q": "PVC كتعني بولي كلورور:",
+     "options": [
+      "الميثان",
+      "الفينيل",
+      "الصوديوم"
+     ],
+     "answer": 1,
+     "why": "PVC كتعني بولي كلورور الفينيل."
+    },
+    {
+     "q": "PVC المحروق كيطلق:",
+     "options": [
+      "HCl",
+      "HCN",
+      "O2"
+     ],
+     "answer": 0,
+     "why": "احتراق PVC كيطلق كلوريد الهيدروجين HCl، وهو غاز سام."
+    },
+    {
+     "q": "النيلون المحروق كيطلق:",
+     "options": [
+      "HCl",
+      "H2 فقط",
+      "HCN"
+     ],
+     "answer": 2,
+     "why": "احتراق النيلون كيطلق سيانيد الهيدروجين HCN، وهو غاز قاتل."
+    },
+    {
+     "q": "حرق البلاستيك فالدار هو:",
+     "options": [
+      "بلا خطر",
+      "خطر",
+      "منصوح بيه"
+     ],
+     "answer": 1,
+     "why": "حرق البلاستيك كيطلق غازات سامة: هادشي خطر."
+    },
+    {
+     "q": "HCl هو كلورور:",
+     "options": [
+      "الكربون",
+      "الصوديوم",
+      "الهيدروجين"
+     ],
+     "answer": 2,
+     "why": "HCl هو كلورور الهيدروجين (حمض كلور الماء)."
+    },
+    {
+     "q": "HCl كيهجم بالأساس على:",
+     "options": [
+      "الرئتين",
+      "العظام",
+      "الشعر"
+     ],
+     "answer": 0,
+     "why": "HCl غاز سام كيهجم بالأساس على الرئتين."
+    },
+    {
+     "q": "HCl كيخلي الأمطار:",
+     "options": [
+      "خفيفة",
+      "مالحة",
+      "حمضية"
+     ],
+     "answer": 2,
+     "why": "HCl اللي كيتطلق فالهواء كيخلي الأمطار حمضية وكيخرب النبات."
+    },
+    {
+     "q": "HCN هو سيانيد:",
+     "options": [
+      "الكربون",
+      "الهيدروجين",
+      "الأوكسجين"
+     ],
+     "answer": 1,
+     "why": "HCN هو سيانيد الهيدروجين (حمض السيانيد)."
+    },
+    {
+     "q": "HCN غاز:",
+     "options": [
+      "بلا خطر",
+      "قاتل",
+      "لونه أخضر"
+     ],
+     "answer": 1,
+     "why": "HCN غاز قاتل للإنسان."
+    },
+    {
+     "q": "CO2 كيشجّع:",
+     "options": [
+      "مفعول الدفيئة",
+      "المطر الخفيف",
+      "البرودة"
+     ],
+     "answer": 0,
+     "why": "CO2 اللي كيتطلق كيشجّع مفعول الدفيئة."
+    },
+    {
+     "q": "أحادي أوكسيد الكربون CO هو:",
+     "options": [
+      "سام وبلا ريحة",
+      "ظاهر وملوّن",
+      "بلا خطر"
+     ],
+     "answer": 0,
+     "why": "أحادي أوكسيد الكربون CO غاز سام وبلا ريحة، وهادشي اللي كيخليه خطير بزاف."
+    },
+    {
+     "q": "CO كيتكوّن فاحتراق:",
+     "options": [
+      "غير كامل",
+      "كامل",
+      "بلا وقود"
+     ],
+     "answer": 0,
+     "why": "CO كيتكوّن ملي كيقل ثنائي الأوكسجين: احتراق غير كامل."
+    },
+    {
+     "q": "باش نكشفو على CO2 كنستعملو:",
+     "options": [
+      "الكبريتات الزرقاء",
+      "ماء الجير",
+      "شمعة"
+     ],
+     "answer": 1,
+     "why": "كنكشفو على CO2 بماء الجير، اللي كيتعكّر."
+    },
+    {
+     "q": "النيلون كيحتوي حتى على ذرة:",
+     "options": [
+      "الحديد Fe",
+      "الزنك Zn",
+      "الآزوت N"
+     ],
+     "answer": 2,
+     "why": "النيلون كيحتوي على الآزوت N، وهادشي علاش كيتكوّن HCN فالاحتراق."
+    },
+    {
+     "q": "صيغة البوتان هي:",
+     "options": [
+      "CH4",
+      "CO2",
+      "C4H10"
+     ],
+     "answer": 2,
+     "why": "صيغة البوتان هي C4H10 (الميثان هو CH4)."
+    },
+    {
+     "q": "اللهب الأزرق ديال البوتان = احتراق:",
+     "options": [
+      "غير كامل",
+      "كامل",
+      "بلا O2"
+     ],
+     "answer": 1,
+     "why": "اللهب الأزرق كيدل على أن ثنائي الأوكسجين كافي: احتراق كامل."
+    },
+    {
+     "q": "لهب أصفر + سخام = احتراق:",
+     "options": [
+      "غير كامل",
+      "كامل",
+      "بلا وقود"
+     ],
+     "answer": 0,
+     "why": "اللهب الأصفر مع السخام (الكربون) كيدل على احتراق غير كامل."
+    },
+    {
+     "q": "البوتان الكامل كيعطي:",
+     "options": [
+      "CO فقط",
+      "C و O2",
+      "CO2 و H2O"
+     ],
+     "answer": 2,
+     "why": "الاحتراق الكامل ديال البوتان كيعطي CO2 والماء H2O."
+    },
+    {
+     "q": "2C4H10 + 13O2 → 8CO2 + ?H2O، ? =",
+     "options": [
+      "10",
+      "5",
+      "13"
+     ],
+     "answer": 0,
+     "why": "كاينين 20 ذرة H فاليسار، إذن 10 H2O: ? = 10."
+    },
+    {
+     "q": "كبريتات النحاس اللامائية البيضاء + ماء:",
+     "options": [
+      "كتولّي زرقاء",
+      "كتبقى بيضاء",
+      "كتولّي كحلة"
+     ],
+     "answer": 0,
+     "why": "كبريتات النحاس اللامائية البيضاء كتولّي زرقاء ملي كيكون الماء."
+    },
+    {
+     "q": "هاد الاختبار كيثبت وجود:",
+     "options": [
+      "CO2",
+      "O2",
+      "الماء"
+     ],
+     "answer": 2,
+     "why": "كبريتات النحاس اللامائية اللي كتولّي زرقاء كتثبت وجود الماء."
+    },
+    {
+     "q": "الاحتراق الكامل كيحتاج O2:",
+     "options": [
+      "غير كافي",
+      "كافي",
+      "غايب"
+     ],
+     "answer": 1,
+     "why": "الاحتراق الكامل كيحتاج كمية كافية من ثنائي الأوكسجين."
+    },
+    {
+     "q": "مع التدفئة بالغاز خاصنا:",
+     "options": [
+      "نهوّيو البيت",
+      "نسدو الشراجم",
+      "نحبسو الهواء"
+     ],
+     "answer": 0,
+     "why": "خاصنا نهوّيو البيت باش نتجنبو CO ديال الاحتراق غير الكامل."
+    },
+    {
+     "q": "إلا كان تسرب ديال الغاز، أول حاجة:",
+     "options": [
+      "نشعلو شمعة",
+      "نهوّيو بلا لهب",
+      "نسدو البيت"
+     ],
+     "answer": 1,
+     "why": "كنهوّيو بلا لهب وبلا شرارة، ومن بعد كنسدو الغاز؛ عمرنا نشعلو عودان."
+    }
+   ]
+  }
  }
  ],
  "exams": [
