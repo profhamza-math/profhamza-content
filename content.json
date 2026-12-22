@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updated_at": "2026-12-22T12:55:55Z",
+  "version": 7,
+  "updated_at": "2026-12-22T15:20:00Z",
   "levels": {
     "tc": {
       "subjects": {
@@ -229,7 +229,86 @@
           ]
         },
         "physics": {
-          "lessons": [],
+          "lessons": [
+            {
+              "id": "3c-atome-ion",
+              "pages": [
+                "images/3c-atome-ion-p1.jpg",
+                "images/3c-atome-ion-p2.jpg",
+                "images/3c-atome-ion-p3.jpg",
+                "images/3c-atome-ion-p4.jpg"
+              ],
+              "pdf": "images/3c-atome-ion.pdf",
+              "fr": {
+                "title": "L'atome et les ions",
+                "kicker": "3ème collège · Physique-Chimie",
+                "summary": [
+                  "Un atome = un noyau (charge +Z e) et des électrons (charge -Z e).",
+                  "Z, le numéro atomique, est le nombre d'électrons de l'atome.",
+                  "La charge de l'atome est nulle : +Z e - Z e = 0.",
+                  "Un ion est un atome qui a perdu ou gagné des électrons.",
+                  "Perd des électrons → cation (+) : Al³⁺. Gagne des électrons → anion (-) : O²⁻.",
+                  "Charge de l'ion = charge du noyau + charge des électrons de l'ion."
+                ],
+                "blocks": [
+                  {
+                    "t": "p",
+                    "x": "L'atome est constitué d'un noyau (charge positive +Z e) et d'électrons (charge négative -Z e)."
+                  },
+                  {
+                    "t": "p",
+                    "x": "Z est le numéro atomique : c'est le nombre d'électrons de l'atome. Exemples : Z(O) = 8, Z(Al) = 13, Z(H) = 1."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "charge de l'atome : +Z e - Z e = 0"
+                  },
+                  {
+                    "t": "p",
+                    "x": "Un ion est un atome qui a perdu ou gagné des électrons : s'il perd des électrons il devient un cation (+), s'il en gagne il devient un anion (-)."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "charge de l'ion = charge du noyau + charge des électrons de l'ion"
+                  }
+                ]
+              },
+              "ar": {
+                "title": "الذرة والأيونات",
+                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+                "summary": [
+                  "الذرة = نواة (شحنتها +Z e) وحواليها إلكترونات (شحنتها -Z e).",
+                  "Z هو العدد الذري: عدد الإلكترونات فالذرة.",
+                  "شحنة الذرة صفر: +Z e - Z e = 0.",
+                  "الأيون هو ذرة فقدات ولا ربحات إلكترونات.",
+                  "فقدان الإلكترونات → كاتيون (+): Al³⁺. ربحان الإلكترونات → أنيون (-): O²⁻.",
+                  "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون."
+                ],
+                "blocks": [
+                  {
+                    "t": "p",
+                    "x": "الذرة كتكوّن من نواة (شحنتها موجبة +Z e) وإلكترونات (شحنتها سالبة -Z e)."
+                  },
+                  {
+                    "t": "p",
+                    "x": "Z هو العدد الذري: عدد الإلكترونات فالذرة. أمثلة: Z(O) = 8، Z(Al) = 13، Z(H) = 1."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "شحنة الذرة: +Z e - Z e = 0"
+                  },
+                  {
+                    "t": "p",
+                    "x": "الأيون هو ذرة فقدات ولا ربحات إلكترونات: إلا فقدات كتولّي كاتيون (+)، وإلا ربحات كتولّي أنيون (-)."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون"
+                  }
+                ]
+              }
+            }
+          ],
           "series": [],
           "exercises": [],
           "quizzes": [],
