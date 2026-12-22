@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updated_at": "2026-12-22T15:36:47Z",
+  "version": 10,
+  "updated_at": "2026-12-22T15:41:04Z",
   "levels": {
     "tc": {
       "subjects": {
@@ -306,7 +306,8 @@
                     "x": "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون"
                   }
                 ]
-              }
+              },
+              "diagram": "images/3c-atome-ion-schema.jpg"
             }
           ],
           "series": [
