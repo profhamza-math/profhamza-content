@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updated_at": "2026-12-22T16:36:15Z",
+  "version": 14,
+  "updated_at": "2026-12-22T16:55:58Z",
   "levels": {
     "tc": {
       "subjects": {
@@ -809,11 +809,11 @@
               ],
               "correctionPdf": "images/3c-atome-ion-controle1-correction.pdf",
               "fr": {
-                "title": "Contrôle — L'atome et les ions",
+                "title": "Contrôle 1 — 1er semestre",
                 "corrige": ""
               },
               "ar": {
-                "title": "فرض — الذرة والأيونات",
+                "title": "الفرض 1 — الدورة الأولى",
                 "corrige": ""
               }
             }
@@ -1484,11 +1484,11 @@
               ],
               "correctionPdf": "images/3c-atome-ion-controle1-correction.pdf",
               "fr": {
-                "title": "Contrôle — L'atome et les ions",
+                "title": "Contrôle 1 — 1er semestre",
                 "corrige": ""
               },
               "ar": {
-                "title": "فرض — الذرة والأيونات",
+                "title": "الفرض 1 — الدورة الأولى",
                 "corrige": ""
               }
             }
