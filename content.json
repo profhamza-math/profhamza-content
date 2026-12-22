@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updated_at": "2026-12-22T15:45:34Z",
+  "version": 13,
+  "updated_at": "2026-12-22T16:36:15Z",
   "levels": {
     "tc": {
       "subjects": {
@@ -792,7 +792,32 @@
               }
             }
           ],
-          "exams": []
+          "exams": [
+            {
+              "id": "3c-atome-ion-controle1",
+              "kind": "controle",
+              "year": 2026,
+              "pages": [
+                "images/3c-atome-ion-controle1-p1.jpg",
+                "images/3c-atome-ion-controle1-p2.jpg"
+              ],
+              "pdf": "images/3c-atome-ion-controle1.pdf",
+              "correctionPages": [
+                "images/3c-atome-ion-controle1-correction-p1.jpg",
+                "images/3c-atome-ion-controle1-correction-p2.jpg",
+                "images/3c-atome-ion-controle1-correction-p3.jpg"
+              ],
+              "correctionPdf": "images/3c-atome-ion-controle1-correction.pdf",
+              "fr": {
+                "title": "Contrôle — L'atome et les ions",
+                "corrige": ""
+              },
+              "ar": {
+                "title": "فرض — الذرة والأيونات",
+                "corrige": ""
+              }
+            }
+          ]
         }
       },
       "timetable": {
@@ -879,12 +904,595 @@
                   "U بالفولط، R بالأوم، I بالأمبير."
                 ]
               }
+            },
+            {
+              "id": "3cr-atome-ion",
+              "pages": [
+                "images/3c-atome-ion-p1.jpg",
+                "images/3c-atome-ion-p2.jpg",
+                "images/3c-atome-ion-p3.jpg",
+                "images/3c-atome-ion-p4.jpg"
+              ],
+              "pdf": "images/3c-atome-ion.pdf",
+              "fr": {
+                "title": "L'atome et les ions",
+                "kicker": "3ème collège · Physique-Chimie",
+                "summary": [
+                  "Un atome = un noyau (charge +Z e) et des électrons (charge -Z e).",
+                  "Z, le numéro atomique, est le nombre d'électrons de l'atome.",
+                  "La charge de l'atome est nulle : +Z e - Z e = 0.",
+                  "Un ion est un atome qui a perdu ou gagné des électrons.",
+                  "Perd des électrons → cation (+) : Al³⁺. Gagne des électrons → anion (-) : O²⁻.",
+                  "Charge de l'ion = charge du noyau + charge des électrons de l'ion."
+                ],
+                "blocks": [
+                  {
+                    "t": "p",
+                    "x": "L'atome est constitué d'un noyau (charge positive +Z e) et d'électrons (charge négative -Z e)."
+                  },
+                  {
+                    "t": "p",
+                    "x": "Z est le numéro atomique : c'est le nombre d'électrons de l'atome. Exemples : Z(O) = 8, Z(Al) = 13, Z(H) = 1."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "charge de l'atome : +Z e - Z e = 0"
+                  },
+                  {
+                    "t": "p",
+                    "x": "Un ion est un atome qui a perdu ou gagné des électrons : s'il perd des électrons il devient un cation (+), s'il en gagne il devient un anion (-)."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "charge de l'ion = charge du noyau + charge des électrons de l'ion"
+                  }
+                ]
+              },
+              "ar": {
+                "title": "الذرة والأيونات",
+                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+                "summary": [
+                  "الذرة = نواة (شحنتها +Z e) وحواليها إلكترونات (شحنتها -Z e).",
+                  "Z هو العدد الذري: عدد الإلكترونات فالذرة.",
+                  "شحنة الذرة صفر: +Z e - Z e = 0.",
+                  "الأيون هو ذرة فقدات ولا ربحات إلكترونات.",
+                  "فقدان الإلكترونات → كاتيون (+): Al³⁺. ربحان الإلكترونات → أنيون (-): O²⁻.",
+                  "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون."
+                ],
+                "blocks": [
+                  {
+                    "t": "p",
+                    "x": "الذرة كتكوّن من نواة (شحنتها موجبة +Z e) وإلكترونات (شحنتها سالبة -Z e)."
+                  },
+                  {
+                    "t": "p",
+                    "x": "Z هو العدد الذري: عدد الإلكترونات فالذرة. أمثلة: Z(O) = 8، Z(Al) = 13، Z(H) = 1."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "شحنة الذرة: +Z e - Z e = 0"
+                  },
+                  {
+                    "t": "p",
+                    "x": "الأيون هو ذرة فقدات ولا ربحات إلكترونات: إلا فقدات كتولّي كاتيون (+)، وإلا ربحات كتولّي أنيون (-)."
+                  },
+                  {
+                    "t": "fx",
+                    "x": "شحنة الأيون = شحنة النواة + شحنة إلكترونات الأيون"
+                  }
+                ]
+              },
+              "diagram": "images/3c-atome-ion-schema.jpg"
             }
           ],
           "series": [],
-          "exercises": [],
-          "quizzes": [],
-          "exams": [],
+          "exercises": [
+            {
+              "id": "3cr-atome-ion-ex1",
+              "pages": [
+                "images/3c-atome-ion-ex1-p1.jpg",
+                "images/3c-atome-ion-ex1-p2.jpg",
+                "images/3c-atome-ion-ex1-p3.jpg"
+              ],
+              "pdf": "images/3c-atome-ion-ex1.pdf",
+              "fr": {
+                "title": "Série d'exercices 1 — Les atomes et les ions",
+                "kicker": "3ème collège · Physique-Chimie",
+                "exercises": []
+              },
+              "ar": {
+                "title": "سلسلة تمارين 1 — الذرة والأيونات",
+                "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+                "exercises": []
+              }
+            }
+          ],
+          "quizzes": [
+            {
+              "id": "3cr-atome-ion-quiz",
+              "fr": {
+                "title": "Quiz — Atome et ion (50 questions)",
+                "questions": [
+                  {
+                    "q": "Un atome est constitué :",
+                    "options": [
+                      "d'un noyau et d'électrons",
+                      "de neutrons seulement",
+                      "d'ions"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Le noyau se trouve :",
+                    "options": [
+                      "autour de l'atome",
+                      "au centre de l'atome",
+                      "dans le nuage"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "La charge du noyau est :",
+                    "options": [
+                      "négative",
+                      "nulle",
+                      "positive"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "La charge d'un électron est :",
+                    "options": [
+                      "-e",
+                      "+e",
+                      "0"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Le nuage électronique est formé par :",
+                    "options": [
+                      "le noyau",
+                      "les électrons",
+                      "les protons"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "L'atome est électriquement :",
+                    "options": [
+                      "positif",
+                      "négatif",
+                      "neutre"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "Structure lacunaire signifie que l'atome est :",
+                    "options": [
+                      "plein",
+                      "surtout vide",
+                      "sans noyau"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Le diamètre d'un atome est de l'ordre de :",
+                    "options": [
+                      "10⁻¹⁰ m",
+                      "10⁻⁵ m",
+                      "1 m"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Le noyau est environ :",
+                    "options": [
+                      "10 fois plus petit",
+                      "100 000 fois plus petit",
+                      "plus grand"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Presque toute la masse de l'atome est dans :",
+                    "options": [
+                      "les électrons",
+                      "le vide",
+                      "le noyau"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "Le numéro atomique Z est le nombre :",
+                    "options": [
+                      "de charges positives du noyau",
+                      "de neutrons",
+                      "d'ions"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Z(O) = 8, l'atome d'oxygène a :",
+                    "options": [
+                      "6 électrons",
+                      "8 électrons",
+                      "10 électrons"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Z(Al) = 13, la charge de son noyau est :",
+                    "options": [
+                      "-13e",
+                      "+13e",
+                      "0"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Z(H) = 1, la charge de ses électrons est :",
+                    "options": [
+                      "+e",
+                      "-e",
+                      "0"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Z(Fe) = 26, l'atome de fer a :",
+                    "options": [
+                      "24 électrons",
+                      "26 électrons",
+                      "28 électrons"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Z(Cl) = 17, la charge de ses électrons est :",
+                    "options": [
+                      "-17e",
+                      "+17e",
+                      "-1e"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Z(Cu) = 29, la charge de son noyau est :",
+                    "options": [
+                      "+2e",
+                      "-29e",
+                      "+29e"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "La charge totale d'un atome vaut :",
+                    "options": [
+                      "+Ze",
+                      "-Ze",
+                      "0"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "La charge élémentaire e vaut :",
+                    "options": [
+                      "1,6×10⁻¹⁹ C",
+                      "1,6×10¹⁹ C",
+                      "9,1×10⁻³¹ C"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Charge des électrons de O (Z=8) en coulomb :",
+                    "options": [
+                      "+12,8×10⁻¹⁹ C",
+                      "-12,8×10⁻¹⁹ C",
+                      "-8 C"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Un ion est un atome qui a :",
+                    "options": [
+                      "changé de noyau",
+                      "perdu ou gagné des électrons",
+                      "perdu son noyau"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Un cation est formé quand l'atome :",
+                    "options": [
+                      "perd des électrons",
+                      "gagne des électrons",
+                      "ne change pas"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Un anion est formé quand l'atome :",
+                    "options": [
+                      "perd des électrons",
+                      "gagne des électrons",
+                      "perd son noyau"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "La charge d'un cation est :",
+                    "options": [
+                      "négative",
+                      "nulle",
+                      "positive"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "La charge d'un anion est :",
+                    "options": [
+                      "négative",
+                      "positive",
+                      "nulle"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Quand un atome devient un ion, son noyau :",
+                    "options": [
+                      "change",
+                      "disparaît",
+                      "ne change pas"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "Na⁺ est un ion :",
+                    "options": [
+                      "polyatomique négatif",
+                      "monoatomique positif",
+                      "neutre"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "SO₄²⁻ est un ion :",
+                    "options": [
+                      "monoatomique positif",
+                      "polyatomique négatif",
+                      "polyatomique positif"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "NH₄⁺ est un ion :",
+                    "options": [
+                      "polyatomique positif",
+                      "monoatomique négatif",
+                      "neutre"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "OH⁻ est un ion :",
+                    "options": [
+                      "monoatomique positif",
+                      "polyatomique négatif",
+                      "polyatomique positif"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "L'atome Na perd 1 électron, il devient :",
+                    "options": [
+                      "Na⁻",
+                      "Na⁺",
+                      "Na²⁺"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "L'atome Cl gagne 1 électron, il devient :",
+                    "options": [
+                      "Cl⁺",
+                      "Cl²⁻",
+                      "Cl⁻"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "L'atome Al perd 3 électrons, il devient :",
+                    "options": [
+                      "Al³⁺",
+                      "Al³⁻",
+                      "Al⁺"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "L'atome O gagne 2 électrons, il devient :",
+                    "options": [
+                      "O²⁺",
+                      "O²⁻",
+                      "O⁻"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "L'atome Fe perd 2 électrons, il devient :",
+                    "options": [
+                      "Fe²⁻",
+                      "Fe⁺",
+                      "Fe²⁺"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "L'atome Fe perd 3 électrons, il devient :",
+                    "options": [
+                      "Fe³⁺",
+                      "Fe³⁻",
+                      "Fe²⁺"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Pour former Cu²⁺, l'atome Cu a :",
+                    "options": [
+                      "gagné 2 électrons",
+                      "perdu 2 électrons",
+                      "perdu 1 électron"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Pour former S²⁻, l'atome S a :",
+                    "options": [
+                      "perdu 2 électrons",
+                      "gagné 1 électron",
+                      "gagné 2 électrons"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "Zn²⁺ (Z=30) possède :",
+                    "options": [
+                      "30 électrons",
+                      "28 électrons",
+                      "32 électrons"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "Cl⁻ (Z=17) possède :",
+                    "options": [
+                      "16 électrons",
+                      "17 électrons",
+                      "18 électrons"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "Al³⁺ (Z=13) possède :",
+                    "options": [
+                      "10 électrons",
+                      "13 électrons",
+                      "16 électrons"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "O²⁻ (Z=8) possède :",
+                    "options": [
+                      "6 électrons",
+                      "8 électrons",
+                      "10 électrons"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "La charge des électrons de Zn²⁺ est :",
+                    "options": [
+                      "-30e",
+                      "-28e",
+                      "+28e"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "La charge du noyau de Zn²⁺ est :",
+                    "options": [
+                      "+28e",
+                      "+30e",
+                      "+2e"
+                    ],
+                    "answer": 1
+                  },
+                  {
+                    "q": "La charge de l'ion Zn²⁺ est :",
+                    "options": [
+                      "+2e",
+                      "-2e",
+                      "0"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "La charge de l'ion O²⁻ est :",
+                    "options": [
+                      "+2e",
+                      "0",
+                      "-2e"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "Charge de Al³⁺ en coulomb (e = 1,6×10⁻¹⁹ C) :",
+                    "options": [
+                      "+4,8×10⁻¹⁹ C",
+                      "-4,8×10⁻¹⁹ C",
+                      "+3 C"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Ion Fe : charge des électrons -24e, perte de 2 électrons. Z =",
+                    "options": [
+                      "22",
+                      "24",
+                      "26"
+                    ],
+                    "answer": 2
+                  },
+                  {
+                    "q": "Na (Z=11) perd 1 électron : l'ion a",
+                    "options": [
+                      "10 e⁻, charge +e",
+                      "11 e⁻, charge 0",
+                      "12 e⁻, charge -e"
+                    ],
+                    "answer": 0
+                  },
+                  {
+                    "q": "Une solution contenant Na⁺ et Cl⁻ en même nombre est :",
+                    "options": [
+                      "positive",
+                      "neutre",
+                      "négative"
+                    ],
+                    "answer": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "exams": [
+            {
+              "id": "3cr-atome-ion-controle1",
+              "kind": "controle",
+              "year": 2026,
+              "pages": [
+                "images/3c-atome-ion-controle1-p1.jpg",
+                "images/3c-atome-ion-controle1-p2.jpg"
+              ],
+              "pdf": "images/3c-atome-ion-controle1.pdf",
+              "correctionPages": [
+                "images/3c-atome-ion-controle1-correction-p1.jpg",
+                "images/3c-atome-ion-controle1-correction-p2.jpg",
+                "images/3c-atome-ion-controle1-correction-p3.jpg"
+              ],
+              "correctionPdf": "images/3c-atome-ion-controle1-correction.pdf",
+              "fr": {
+                "title": "Contrôle — L'atome et les ions",
+                "corrige": ""
+              },
+              "ar": {
+                "title": "فرض — الذرة والأيونات",
+                "corrige": ""
+              }
+            }
+          ],
           "timetable": {
             "days": [
               {
