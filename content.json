@@ -1,6 +1,6 @@
 {
- "version": 20,
- "updated_at": "2026-12-22T23:51:53Z",
+ "version": 21,
+ "updated_at": "2026-12-22T23:59:31Z",
  "levels": {
  "tc": {
  "subjects": {
@@ -643,7 +643,41 @@
  "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
  "exercises": []
  }
+ },
+{
+ "id": "3c-oxydation-ex2",
+ "pages": [
+ "images/3c-oxydation-ex2-p1.jpg",
+ "images/3c-oxydation-ex2-p2.jpg",
+ "images/3c-oxydation-ex2-p3.jpg",
+ "images/3c-oxydation-ex2-p4.jpg",
+ "images/3c-oxydation-ex2-p5.jpg"
+ ],
+ "pdf": "images/3c-oxydation-ex2.pdf",
+ "correctionPages": [
+ "images/3c-oxydation-ex2-correction-p1.jpg",
+ "images/3c-oxydation-ex2-correction-p2.jpg",
+ "images/3c-oxydation-ex2-correction-p3.jpg",
+ "images/3c-oxydation-ex2-correction-p4.jpg",
+ "images/3c-oxydation-ex2-correction-p5.jpg",
+ "images/3c-oxydation-ex2-correction-p6.jpg",
+ "images/3c-oxydation-ex2-correction-p7.jpg",
+ "images/3c-oxydation-ex2-correction-p8.jpg"
+ ],
+ "correctionPdf": "images/3c-oxydation-ex2-correction.pdf",
+ "fr": {
+ "title": "Série n°3 : Réaction de quelques matériaux avec l'air",
+ "kicker": "3ème collège · Physique-Chimie",
+ "corrige": "",
+ "exercises": []
+ },
+ "ar": {
+ "title": "السلسلة رقم 3 : تفاعل بعض المواد مع الهواء",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "corrige": "",
+ "exercises": []
  }
+}
  ],
  "quizzes": [
  {
@@ -3464,7 +3498,41 @@
  "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
  "exercises": []
  }
+ },
+{
+ "id": "3cr-oxydation-ex2",
+ "pages": [
+ "images/3c-oxydation-ex2-p1.jpg",
+ "images/3c-oxydation-ex2-p2.jpg",
+ "images/3c-oxydation-ex2-p3.jpg",
+ "images/3c-oxydation-ex2-p4.jpg",
+ "images/3c-oxydation-ex2-p5.jpg"
+ ],
+ "pdf": "images/3c-oxydation-ex2.pdf",
+ "correctionPages": [
+ "images/3c-oxydation-ex2-correction-p1.jpg",
+ "images/3c-oxydation-ex2-correction-p2.jpg",
+ "images/3c-oxydation-ex2-correction-p3.jpg",
+ "images/3c-oxydation-ex2-correction-p4.jpg",
+ "images/3c-oxydation-ex2-correction-p5.jpg",
+ "images/3c-oxydation-ex2-correction-p6.jpg",
+ "images/3c-oxydation-ex2-correction-p7.jpg",
+ "images/3c-oxydation-ex2-correction-p8.jpg"
+ ],
+ "correctionPdf": "images/3c-oxydation-ex2-correction.pdf",
+ "fr": {
+ "title": "Série n°3 : Réaction de quelques matériaux avec l'air",
+ "kicker": "3ème collège · Physique-Chimie",
+ "corrige": "",
+ "exercises": []
+ },
+ "ar": {
+ "title": "السلسلة رقم 3 : تفاعل بعض المواد مع الهواء",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "corrige": "",
+ "exercises": []
  }
+}
  ],
  "quizzes": [
  {
