@@ -1,6 +1,6 @@
 {
- "version": 24,
- "updated_at": "2026-12-23T12:05:33Z",
+ "version": 25,
+ "updated_at": "2026-12-23T12:56:56Z",
  "levels": {
  "tc": {
  "subjects": {
@@ -828,7 +828,197 @@
  ]
  },
  "diagram": "images/3c-acides-bases-schema.jpg"
-}
+},
+{
+ "id": "3c-tests-ions",
+ "pages": [
+  "images/3c-tests-ions-p1.jpg",
+  "images/3c-tests-ions-p2.jpg"
+ ],
+ "pdf": "images/3c-tests-ions.pdf",
+ "fr": {
+ "title": "Tests de reconnaissance des ions",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+  "Test de reconnaissance : on ajoute un réactif (produit qui réagit) à la solution à tester pour savoir quel ion elle contient.",
+  "Précipité : solide qui se forme et apparaît dans la solution. Sa couleur dit quel ion est présent.",
+  "Réactifs de ce cours : la soude (Na+ + HO-) pour les ions métalliques, le nitrate d'argent (Ag+ + NO3-) pour l'ion chlorure.",
+  "Avec la soude : Cu2+ bleu, Zn2+ blanc turquoise, Fe2+ vert, Fe3+ couleur de rouille, Al3+ blanc.",
+  "Avec le nitrate d'argent : Cl- donne un précipité blanc qui noircit à la lumière, le chlorure d'argent AgCl.",
+  "La solution est électriquement neutre : charges + = charges -. On met des coefficients devant les ions.",
+  "À retenir : soude → la couleur du précipité donne l'ion métallique ; nitrate d'argent → blanc qui noircit = Cl-."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "Tests de reconnaissance des ions. Un test de reconnaissance sert à savoir quel ion contient une solution."
+ },
+ {
+ "t": "p",
+ "x": "I. Les définitions. 1.1 Test de reconnaissance : on ajoute un réactif (produit qui réagit) à la solution à tester pour savoir quel ion elle contient."
+ },
+ {
+ "t": "p",
+ "x": "1.2 Précipité : solide qui se forme et apparaît dans la solution. Sa couleur dit quel ion est présent."
+ },
+ {
+ "t": "p",
+ "x": "1.3 Réactifs de ce cours : la soude et le nitrate d'argent."
+ },
+ {
+ "t": "p",
+ "x": "II. Test des ions métalliques : la soude. Expérience : on verse quelques gouttes d'hydroxyde de sodium (la soude : Na+ + HO-) dans la solution à tester."
+ },
+ {
+ "t": "p",
+ "x": "2.1 Cu2+ : précipité bleu, hydroxyde de cuivre Cu(HO)2. Réaction : Cu2+ + 2HO- → Cu(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.2 Zn2+ : précipité blanc turquoise, hydroxyde de zinc Zn(HO)2. Réaction : Zn2+ + 2HO- → Zn(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.3 Fe2+ : précipité vert, hydroxyde de fer II Fe(HO)2. Réaction : Fe2+ + 2HO- → Fe(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.4 Fe3+ : précipité couleur de rouille, hydroxyde de fer III Fe(HO)3. Réaction : Fe3+ + 3HO- → Fe(HO)3."
+ },
+ {
+ "t": "p",
+ "x": "2.5 Al3+ : précipité blanc, hydroxyde d'aluminium Al(HO)3. Réaction : Al3+ + 3HO- → Al(HO)3."
+ },
+ {
+ "t": "fx",
+ "x": "Cu2+ bleu • Zn2+ blanc turquoise • Fe2+ vert • Fe3+ couleur de rouille • Al3+ blanc"
+ },
+ {
+ "t": "p",
+ "x": "Conclusion : la couleur du précipité dépend de l'ion métallique identifié."
+ },
+ {
+ "t": "p",
+ "x": "III. Test de l'ion chlorure Cl-. Expérience : on verse quelques gouttes de nitrate d'argent (Ag+ + NO3-) dans la solution à tester."
+ },
+ {
+ "t": "p",
+ "x": "3.1 Cl- donne un précipité blanc qui noircit à la lumière : le chlorure d'argent AgCl. Réaction : Ag+ + Cl- → AgCl."
+ },
+ {
+ "t": "p",
+ "x": "IV. Formules des solutions ioniques. La solution est électriquement neutre : charges + = charges -. On met des coefficients devant les ions."
+ },
+ {
+ "t": "p",
+ "x": "4.1 Acide chlorhydrique : (H+ + Cl-) : 1 H+ pour 1 Cl-."
+ },
+ {
+ "t": "p",
+ "x": "4.2 Chlorure ferreux : (Fe2+ + 2Cl-) : 1 Fe2+ pour 2 Cl-."
+ },
+ {
+ "t": "p",
+ "x": "4.3 Chlorure d'aluminium : (Al3+ + 3Cl-) : 1 Al3+ pour 3 Cl-."
+ },
+ {
+ "t": "fx",
+ "x": "À RETENIR : soude → la couleur du précipité donne l'ion métallique • nitrate d'argent → blanc qui noircit = Cl-"
+ }
+ ]
+ },
+ "ar": {
+ "title": "اختبارات التعرف على الأيونات",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+  "اختبار التعرف: كنزيدو متفاعل (مادة كتتفاعل) للمحلول اللي كنختبرو باش نعرفو أشمن أيون فيه.",
+  "الراسب: صلب كيتكون وكيبان فالمحلول. لونو كيقول أشمن أيون موجود.",
+  "متفاعلات هاد الدرس: الصودا (Na+ + HO-) للأيونات المعدنية، ونترات الفضة (Ag+ + NO3-) لأيون الكلور.",
+  "بالصودا: Cu2+ أزرق، Zn2+ أبيض مائل للأزرق المخضر، Fe2+ أخضر، Fe3+ بلون الصدأ، Al3+ أبيض.",
+  "بنترات الفضة: Cl- كيعطي راسب أبيض كيسود فالضو، هو كلورور الفضة AgCl.",
+  "المحلول متعادل كهربائياً: الشحنات + = الشحنات -. كنحطو معاملات قدام الأيونات.",
+  "للمحافظة: الصودا → لون الراسب كيعطي الأيون المعدني؛ نترات الفضة → أبيض كيسود = Cl-."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "اختبارات التعرف على الأيونات. اختبار التعرف كيخدم باش نعرفو أشمن أيون فيه محلول."
+ },
+ {
+ "t": "p",
+ "x": "I. التعاريف. 1.1 اختبار التعرف: كنزيدو متفاعل (مادة كتتفاعل) للمحلول اللي كنختبرو باش نعرفو أشمن أيون فيه."
+ },
+ {
+ "t": "p",
+ "x": "1.2 الراسب: صلب كيتكون وكيبان فالمحلول. لونو كيقول أشمن أيون موجود."
+ },
+ {
+ "t": "p",
+ "x": "1.3 متفاعلات هاد الدرس: الصودا ونترات الفضة."
+ },
+ {
+ "t": "p",
+ "x": "II. اختبار الأيونات المعدنية: الصودا. التجربة: كنصبو شي قطرات من هيدروكسيد الصوديوم (الصودا: Na+ + HO-) فالمحلول اللي كنختبرو."
+ },
+ {
+ "t": "p",
+ "x": "2.1 Cu2+: راسب أزرق، هيدروكسيد النحاس Cu(HO)2. التفاعل: Cu2+ + 2HO- → Cu(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.2 Zn2+: راسب أبيض مائل للأزرق المخضر، هيدروكسيد الزنك Zn(HO)2. التفاعل: Zn2+ + 2HO- → Zn(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.3 Fe2+: راسب أخضر، هيدروكسيد الحديد II Fe(HO)2. التفاعل: Fe2+ + 2HO- → Fe(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.4 Fe3+: راسب بلون الصدأ، هيدروكسيد الحديد III Fe(HO)3. التفاعل: Fe3+ + 3HO- → Fe(HO)3."
+ },
+ {
+ "t": "p",
+ "x": "2.5 Al3+: راسب أبيض، هيدروكسيد الألومنيوم Al(HO)3. التفاعل: Al3+ + 3HO- → Al(HO)3."
+ },
+ {
+ "t": "fx",
+ "x": "Cu2+ أزرق • Zn2+ أبيض مائل للأزرق المخضر • Fe2+ أخضر • Fe3+ بلون الصدأ • Al3+ أبيض"
+ },
+ {
+ "t": "p",
+ "x": "الاستنتاج: لون الراسب كيتبدل حسب الأيون المعدني اللي تعرفنا عليه."
+ },
+ {
+ "t": "p",
+ "x": "III. اختبار أيون الكلور Cl-. التجربة: كنصبو شي قطرات من نترات الفضة (Ag+ + NO3-) فالمحلول اللي كنختبرو."
+ },
+ {
+ "t": "p",
+ "x": "3.1 Cl- كيعطي راسب أبيض كيسود فالضو: هو كلورور الفضة AgCl. التفاعل: Ag+ + Cl- → AgCl."
+ },
+ {
+ "t": "p",
+ "x": "IV. صيغ المحاليل الأيونية. المحلول متعادل كهربائياً: الشحنات + = الشحنات -. كنحطو معاملات قدام الأيونات."
+ },
+ {
+ "t": "p",
+ "x": "4.1 حمض كلور الماء: (H+ + Cl-): 1 H+ مقابل 1 Cl-."
+ },
+ {
+ "t": "p",
+ "x": "4.2 كلورور الحديد II: (Fe2+ + 2Cl-): 1 Fe2+ مقابل 2 Cl-."
+ },
+ {
+ "t": "p",
+ "x": "4.3 كلورور الألومنيوم: (Al3+ + 3Cl-): 1 Al3+ مقابل 3 Cl-."
+ },
+ {
+ "t": "fx",
+ "x": "للمحافظة: الصودا → لون الراسب كيعطي الأيون المعدني • نترات الفضة → أبيض كيسود = Cl-"
+ }
+ ]
+ }
+ }
  ],
  "series": [
  {
@@ -4440,7 +4630,1024 @@
  }
  ]
  }
-}
+},
+{
+ "id": "3c-tests-ions-quiz",
+ "correctionPages": [
+  "images/3c-tests-ions-quiz-correction-p1.jpg"
+ ],
+ "correctionPdf": "images/3c-tests-ions-quiz-correction.pdf",
+ "fr": {
+ "title": "Quiz — Tests de reconnaissance des ions",
+ "questions": [
+ {
+ "q": "Un test de reconnaissance sert à savoir :",
+ "options": [
+  "quel ion contient la solution",
+  "la masse de la solution",
+  "la température"
+ ],
+ "answer": 0,
+ "why": "Le test de reconnaissance sert à savoir quel ion contient la solution."
+ },
+ {
+ "q": "Pour tester une solution, on ajoute :",
+ "options": [
+  "du sable",
+  "un réactif",
+  "de l'huile"
+ ],
+ "answer": 1,
+ "why": "On ajoute un réactif, le produit qui réagit avec l'ion cherché."
+ },
+ {
+ "q": "Un précipité est :",
+ "options": [
+  "un gaz invisible",
+  "un liquide coloré",
+  "un solide qui se forme dans la solution"
+ ],
+ "answer": 2,
+ "why": "Un précipité est un solide qui se forme et apparaît dans la solution."
+ },
+ {
+ "q": "La couleur du précipité indique :",
+ "options": [
+  "la masse du tube",
+  "l'ion présent",
+  "le volume versé"
+ ],
+ "answer": 1,
+ "why": "La couleur du précipité dépend de l'ion métallique : elle dit quel ion est présent."
+ },
+ {
+ "q": "Le réactif des ions métalliques est :",
+ "options": [
+  "la soude",
+  "le nitrate d'argent",
+  "l'eau pure"
+ ],
+ "answer": 0,
+ "why": "On teste les ions métalliques avec la soude, l'hydroxyde de sodium."
+ },
+ {
+ "q": "La soude est l'hydroxyde de :",
+ "options": [
+  "cuivre",
+  "fer",
+  "sodium"
+ ],
+ "answer": 2,
+ "why": "La soude est l'hydroxyde de sodium : Na+ + HO-."
+ },
+ {
+ "q": "La formule de la soude est :",
+ "options": [
+  "(Na+ + HO-)",
+  "(Ag+ + NO3-)",
+  "(H+ + Cl-)"
+ ],
+ "answer": 0,
+ "why": "La soude est (Na+ + HO-) ; (Ag+ + NO3-) est le nitrate d'argent."
+ },
+ {
+ "q": "Le réactif de l'ion chlorure est :",
+ "options": [
+  "la soude",
+  "le vinaigre",
+  "le nitrate d'argent"
+ ],
+ "answer": 2,
+ "why": "On teste l'ion chlorure Cl- avec le nitrate d'argent."
+ },
+ {
+ "q": "La formule du nitrate d'argent est :",
+ "options": [
+  "(Na+ + HO-)",
+  "(Ag+ + NO3-)",
+  "(Fe2+ + 2Cl-)"
+ ],
+ "answer": 1,
+ "why": "Le nitrate d'argent est (Ag+ + NO3-) ; (Na+ + HO-) est la soude."
+ },
+ {
+ "q": "On verse dans la solution à tester :",
+ "options": [
+  "un litre de réactif",
+  "un métal solide",
+  "quelques gouttes de réactif"
+ ],
+ "answer": 2,
+ "why": "On verse quelques gouttes de réactif dans la solution à tester."
+ },
+ {
+ "q": "Avec la soude, Cu2+ donne un précipité :",
+ "options": [
+  "vert",
+  "bleu",
+  "rouille"
+ ],
+ "answer": 1,
+ "why": "Avec la soude, Cu2+ donne un précipité bleu d'hydroxyde de cuivre Cu(HO)2."
+ },
+ {
+ "q": "Avec la soude, Fe2+ donne un précipité :",
+ "options": [
+  "bleu",
+  "blanc",
+  "vert"
+ ],
+ "answer": 2,
+ "why": "Avec la soude, Fe2+ donne un précipité vert d'hydroxyde de fer II Fe(HO)2."
+ },
+ {
+ "q": "Avec la soude, Fe3+ donne un précipité :",
+ "options": [
+  "rouille",
+  "vert",
+  "bleu"
+ ],
+ "answer": 0,
+ "why": "Avec la soude, Fe3+ donne un précipité couleur de rouille, l'hydroxyde de fer III Fe(HO)3."
+ },
+ {
+ "q": "Avec la soude, Zn2+ donne un précipité :",
+ "options": [
+  "bleu",
+  "vert",
+  "blanc"
+ ],
+ "answer": 2,
+ "why": "Avec la soude, Zn2+ donne un précipité blanc turquoise, l'hydroxyde de zinc Zn(HO)2."
+ },
+ {
+ "q": "Avec la soude, Al3+ donne un précipité :",
+ "options": [
+  "rouille",
+  "blanc",
+  "vert"
+ ],
+ "answer": 1,
+ "why": "Avec la soude, Al3+ donne un précipité blanc d'hydroxyde d'aluminium Al(HO)3."
+ },
+ {
+ "q": "Un précipité bleu avec la soude montre :",
+ "options": [
+  "Cu2+",
+  "Fe2+",
+  "Zn2+"
+ ],
+ "answer": 0,
+ "why": "Le bleu est la couleur du précipité de Cu2+ avec la soude."
+ },
+ {
+ "q": "Un précipité vert avec la soude montre :",
+ "options": [
+  "Fe3+",
+  "Al3+",
+  "Fe2+"
+ ],
+ "answer": 2,
+ "why": "Le vert est la couleur du précipité de Fe2+ avec la soude."
+ },
+ {
+ "q": "Un précipité rouille avec la soude montre :",
+ "options": [
+  "Fe3+",
+  "Cu2+",
+  "Fe2+"
+ ],
+ "answer": 0,
+ "why": "La couleur de rouille est celle du précipité de Fe3+ avec la soude."
+ },
+ {
+ "q": "Un précipité blanc avec la soude peut montrer :",
+ "options": [
+  "Cu2+",
+  "Zn2+ ou Al3+",
+  "Fe3+"
+ ],
+ "answer": 1,
+ "why": "Zn2+ et Al3+ donnent tous les deux un précipité blanc avec la soude."
+ },
+ {
+ "q": "L'ion de cuivre s'écrit :",
+ "options": [
+  "Cu2+",
+  "Cu3+",
+  "Cu-"
+ ],
+ "answer": 0,
+ "why": "L'ion de cuivre est Cu2+ : il a perdu deux électrons."
+ },
+ {
+ "q": "L'hydroxyde de cuivre II a pour formule :",
+ "options": [
+  "Cu(OH)3",
+  "CuCl2",
+  "Cu(OH)2"
+ ],
+ "answer": 2,
+ "why": "Cu2+ s'unit à 2 HO- : la formule est Cu(OH)2."
+ },
+ {
+ "q": "L'hydroxyde de fer II a pour formule :",
+ "options": [
+  "Fe(OH)2",
+  "Fe(OH)3",
+  "FeCl2"
+ ],
+ "answer": 0,
+ "why": "Fe2+ s'unit à 2 HO- : la formule est Fe(OH)2."
+ },
+ {
+ "q": "L'hydroxyde de fer III a pour formule :",
+ "options": [
+  "Fe(OH)2",
+  "Fe(OH)3",
+  "FeO"
+ ],
+ "answer": 1,
+ "why": "Fe3+ s'unit à 3 HO- : la formule est Fe(OH)3."
+ },
+ {
+ "q": "L'hydroxyde de zinc a pour formule :",
+ "options": [
+  "Zn(OH)2",
+  "Zn(OH)3",
+  "ZnCl"
+ ],
+ "answer": 0,
+ "why": "Zn2+ s'unit à 2 HO- : la formule est Zn(OH)2."
+ },
+ {
+ "q": "L'hydroxyde d'aluminium a pour formule :",
+ "options": [
+  "Al(OH)2",
+  "AlCl3",
+  "Al(OH)3"
+ ],
+ "answer": 2,
+ "why": "Al3+ s'unit à 3 HO- : la formule est Al(OH)3."
+ },
+ {
+ "q": "Équation du test de Cu2+ :",
+ "options": [
+  "Cu2+ + HO- → CuOH",
+  "Cu2+ + 2HO- → Cu(OH)2",
+  "Cu2+ + 3HO- → Cu(OH)3"
+ ],
+ "answer": 1,
+ "why": "Cu2+ a deux charges + : il faut 2 HO- pour la neutralité, donc Cu2+ + 2HO- → Cu(OH)2."
+ },
+ {
+ "q": "Équation du test de Fe3+ :",
+ "options": [
+  "Fe3+ + 3HO- → Fe(OH)3",
+  "Fe3+ + 2HO- → Fe(OH)2",
+  "Fe3+ + HO- → FeOH"
+ ],
+ "answer": 0,
+ "why": "Fe3+ a trois charges + : il faut 3 HO-, donc Fe3+ + 3HO- → Fe(OH)3."
+ },
+ {
+ "q": "Équation du test de Al3+ :",
+ "options": [
+  "Al3+ + 2HO- → Al(OH)2",
+  "Al3+ + 3HO- → Al(OH)3",
+  "Al3+ + Cl- → AlCl"
+ ],
+ "answer": 1,
+ "why": "Al3+ a trois charges + : il faut 3 HO-, donc Al3+ + 3HO- → Al(OH)3."
+ },
+ {
+ "q": "Combien de HO- pour un ion Fe2+ ?",
+ "options": [
+  "1",
+  "3",
+  "2"
+ ],
+ "answer": 2,
+ "why": "Fe2+ porte deux charges + : il faut 2 HO- pour équilibrer."
+ },
+ {
+ "q": "Combien de HO- pour un ion Zn2+ ?",
+ "options": [
+  "3",
+  "2",
+  "1"
+ ],
+ "answer": 1,
+ "why": "Zn2+ porte deux charges + : il faut 2 HO- pour équilibrer."
+ },
+ {
+ "q": "L'ion chlorure s'écrit :",
+ "options": [
+  "Cl-",
+  "Cl+",
+  "Cl2-"
+ ],
+ "answer": 0,
+ "why": "L'ion chlorure est Cl- : il a gagné un électron."
+ },
+ {
+ "q": "Avec le nitrate d'argent, Cl- donne un précipité :",
+ "options": [
+  "bleu",
+  "vert",
+  "blanc"
+ ],
+ "answer": 2,
+ "why": "Avec le nitrate d'argent, Cl- donne un précipité blanc de chlorure d'argent."
+ },
+ {
+ "q": "Le précipité de AgCl à la lumière :",
+ "options": [
+  "devient bleu",
+  "noircit",
+  "disparaît"
+ ],
+ "answer": 1,
+ "why": "Le chlorure d'argent noircit à la lumière."
+ },
+ {
+ "q": "La formule du chlorure d'argent est :",
+ "options": [
+  "AgCl2",
+  "Ag2Cl",
+  "AgCl"
+ ],
+ "answer": 2,
+ "why": "Ag+ et Cl- ont une charge chacun : la formule est AgCl."
+ },
+ {
+ "q": "Équation du test de Cl- :",
+ "options": [
+  "Ag+ + Cl- → AgCl",
+  "Ag+ + HO- → AgOH",
+  "Na+ + Cl- → NaCl"
+ ],
+ "answer": 0,
+ "why": "Le test de Cl- s'écrit Ag+ + Cl- → AgCl."
+ },
+ {
+ "q": "Un précipité blanc qui noircit montre :",
+ "options": [
+  "Cu2+",
+  "Cl-",
+  "Fe2+"
+ ],
+ "answer": 1,
+ "why": "Le précipité blanc qui noircit à la lumière est celui du chlorure d'argent : l'ion est Cl-."
+ },
+ {
+ "q": "Dans le nitrate d'argent, l'ion qui réagit est :",
+ "options": [
+  "NO3-",
+  "Na+",
+  "Ag+"
+ ],
+ "answer": 2,
+ "why": "C'est l'ion argent Ag+ qui réagit avec Cl- pour donner AgCl."
+ },
+ {
+ "q": "Dans la soude, l'ion qui réagit est :",
+ "options": [
+  "Na+",
+  "HO-",
+  "Cl-"
+ ],
+ "answer": 1,
+ "why": "C'est l'ion HO- de la soude qui réagit avec les ions métalliques."
+ },
+ {
+ "q": "Le précipité AgCl est de couleur :",
+ "options": [
+  "blanche",
+  "rouille",
+  "verte"
+ ],
+ "answer": 0,
+ "why": "Le chlorure d'argent AgCl est un précipité blanc, qui noircit à la lumière."
+ },
+ {
+ "q": "Pour tester Cl-, on verse quelques gouttes de :",
+ "options": [
+  "soude",
+  "eau de Javel",
+  "nitrate d'argent"
+ ],
+ "answer": 2,
+ "why": "On verse quelques gouttes de nitrate d'argent dans la solution à tester."
+ },
+ {
+ "q": "Une solution ionique est électriquement :",
+ "options": [
+  "positive",
+  "neutre",
+  "négative"
+ ],
+ "answer": 1,
+ "why": "Les charges + et - s'équilibrent : la solution ionique est électriquement neutre."
+ },
+ {
+ "q": "Dans une solution, les charges + et - sont :",
+ "options": [
+  "égales en nombre",
+  "toujours différentes",
+  "absentes"
+ ],
+ "answer": 0,
+ "why": "La solution est neutre : la charge + totale est égale à la charge - totale."
+ },
+ {
+ "q": "La formule de l'acide chlorhydrique est :",
+ "options": [
+  "(H+ + 2Cl-)",
+  "(2H+ + Cl-)",
+  "(H+ + Cl-)"
+ ],
+ "answer": 2,
+ "why": "H+ et Cl- ont une charge chacun : la formule est (H+ + Cl-)."
+ },
+ {
+ "q": "La formule du chlorure ferreux est :",
+ "options": [
+  "(Fe2+ + 2Cl-)",
+  "(Fe2+ + Cl-)",
+  "(Fe3+ + 3Cl-)"
+ ],
+ "answer": 0,
+ "why": "Fe2+ porte deux charges + : il faut 2 Cl-, donc (Fe2+ + 2Cl-)."
+ },
+ {
+ "q": "La formule du chlorure d'aluminium est :",
+ "options": [
+  "(Al3+ + Cl-)",
+  "(Al3+ + 3Cl-)",
+  "(Al3+ + 2Cl-)"
+ ],
+ "answer": 1,
+ "why": "Al3+ porte trois charges + : il faut 3 Cl-, donc (Al3+ + 3Cl-)."
+ },
+ {
+ "q": "Pour 1 ion Al3+, il faut combien de Cl- ?",
+ "options": [
+  "1",
+  "2",
+  "3"
+ ],
+ "answer": 2,
+ "why": "Al3+ a trois charges + : il faut 3 Cl- pour que la solution reste neutre."
+ },
+ {
+ "q": "Soude → précipité bleu, puis nitrate d'argent → blanc qui noircit : la solution contient :",
+ "options": [
+  "Fe2+ et Cl-",
+  "Cu2+ et Cl-",
+  "Zn2+ seulement"
+ ],
+ "answer": 1,
+ "why": "Bleu avec la soude = Cu2+ ; blanc qui noircit avec le nitrate d'argent = Cl-."
+ },
+ {
+ "q": "Soude → précipité vert : la solution contient :",
+ "options": [
+  "Fe2+",
+  "Fe3+",
+  "Cu2+"
+ ],
+ "answer": 0,
+ "why": "Le précipité vert avec la soude est celui de Fe2+."
+ },
+ {
+ "q": "Soude → précipité rouille : la solution contient :",
+ "options": [
+  "Al3+",
+  "Zn2+",
+  "Fe3+"
+ ],
+ "answer": 2,
+ "why": "Le précipité couleur de rouille avec la soude est celui de Fe3+."
+ },
+ {
+ "q": "La méthode : on observe la couleur, puis on conclut :",
+ "options": [
+  "la masse de l'ion",
+  "le nom de l'ion",
+  "le prix du réactif"
+ ],
+ "answer": 1,
+ "why": "La couleur du précipité permet de conclure le nom de l'ion présent dans la solution."
+ }
+ ]
+ },
+ "ar": {
+ "title": "كويز — اختبارات التعرف على الأيونات",
+ "questions": [
+ {
+ "q": "اختبار التعرف كيخدم باش نعرفو:",
+ "options": [
+  "أشمن أيون فيه المحلول",
+  "كتلة المحلول",
+  "درجة الحرارة"
+ ],
+ "answer": 0,
+ "why": "اختبار التعرف كيخدم باش نعرفو أشمن أيون فيه المحلول."
+ },
+ {
+ "q": "باش نختبرو محلول، كنزيدو:",
+ "options": [
+  "الرمل",
+  "متفاعل",
+  "الزيت"
+ ],
+ "answer": 1,
+ "why": "كنزيدو متفاعل، هو المادة اللي كتتفاعل مع الأيون اللي كنقلبو عليه."
+ },
+ {
+ "q": "الراسب هو:",
+ "options": [
+  "غاز ما كيتشافش",
+  "سائل ملون",
+  "صلب كيتكون فالمحلول"
+ ],
+ "answer": 2,
+ "why": "الراسب هو صلب كيتكون وكيبان فالمحلول."
+ },
+ {
+ "q": "لون الراسب كيدل على:",
+ "options": [
+  "كتلة الأنبوب",
+  "الأيون الموجود",
+  "الحجم المصبوب"
+ ],
+ "answer": 1,
+ "why": "لون الراسب كيتبدل حسب الأيون المعدني: كيقول أشمن أيون موجود."
+ },
+ {
+ "q": "المتفاعل مع الأيونات المعدنية هو:",
+ "options": [
+  "الصودا",
+  "نترات الفضة",
+  "الماء النقي"
+ ],
+ "answer": 0,
+ "why": "كنختبرو الأيونات المعدنية بالصودا، هيدروكسيد الصوديوم."
+ },
+ {
+ "q": "الصودا هي هيدروكسيد:",
+ "options": [
+  "النحاس",
+  "الحديد",
+  "الصوديوم"
+ ],
+ "answer": 2,
+ "why": "الصودا هي هيدروكسيد الصوديوم: Na+ + HO-."
+ },
+ {
+ "q": "صيغة الصودا هي:",
+ "options": [
+  "(Na+ + HO-)",
+  "(Ag+ + NO3-)",
+  "(H+ + Cl-)"
+ ],
+ "answer": 0,
+ "why": "الصودا هي (Na+ + HO-)؛ (Ag+ + NO3-) هي نترات الفضة."
+ },
+ {
+ "q": "المتفاعل مع أيون الكلور هو:",
+ "options": [
+  "الصودا",
+  "الخل",
+  "نترات الفضة"
+ ],
+ "answer": 2,
+ "why": "كنختبرو أيون الكلور Cl- بنترات الفضة."
+ },
+ {
+ "q": "صيغة نترات الفضة هي:",
+ "options": [
+  "(Na+ + HO-)",
+  "(Ag+ + NO3-)",
+  "(Fe2+ + 2Cl-)"
+ ],
+ "answer": 1,
+ "why": "نترات الفضة هي (Ag+ + NO3-)؛ (Na+ + HO-) هي الصودا."
+ },
+ {
+ "q": "كنصبو فالمحلول اللي كنختبرو:",
+ "options": [
+  "لتر من المتفاعل",
+  "معدن صلب",
+  "شي قطرات من المتفاعل"
+ ],
+ "answer": 2,
+ "why": "كنصبو شي قطرات من المتفاعل فالمحلول اللي كنختبرو."
+ },
+ {
+ "q": "بالصودا، Cu2+ كيعطي راسب:",
+ "options": [
+  "أخضر",
+  "أزرق",
+  "بلون الصدأ"
+ ],
+ "answer": 1,
+ "why": "بالصودا، Cu2+ كيعطي راسب أزرق ديال هيدروكسيد النحاس Cu(HO)2."
+ },
+ {
+ "q": "بالصودا، Fe2+ كيعطي راسب:",
+ "options": [
+  "أزرق",
+  "أبيض",
+  "أخضر"
+ ],
+ "answer": 2,
+ "why": "بالصودا، Fe2+ كيعطي راسب أخضر ديال هيدروكسيد الحديد II Fe(HO)2."
+ },
+ {
+ "q": "بالصودا، Fe3+ كيعطي راسب:",
+ "options": [
+  "بلون الصدأ",
+  "أخضر",
+  "أزرق"
+ ],
+ "answer": 0,
+ "why": "بالصودا، Fe3+ كيعطي راسب بلون الصدأ، هيدروكسيد الحديد III Fe(HO)3."
+ },
+ {
+ "q": "بالصودا، Zn2+ كيعطي راسب:",
+ "options": [
+  "أزرق",
+  "أخضر",
+  "أبيض"
+ ],
+ "answer": 2,
+ "why": "بالصودا، Zn2+ كيعطي راسب أبيض مائل للأزرق المخضر، هيدروكسيد الزنك Zn(HO)2."
+ },
+ {
+ "q": "بالصودا، Al3+ كيعطي راسب:",
+ "options": [
+  "بلون الصدأ",
+  "أبيض",
+  "أخضر"
+ ],
+ "answer": 1,
+ "why": "بالصودا، Al3+ كيعطي راسب أبيض ديال هيدروكسيد الألومنيوم Al(HO)3."
+ },
+ {
+ "q": "راسب أزرق بالصودا كيدل على:",
+ "options": [
+  "Cu2+",
+  "Fe2+",
+  "Zn2+"
+ ],
+ "answer": 0,
+ "why": "اللون الأزرق هو لون راسب Cu2+ بالصودا."
+ },
+ {
+ "q": "راسب أخضر بالصودا كيدل على:",
+ "options": [
+  "Fe3+",
+  "Al3+",
+  "Fe2+"
+ ],
+ "answer": 2,
+ "why": "اللون الأخضر هو لون راسب Fe2+ بالصودا."
+ },
+ {
+ "q": "راسب بلون الصدأ بالصودا كيدل على:",
+ "options": [
+  "Fe3+",
+  "Cu2+",
+  "Fe2+"
+ ],
+ "answer": 0,
+ "why": "لون الصدأ هو لون راسب Fe3+ بالصودا."
+ },
+ {
+ "q": "راسب أبيض بالصودا يقدر يدل على:",
+ "options": [
+  "Cu2+",
+  "Zn2+ ولا Al3+",
+  "Fe3+"
+ ],
+ "answer": 1,
+ "why": "Zn2+ و Al3+ بجوج كيعطيو راسب أبيض بالصودا."
+ },
+ {
+ "q": "أيون النحاس كيتكتب:",
+ "options": [
+  "Cu2+",
+  "Cu3+",
+  "Cu-"
+ ],
+ "answer": 0,
+ "why": "أيون النحاس هو Cu2+: فقد جوج إلكترونات."
+ },
+ {
+ "q": "هيدروكسيد النحاس II صيغتو:",
+ "options": [
+  "Cu(OH)3",
+  "CuCl2",
+  "Cu(OH)2"
+ ],
+ "answer": 2,
+ "why": "Cu2+ كيتحد مع 2 HO-: الصيغة هي Cu(OH)2."
+ },
+ {
+ "q": "هيدروكسيد الحديد II صيغتو:",
+ "options": [
+  "Fe(OH)2",
+  "Fe(OH)3",
+  "FeCl2"
+ ],
+ "answer": 0,
+ "why": "Fe2+ كيتحد مع 2 HO-: الصيغة هي Fe(OH)2."
+ },
+ {
+ "q": "هيدروكسيد الحديد III صيغتو:",
+ "options": [
+  "Fe(OH)2",
+  "Fe(OH)3",
+  "FeO"
+ ],
+ "answer": 1,
+ "why": "Fe3+ كيتحد مع 3 HO-: الصيغة هي Fe(OH)3."
+ },
+ {
+ "q": "هيدروكسيد الزنك صيغتو:",
+ "options": [
+  "Zn(OH)2",
+  "Zn(OH)3",
+  "ZnCl"
+ ],
+ "answer": 0,
+ "why": "Zn2+ كيتحد مع 2 HO-: الصيغة هي Zn(OH)2."
+ },
+ {
+ "q": "هيدروكسيد الألومنيوم صيغتو:",
+ "options": [
+  "Al(OH)2",
+  "AlCl3",
+  "Al(OH)3"
+ ],
+ "answer": 2,
+ "why": "Al3+ كيتحد مع 3 HO-: الصيغة هي Al(OH)3."
+ },
+ {
+ "q": "معادلة اختبار Cu2+:",
+ "options": [
+  "Cu2+ + HO- → CuOH",
+  "Cu2+ + 2HO- → Cu(OH)2",
+  "Cu2+ + 3HO- → Cu(OH)3"
+ ],
+ "answer": 1,
+ "why": "Cu2+ عندو جوج شحنات +: خاصنا 2 HO- باش يكون التعادل، إذن Cu2+ + 2HO- → Cu(OH)2."
+ },
+ {
+ "q": "معادلة اختبار Fe3+:",
+ "options": [
+  "Fe3+ + 3HO- → Fe(OH)3",
+  "Fe3+ + 2HO- → Fe(OH)2",
+  "Fe3+ + HO- → FeOH"
+ ],
+ "answer": 0,
+ "why": "Fe3+ عندو تلاتة شحنات +: خاصنا 3 HO-، إذن Fe3+ + 3HO- → Fe(OH)3."
+ },
+ {
+ "q": "معادلة اختبار Al3+:",
+ "options": [
+  "Al3+ + 2HO- → Al(OH)2",
+  "Al3+ + 3HO- → Al(OH)3",
+  "Al3+ + Cl- → AlCl"
+ ],
+ "answer": 1,
+ "why": "Al3+ عندو تلاتة شحنات +: خاصنا 3 HO-، إذن Al3+ + 3HO- → Al(OH)3."
+ },
+ {
+ "q": "شحال من HO- ليون Fe2+؟",
+ "options": [
+  "1",
+  "3",
+  "2"
+ ],
+ "answer": 2,
+ "why": "Fe2+ عندو جوج شحنات +: خاصنا 2 HO- باش نتعادلو."
+ },
+ {
+ "q": "شحال من HO- ليون Zn2+؟",
+ "options": [
+  "3",
+  "2",
+  "1"
+ ],
+ "answer": 1,
+ "why": "Zn2+ عندو جوج شحنات +: خاصنا 2 HO- باش نتعادلو."
+ },
+ {
+ "q": "أيون الكلور كيتكتب:",
+ "options": [
+  "Cl-",
+  "Cl+",
+  "Cl2-"
+ ],
+ "answer": 0,
+ "why": "أيون الكلور هو Cl-: ربح إلكترون واحد."
+ },
+ {
+ "q": "بنترات الفضة، Cl- كيعطي راسب:",
+ "options": [
+  "أزرق",
+  "أخضر",
+  "أبيض"
+ ],
+ "answer": 2,
+ "why": "بنترات الفضة، Cl- كيعطي راسب أبيض ديال كلورور الفضة."
+ },
+ {
+ "q": "راسب AgCl فالضو:",
+ "options": [
+  "كيولي أزرق",
+  "كيسود",
+  "كيتلاشى"
+ ],
+ "answer": 1,
+ "why": "كلورور الفضة كيسود فالضو."
+ },
+ {
+ "q": "صيغة كلورور الفضة هي:",
+ "options": [
+  "AgCl2",
+  "Ag2Cl",
+  "AgCl"
+ ],
+ "answer": 2,
+ "why": "Ag+ و Cl- كل واحد عندو شحنة وحدة: الصيغة هي AgCl."
+ },
+ {
+ "q": "معادلة اختبار Cl-:",
+ "options": [
+  "Ag+ + Cl- → AgCl",
+  "Ag+ + HO- → AgOH",
+  "Na+ + Cl- → NaCl"
+ ],
+ "answer": 0,
+ "why": "اختبار Cl- كيتكتب Ag+ + Cl- → AgCl."
+ },
+ {
+ "q": "راسب أبيض كيسود كيدل على:",
+ "options": [
+  "Cu2+",
+  "Cl-",
+  "Fe2+"
+ ],
+ "answer": 1,
+ "why": "الراسب الأبيض اللي كيسود فالضو هو ديال كلورور الفضة: الأيون هو Cl-."
+ },
+ {
+ "q": "فنترات الفضة، الأيون اللي كيتفاعل هو:",
+ "options": [
+  "NO3-",
+  "Na+",
+  "Ag+"
+ ],
+ "answer": 2,
+ "why": "أيون الفضة Ag+ هو اللي كيتفاعل مع Cl- وكيعطي AgCl."
+ },
+ {
+ "q": "فالصودا، الأيون اللي كيتفاعل هو:",
+ "options": [
+  "Na+",
+  "HO-",
+  "Cl-"
+ ],
+ "answer": 1,
+ "why": "أيون HO- فالصودا هو اللي كيتفاعل مع الأيونات المعدنية."
+ },
+ {
+ "q": "راسب AgCl لونو:",
+ "options": [
+  "أبيض",
+  "بلون الصدأ",
+  "أخضر"
+ ],
+ "answer": 0,
+ "why": "كلورور الفضة AgCl راسب أبيض، وكيسود فالضو."
+ },
+ {
+ "q": "باش نختبرو Cl-، كنصبو شي قطرات من:",
+ "options": [
+  "الصودا",
+  "ماء جافيل",
+  "نترات الفضة"
+ ],
+ "answer": 2,
+ "why": "كنصبو شي قطرات من نترات الفضة فالمحلول اللي كنختبرو."
+ },
+ {
+ "q": "المحلول الأيوني كهربائياً:",
+ "options": [
+  "موجب",
+  "متعادل",
+  "سالب"
+ ],
+ "answer": 1,
+ "why": "الشحنات + و - كيتعادلو: المحلول الأيوني متعادل كهربائياً."
+ },
+ {
+ "q": "فالمحلول، الشحنات + و - كتكون:",
+ "options": [
+  "متساوية فالعدد",
+  "دائماً مختلفة",
+  "ماشي موجودة"
+ ],
+ "answer": 0,
+ "why": "المحلول متعادل: مجموع الشحنات + كيساوي مجموع الشحنات -."
+ },
+ {
+ "q": "صيغة حمض كلور الماء هي:",
+ "options": [
+  "(H+ + 2Cl-)",
+  "(2H+ + Cl-)",
+  "(H+ + Cl-)"
+ ],
+ "answer": 2,
+ "why": "H+ و Cl- كل واحد عندو شحنة وحدة: الصيغة هي (H+ + Cl-)."
+ },
+ {
+ "q": "صيغة كلورور الحديد II هي:",
+ "options": [
+  "(Fe2+ + 2Cl-)",
+  "(Fe2+ + Cl-)",
+  "(Fe3+ + 3Cl-)"
+ ],
+ "answer": 0,
+ "why": "Fe2+ عندو جوج شحنات +: خاصنا 2 Cl-، إذن (Fe2+ + 2Cl-)."
+ },
+ {
+ "q": "صيغة كلورور الألومنيوم هي:",
+ "options": [
+  "(Al3+ + Cl-)",
+  "(Al3+ + 3Cl-)",
+  "(Al3+ + 2Cl-)"
+ ],
+ "answer": 1,
+ "why": "Al3+ عندو تلاتة شحنات +: خاصنا 3 Cl-، إذن (Al3+ + 3Cl-)."
+ },
+ {
+ "q": "لـ 1 أيون Al3+، شحال من Cl- خاصنا؟",
+ "options": [
+  "1",
+  "2",
+  "3"
+ ],
+ "answer": 2,
+ "why": "Al3+ عندو تلاتة شحنات +: خاصنا 3 Cl- باش يبقى المحلول متعادل."
+ },
+ {
+ "q": "الصودا → راسب أزرق، من بعد نترات الفضة → أبيض كيسود: المحلول فيه:",
+ "options": [
+  "Fe2+ و Cl-",
+  "Cu2+ و Cl-",
+  "Zn2+ فقط"
+ ],
+ "answer": 1,
+ "why": "الأزرق بالصودا = Cu2+؛ والأبيض اللي كيسود بنترات الفضة = Cl-."
+ },
+ {
+ "q": "الصودا → راسب أخضر: المحلول فيه:",
+ "options": [
+  "Fe2+",
+  "Fe3+",
+  "Cu2+"
+ ],
+ "answer": 0,
+ "why": "الراسب الأخضر بالصودا هو ديال Fe2+."
+ },
+ {
+ "q": "الصودا → راسب بلون الصدأ: المحلول فيه:",
+ "options": [
+  "Al3+",
+  "Zn2+",
+  "Fe3+"
+ ],
+ "answer": 2,
+ "why": "الراسب بلون الصدأ بالصودا هو ديال Fe3+."
+ },
+ {
+ "q": "الطريقة: كنشوفو اللون، من بعد كنستنتجو:",
+ "options": [
+  "كتلة الأيون",
+  "اسم الأيون",
+  "ثمن المتفاعل"
+ ],
+ "answer": 1,
+ "why": "لون الراسب كيخلينا نستنتجو اسم الأيون الموجود فالمحلول."
+ }
+ ]
+ }
+ }
  ],
  "exams": [
  {
@@ -4960,7 +6167,197 @@
  ]
  },
  "diagram": "images/3c-acides-bases-schema.jpg"
-}
+},
+{
+ "id": "3cr-tests-ions",
+ "pages": [
+  "images/3c-tests-ions-p1.jpg",
+  "images/3c-tests-ions-p2.jpg"
+ ],
+ "pdf": "images/3c-tests-ions.pdf",
+ "fr": {
+ "title": "Tests de reconnaissance des ions",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+  "Test de reconnaissance : on ajoute un réactif (produit qui réagit) à la solution à tester pour savoir quel ion elle contient.",
+  "Précipité : solide qui se forme et apparaît dans la solution. Sa couleur dit quel ion est présent.",
+  "Réactifs de ce cours : la soude (Na+ + HO-) pour les ions métalliques, le nitrate d'argent (Ag+ + NO3-) pour l'ion chlorure.",
+  "Avec la soude : Cu2+ bleu, Zn2+ blanc turquoise, Fe2+ vert, Fe3+ couleur de rouille, Al3+ blanc.",
+  "Avec le nitrate d'argent : Cl- donne un précipité blanc qui noircit à la lumière, le chlorure d'argent AgCl.",
+  "La solution est électriquement neutre : charges + = charges -. On met des coefficients devant les ions.",
+  "À retenir : soude → la couleur du précipité donne l'ion métallique ; nitrate d'argent → blanc qui noircit = Cl-."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "Tests de reconnaissance des ions. Un test de reconnaissance sert à savoir quel ion contient une solution."
+ },
+ {
+ "t": "p",
+ "x": "I. Les définitions. 1.1 Test de reconnaissance : on ajoute un réactif (produit qui réagit) à la solution à tester pour savoir quel ion elle contient."
+ },
+ {
+ "t": "p",
+ "x": "1.2 Précipité : solide qui se forme et apparaît dans la solution. Sa couleur dit quel ion est présent."
+ },
+ {
+ "t": "p",
+ "x": "1.3 Réactifs de ce cours : la soude et le nitrate d'argent."
+ },
+ {
+ "t": "p",
+ "x": "II. Test des ions métalliques : la soude. Expérience : on verse quelques gouttes d'hydroxyde de sodium (la soude : Na+ + HO-) dans la solution à tester."
+ },
+ {
+ "t": "p",
+ "x": "2.1 Cu2+ : précipité bleu, hydroxyde de cuivre Cu(HO)2. Réaction : Cu2+ + 2HO- → Cu(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.2 Zn2+ : précipité blanc turquoise, hydroxyde de zinc Zn(HO)2. Réaction : Zn2+ + 2HO- → Zn(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.3 Fe2+ : précipité vert, hydroxyde de fer II Fe(HO)2. Réaction : Fe2+ + 2HO- → Fe(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.4 Fe3+ : précipité couleur de rouille, hydroxyde de fer III Fe(HO)3. Réaction : Fe3+ + 3HO- → Fe(HO)3."
+ },
+ {
+ "t": "p",
+ "x": "2.5 Al3+ : précipité blanc, hydroxyde d'aluminium Al(HO)3. Réaction : Al3+ + 3HO- → Al(HO)3."
+ },
+ {
+ "t": "fx",
+ "x": "Cu2+ bleu • Zn2+ blanc turquoise • Fe2+ vert • Fe3+ couleur de rouille • Al3+ blanc"
+ },
+ {
+ "t": "p",
+ "x": "Conclusion : la couleur du précipité dépend de l'ion métallique identifié."
+ },
+ {
+ "t": "p",
+ "x": "III. Test de l'ion chlorure Cl-. Expérience : on verse quelques gouttes de nitrate d'argent (Ag+ + NO3-) dans la solution à tester."
+ },
+ {
+ "t": "p",
+ "x": "3.1 Cl- donne un précipité blanc qui noircit à la lumière : le chlorure d'argent AgCl. Réaction : Ag+ + Cl- → AgCl."
+ },
+ {
+ "t": "p",
+ "x": "IV. Formules des solutions ioniques. La solution est électriquement neutre : charges + = charges -. On met des coefficients devant les ions."
+ },
+ {
+ "t": "p",
+ "x": "4.1 Acide chlorhydrique : (H+ + Cl-) : 1 H+ pour 1 Cl-."
+ },
+ {
+ "t": "p",
+ "x": "4.2 Chlorure ferreux : (Fe2+ + 2Cl-) : 1 Fe2+ pour 2 Cl-."
+ },
+ {
+ "t": "p",
+ "x": "4.3 Chlorure d'aluminium : (Al3+ + 3Cl-) : 1 Al3+ pour 3 Cl-."
+ },
+ {
+ "t": "fx",
+ "x": "À RETENIR : soude → la couleur du précipité donne l'ion métallique • nitrate d'argent → blanc qui noircit = Cl-"
+ }
+ ]
+ },
+ "ar": {
+ "title": "اختبارات التعرف على الأيونات",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+  "اختبار التعرف: كنزيدو متفاعل (مادة كتتفاعل) للمحلول اللي كنختبرو باش نعرفو أشمن أيون فيه.",
+  "الراسب: صلب كيتكون وكيبان فالمحلول. لونو كيقول أشمن أيون موجود.",
+  "متفاعلات هاد الدرس: الصودا (Na+ + HO-) للأيونات المعدنية، ونترات الفضة (Ag+ + NO3-) لأيون الكلور.",
+  "بالصودا: Cu2+ أزرق، Zn2+ أبيض مائل للأزرق المخضر، Fe2+ أخضر، Fe3+ بلون الصدأ، Al3+ أبيض.",
+  "بنترات الفضة: Cl- كيعطي راسب أبيض كيسود فالضو، هو كلورور الفضة AgCl.",
+  "المحلول متعادل كهربائياً: الشحنات + = الشحنات -. كنحطو معاملات قدام الأيونات.",
+  "للمحافظة: الصودا → لون الراسب كيعطي الأيون المعدني؛ نترات الفضة → أبيض كيسود = Cl-."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "اختبارات التعرف على الأيونات. اختبار التعرف كيخدم باش نعرفو أشمن أيون فيه محلول."
+ },
+ {
+ "t": "p",
+ "x": "I. التعاريف. 1.1 اختبار التعرف: كنزيدو متفاعل (مادة كتتفاعل) للمحلول اللي كنختبرو باش نعرفو أشمن أيون فيه."
+ },
+ {
+ "t": "p",
+ "x": "1.2 الراسب: صلب كيتكون وكيبان فالمحلول. لونو كيقول أشمن أيون موجود."
+ },
+ {
+ "t": "p",
+ "x": "1.3 متفاعلات هاد الدرس: الصودا ونترات الفضة."
+ },
+ {
+ "t": "p",
+ "x": "II. اختبار الأيونات المعدنية: الصودا. التجربة: كنصبو شي قطرات من هيدروكسيد الصوديوم (الصودا: Na+ + HO-) فالمحلول اللي كنختبرو."
+ },
+ {
+ "t": "p",
+ "x": "2.1 Cu2+: راسب أزرق، هيدروكسيد النحاس Cu(HO)2. التفاعل: Cu2+ + 2HO- → Cu(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.2 Zn2+: راسب أبيض مائل للأزرق المخضر، هيدروكسيد الزنك Zn(HO)2. التفاعل: Zn2+ + 2HO- → Zn(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.3 Fe2+: راسب أخضر، هيدروكسيد الحديد II Fe(HO)2. التفاعل: Fe2+ + 2HO- → Fe(HO)2."
+ },
+ {
+ "t": "p",
+ "x": "2.4 Fe3+: راسب بلون الصدأ، هيدروكسيد الحديد III Fe(HO)3. التفاعل: Fe3+ + 3HO- → Fe(HO)3."
+ },
+ {
+ "t": "p",
+ "x": "2.5 Al3+: راسب أبيض، هيدروكسيد الألومنيوم Al(HO)3. التفاعل: Al3+ + 3HO- → Al(HO)3."
+ },
+ {
+ "t": "fx",
+ "x": "Cu2+ أزرق • Zn2+ أبيض مائل للأزرق المخضر • Fe2+ أخضر • Fe3+ بلون الصدأ • Al3+ أبيض"
+ },
+ {
+ "t": "p",
+ "x": "الاستنتاج: لون الراسب كيتبدل حسب الأيون المعدني اللي تعرفنا عليه."
+ },
+ {
+ "t": "p",
+ "x": "III. اختبار أيون الكلور Cl-. التجربة: كنصبو شي قطرات من نترات الفضة (Ag+ + NO3-) فالمحلول اللي كنختبرو."
+ },
+ {
+ "t": "p",
+ "x": "3.1 Cl- كيعطي راسب أبيض كيسود فالضو: هو كلورور الفضة AgCl. التفاعل: Ag+ + Cl- → AgCl."
+ },
+ {
+ "t": "p",
+ "x": "IV. صيغ المحاليل الأيونية. المحلول متعادل كهربائياً: الشحنات + = الشحنات -. كنحطو معاملات قدام الأيونات."
+ },
+ {
+ "t": "p",
+ "x": "4.1 حمض كلور الماء: (H+ + Cl-): 1 H+ مقابل 1 Cl-."
+ },
+ {
+ "t": "p",
+ "x": "4.2 كلورور الحديد II: (Fe2+ + 2Cl-): 1 Fe2+ مقابل 2 Cl-."
+ },
+ {
+ "t": "p",
+ "x": "4.3 كلورور الألومنيوم: (Al3+ + 3Cl-): 1 Al3+ مقابل 3 Cl-."
+ },
+ {
+ "t": "fx",
+ "x": "للمحافظة: الصودا → لون الراسب كيعطي الأيون المعدني • نترات الفضة → أبيض كيسود = Cl-"
+ }
+ ]
+ }
+ }
  ],
  "series": [
  {
@@ -7559,7 +8956,1024 @@
  }
  ]
  }
-}
+},
+{
+ "id": "3cr-tests-ions-quiz",
+ "correctionPages": [
+  "images/3c-tests-ions-quiz-correction-p1.jpg"
+ ],
+ "correctionPdf": "images/3c-tests-ions-quiz-correction.pdf",
+ "fr": {
+ "title": "Quiz — Tests de reconnaissance des ions",
+ "questions": [
+ {
+ "q": "Un test de reconnaissance sert à savoir :",
+ "options": [
+  "quel ion contient la solution",
+  "la masse de la solution",
+  "la température"
+ ],
+ "answer": 0,
+ "why": "Le test de reconnaissance sert à savoir quel ion contient la solution."
+ },
+ {
+ "q": "Pour tester une solution, on ajoute :",
+ "options": [
+  "du sable",
+  "un réactif",
+  "de l'huile"
+ ],
+ "answer": 1,
+ "why": "On ajoute un réactif, le produit qui réagit avec l'ion cherché."
+ },
+ {
+ "q": "Un précipité est :",
+ "options": [
+  "un gaz invisible",
+  "un liquide coloré",
+  "un solide qui se forme dans la solution"
+ ],
+ "answer": 2,
+ "why": "Un précipité est un solide qui se forme et apparaît dans la solution."
+ },
+ {
+ "q": "La couleur du précipité indique :",
+ "options": [
+  "la masse du tube",
+  "l'ion présent",
+  "le volume versé"
+ ],
+ "answer": 1,
+ "why": "La couleur du précipité dépend de l'ion métallique : elle dit quel ion est présent."
+ },
+ {
+ "q": "Le réactif des ions métalliques est :",
+ "options": [
+  "la soude",
+  "le nitrate d'argent",
+  "l'eau pure"
+ ],
+ "answer": 0,
+ "why": "On teste les ions métalliques avec la soude, l'hydroxyde de sodium."
+ },
+ {
+ "q": "La soude est l'hydroxyde de :",
+ "options": [
+  "cuivre",
+  "fer",
+  "sodium"
+ ],
+ "answer": 2,
+ "why": "La soude est l'hydroxyde de sodium : Na+ + HO-."
+ },
+ {
+ "q": "La formule de la soude est :",
+ "options": [
+  "(Na+ + HO-)",
+  "(Ag+ + NO3-)",
+  "(H+ + Cl-)"
+ ],
+ "answer": 0,
+ "why": "La soude est (Na+ + HO-) ; (Ag+ + NO3-) est le nitrate d'argent."
+ },
+ {
+ "q": "Le réactif de l'ion chlorure est :",
+ "options": [
+  "la soude",
+  "le vinaigre",
+  "le nitrate d'argent"
+ ],
+ "answer": 2,
+ "why": "On teste l'ion chlorure Cl- avec le nitrate d'argent."
+ },
+ {
+ "q": "La formule du nitrate d'argent est :",
+ "options": [
+  "(Na+ + HO-)",
+  "(Ag+ + NO3-)",
+  "(Fe2+ + 2Cl-)"
+ ],
+ "answer": 1,
+ "why": "Le nitrate d'argent est (Ag+ + NO3-) ; (Na+ + HO-) est la soude."
+ },
+ {
+ "q": "On verse dans la solution à tester :",
+ "options": [
+  "un litre de réactif",
+  "un métal solide",
+  "quelques gouttes de réactif"
+ ],
+ "answer": 2,
+ "why": "On verse quelques gouttes de réactif dans la solution à tester."
+ },
+ {
+ "q": "Avec la soude, Cu2+ donne un précipité :",
+ "options": [
+  "vert",
+  "bleu",
+  "rouille"
+ ],
+ "answer": 1,
+ "why": "Avec la soude, Cu2+ donne un précipité bleu d'hydroxyde de cuivre Cu(HO)2."
+ },
+ {
+ "q": "Avec la soude, Fe2+ donne un précipité :",
+ "options": [
+  "bleu",
+  "blanc",
+  "vert"
+ ],
+ "answer": 2,
+ "why": "Avec la soude, Fe2+ donne un précipité vert d'hydroxyde de fer II Fe(HO)2."
+ },
+ {
+ "q": "Avec la soude, Fe3+ donne un précipité :",
+ "options": [
+  "rouille",
+  "vert",
+  "bleu"
+ ],
+ "answer": 0,
+ "why": "Avec la soude, Fe3+ donne un précipité couleur de rouille, l'hydroxyde de fer III Fe(HO)3."
+ },
+ {
+ "q": "Avec la soude, Zn2+ donne un précipité :",
+ "options": [
+  "bleu",
+  "vert",
+  "blanc"
+ ],
+ "answer": 2,
+ "why": "Avec la soude, Zn2+ donne un précipité blanc turquoise, l'hydroxyde de zinc Zn(HO)2."
+ },
+ {
+ "q": "Avec la soude, Al3+ donne un précipité :",
+ "options": [
+  "rouille",
+  "blanc",
+  "vert"
+ ],
+ "answer": 1,
+ "why": "Avec la soude, Al3+ donne un précipité blanc d'hydroxyde d'aluminium Al(HO)3."
+ },
+ {
+ "q": "Un précipité bleu avec la soude montre :",
+ "options": [
+  "Cu2+",
+  "Fe2+",
+  "Zn2+"
+ ],
+ "answer": 0,
+ "why": "Le bleu est la couleur du précipité de Cu2+ avec la soude."
+ },
+ {
+ "q": "Un précipité vert avec la soude montre :",
+ "options": [
+  "Fe3+",
+  "Al3+",
+  "Fe2+"
+ ],
+ "answer": 2,
+ "why": "Le vert est la couleur du précipité de Fe2+ avec la soude."
+ },
+ {
+ "q": "Un précipité rouille avec la soude montre :",
+ "options": [
+  "Fe3+",
+  "Cu2+",
+  "Fe2+"
+ ],
+ "answer": 0,
+ "why": "La couleur de rouille est celle du précipité de Fe3+ avec la soude."
+ },
+ {
+ "q": "Un précipité blanc avec la soude peut montrer :",
+ "options": [
+  "Cu2+",
+  "Zn2+ ou Al3+",
+  "Fe3+"
+ ],
+ "answer": 1,
+ "why": "Zn2+ et Al3+ donnent tous les deux un précipité blanc avec la soude."
+ },
+ {
+ "q": "L'ion de cuivre s'écrit :",
+ "options": [
+  "Cu2+",
+  "Cu3+",
+  "Cu-"
+ ],
+ "answer": 0,
+ "why": "L'ion de cuivre est Cu2+ : il a perdu deux électrons."
+ },
+ {
+ "q": "L'hydroxyde de cuivre II a pour formule :",
+ "options": [
+  "Cu(OH)3",
+  "CuCl2",
+  "Cu(OH)2"
+ ],
+ "answer": 2,
+ "why": "Cu2+ s'unit à 2 HO- : la formule est Cu(OH)2."
+ },
+ {
+ "q": "L'hydroxyde de fer II a pour formule :",
+ "options": [
+  "Fe(OH)2",
+  "Fe(OH)3",
+  "FeCl2"
+ ],
+ "answer": 0,
+ "why": "Fe2+ s'unit à 2 HO- : la formule est Fe(OH)2."
+ },
+ {
+ "q": "L'hydroxyde de fer III a pour formule :",
+ "options": [
+  "Fe(OH)2",
+  "Fe(OH)3",
+  "FeO"
+ ],
+ "answer": 1,
+ "why": "Fe3+ s'unit à 3 HO- : la formule est Fe(OH)3."
+ },
+ {
+ "q": "L'hydroxyde de zinc a pour formule :",
+ "options": [
+  "Zn(OH)2",
+  "Zn(OH)3",
+  "ZnCl"
+ ],
+ "answer": 0,
+ "why": "Zn2+ s'unit à 2 HO- : la formule est Zn(OH)2."
+ },
+ {
+ "q": "L'hydroxyde d'aluminium a pour formule :",
+ "options": [
+  "Al(OH)2",
+  "AlCl3",
+  "Al(OH)3"
+ ],
+ "answer": 2,
+ "why": "Al3+ s'unit à 3 HO- : la formule est Al(OH)3."
+ },
+ {
+ "q": "Équation du test de Cu2+ :",
+ "options": [
+  "Cu2+ + HO- → CuOH",
+  "Cu2+ + 2HO- → Cu(OH)2",
+  "Cu2+ + 3HO- → Cu(OH)3"
+ ],
+ "answer": 1,
+ "why": "Cu2+ a deux charges + : il faut 2 HO- pour la neutralité, donc Cu2+ + 2HO- → Cu(OH)2."
+ },
+ {
+ "q": "Équation du test de Fe3+ :",
+ "options": [
+  "Fe3+ + 3HO- → Fe(OH)3",
+  "Fe3+ + 2HO- → Fe(OH)2",
+  "Fe3+ + HO- → FeOH"
+ ],
+ "answer": 0,
+ "why": "Fe3+ a trois charges + : il faut 3 HO-, donc Fe3+ + 3HO- → Fe(OH)3."
+ },
+ {
+ "q": "Équation du test de Al3+ :",
+ "options": [
+  "Al3+ + 2HO- → Al(OH)2",
+  "Al3+ + 3HO- → Al(OH)3",
+  "Al3+ + Cl- → AlCl"
+ ],
+ "answer": 1,
+ "why": "Al3+ a trois charges + : il faut 3 HO-, donc Al3+ + 3HO- → Al(OH)3."
+ },
+ {
+ "q": "Combien de HO- pour un ion Fe2+ ?",
+ "options": [
+  "1",
+  "3",
+  "2"
+ ],
+ "answer": 2,
+ "why": "Fe2+ porte deux charges + : il faut 2 HO- pour équilibrer."
+ },
+ {
+ "q": "Combien de HO- pour un ion Zn2+ ?",
+ "options": [
+  "3",
+  "2",
+  "1"
+ ],
+ "answer": 1,
+ "why": "Zn2+ porte deux charges + : il faut 2 HO- pour équilibrer."
+ },
+ {
+ "q": "L'ion chlorure s'écrit :",
+ "options": [
+  "Cl-",
+  "Cl+",
+  "Cl2-"
+ ],
+ "answer": 0,
+ "why": "L'ion chlorure est Cl- : il a gagné un électron."
+ },
+ {
+ "q": "Avec le nitrate d'argent, Cl- donne un précipité :",
+ "options": [
+  "bleu",
+  "vert",
+  "blanc"
+ ],
+ "answer": 2,
+ "why": "Avec le nitrate d'argent, Cl- donne un précipité blanc de chlorure d'argent."
+ },
+ {
+ "q": "Le précipité de AgCl à la lumière :",
+ "options": [
+  "devient bleu",
+  "noircit",
+  "disparaît"
+ ],
+ "answer": 1,
+ "why": "Le chlorure d'argent noircit à la lumière."
+ },
+ {
+ "q": "La formule du chlorure d'argent est :",
+ "options": [
+  "AgCl2",
+  "Ag2Cl",
+  "AgCl"
+ ],
+ "answer": 2,
+ "why": "Ag+ et Cl- ont une charge chacun : la formule est AgCl."
+ },
+ {
+ "q": "Équation du test de Cl- :",
+ "options": [
+  "Ag+ + Cl- → AgCl",
+  "Ag+ + HO- → AgOH",
+  "Na+ + Cl- → NaCl"
+ ],
+ "answer": 0,
+ "why": "Le test de Cl- s'écrit Ag+ + Cl- → AgCl."
+ },
+ {
+ "q": "Un précipité blanc qui noircit montre :",
+ "options": [
+  "Cu2+",
+  "Cl-",
+  "Fe2+"
+ ],
+ "answer": 1,
+ "why": "Le précipité blanc qui noircit à la lumière est celui du chlorure d'argent : l'ion est Cl-."
+ },
+ {
+ "q": "Dans le nitrate d'argent, l'ion qui réagit est :",
+ "options": [
+  "NO3-",
+  "Na+",
+  "Ag+"
+ ],
+ "answer": 2,
+ "why": "C'est l'ion argent Ag+ qui réagit avec Cl- pour donner AgCl."
+ },
+ {
+ "q": "Dans la soude, l'ion qui réagit est :",
+ "options": [
+  "Na+",
+  "HO-",
+  "Cl-"
+ ],
+ "answer": 1,
+ "why": "C'est l'ion HO- de la soude qui réagit avec les ions métalliques."
+ },
+ {
+ "q": "Le précipité AgCl est de couleur :",
+ "options": [
+  "blanche",
+  "rouille",
+  "verte"
+ ],
+ "answer": 0,
+ "why": "Le chlorure d'argent AgCl est un précipité blanc, qui noircit à la lumière."
+ },
+ {
+ "q": "Pour tester Cl-, on verse quelques gouttes de :",
+ "options": [
+  "soude",
+  "eau de Javel",
+  "nitrate d'argent"
+ ],
+ "answer": 2,
+ "why": "On verse quelques gouttes de nitrate d'argent dans la solution à tester."
+ },
+ {
+ "q": "Une solution ionique est électriquement :",
+ "options": [
+  "positive",
+  "neutre",
+  "négative"
+ ],
+ "answer": 1,
+ "why": "Les charges + et - s'équilibrent : la solution ionique est électriquement neutre."
+ },
+ {
+ "q": "Dans une solution, les charges + et - sont :",
+ "options": [
+  "égales en nombre",
+  "toujours différentes",
+  "absentes"
+ ],
+ "answer": 0,
+ "why": "La solution est neutre : la charge + totale est égale à la charge - totale."
+ },
+ {
+ "q": "La formule de l'acide chlorhydrique est :",
+ "options": [
+  "(H+ + 2Cl-)",
+  "(2H+ + Cl-)",
+  "(H+ + Cl-)"
+ ],
+ "answer": 2,
+ "why": "H+ et Cl- ont une charge chacun : la formule est (H+ + Cl-)."
+ },
+ {
+ "q": "La formule du chlorure ferreux est :",
+ "options": [
+  "(Fe2+ + 2Cl-)",
+  "(Fe2+ + Cl-)",
+  "(Fe3+ + 3Cl-)"
+ ],
+ "answer": 0,
+ "why": "Fe2+ porte deux charges + : il faut 2 Cl-, donc (Fe2+ + 2Cl-)."
+ },
+ {
+ "q": "La formule du chlorure d'aluminium est :",
+ "options": [
+  "(Al3+ + Cl-)",
+  "(Al3+ + 3Cl-)",
+  "(Al3+ + 2Cl-)"
+ ],
+ "answer": 1,
+ "why": "Al3+ porte trois charges + : il faut 3 Cl-, donc (Al3+ + 3Cl-)."
+ },
+ {
+ "q": "Pour 1 ion Al3+, il faut combien de Cl- ?",
+ "options": [
+  "1",
+  "2",
+  "3"
+ ],
+ "answer": 2,
+ "why": "Al3+ a trois charges + : il faut 3 Cl- pour que la solution reste neutre."
+ },
+ {
+ "q": "Soude → précipité bleu, puis nitrate d'argent → blanc qui noircit : la solution contient :",
+ "options": [
+  "Fe2+ et Cl-",
+  "Cu2+ et Cl-",
+  "Zn2+ seulement"
+ ],
+ "answer": 1,
+ "why": "Bleu avec la soude = Cu2+ ; blanc qui noircit avec le nitrate d'argent = Cl-."
+ },
+ {
+ "q": "Soude → précipité vert : la solution contient :",
+ "options": [
+  "Fe2+",
+  "Fe3+",
+  "Cu2+"
+ ],
+ "answer": 0,
+ "why": "Le précipité vert avec la soude est celui de Fe2+."
+ },
+ {
+ "q": "Soude → précipité rouille : la solution contient :",
+ "options": [
+  "Al3+",
+  "Zn2+",
+  "Fe3+"
+ ],
+ "answer": 2,
+ "why": "Le précipité couleur de rouille avec la soude est celui de Fe3+."
+ },
+ {
+ "q": "La méthode : on observe la couleur, puis on conclut :",
+ "options": [
+  "la masse de l'ion",
+  "le nom de l'ion",
+  "le prix du réactif"
+ ],
+ "answer": 1,
+ "why": "La couleur du précipité permet de conclure le nom de l'ion présent dans la solution."
+ }
+ ]
+ },
+ "ar": {
+ "title": "كويز — اختبارات التعرف على الأيونات",
+ "questions": [
+ {
+ "q": "اختبار التعرف كيخدم باش نعرفو:",
+ "options": [
+  "أشمن أيون فيه المحلول",
+  "كتلة المحلول",
+  "درجة الحرارة"
+ ],
+ "answer": 0,
+ "why": "اختبار التعرف كيخدم باش نعرفو أشمن أيون فيه المحلول."
+ },
+ {
+ "q": "باش نختبرو محلول، كنزيدو:",
+ "options": [
+  "الرمل",
+  "متفاعل",
+  "الزيت"
+ ],
+ "answer": 1,
+ "why": "كنزيدو متفاعل، هو المادة اللي كتتفاعل مع الأيون اللي كنقلبو عليه."
+ },
+ {
+ "q": "الراسب هو:",
+ "options": [
+  "غاز ما كيتشافش",
+  "سائل ملون",
+  "صلب كيتكون فالمحلول"
+ ],
+ "answer": 2,
+ "why": "الراسب هو صلب كيتكون وكيبان فالمحلول."
+ },
+ {
+ "q": "لون الراسب كيدل على:",
+ "options": [
+  "كتلة الأنبوب",
+  "الأيون الموجود",
+  "الحجم المصبوب"
+ ],
+ "answer": 1,
+ "why": "لون الراسب كيتبدل حسب الأيون المعدني: كيقول أشمن أيون موجود."
+ },
+ {
+ "q": "المتفاعل مع الأيونات المعدنية هو:",
+ "options": [
+  "الصودا",
+  "نترات الفضة",
+  "الماء النقي"
+ ],
+ "answer": 0,
+ "why": "كنختبرو الأيونات المعدنية بالصودا، هيدروكسيد الصوديوم."
+ },
+ {
+ "q": "الصودا هي هيدروكسيد:",
+ "options": [
+  "النحاس",
+  "الحديد",
+  "الصوديوم"
+ ],
+ "answer": 2,
+ "why": "الصودا هي هيدروكسيد الصوديوم: Na+ + HO-."
+ },
+ {
+ "q": "صيغة الصودا هي:",
+ "options": [
+  "(Na+ + HO-)",
+  "(Ag+ + NO3-)",
+  "(H+ + Cl-)"
+ ],
+ "answer": 0,
+ "why": "الصودا هي (Na+ + HO-)؛ (Ag+ + NO3-) هي نترات الفضة."
+ },
+ {
+ "q": "المتفاعل مع أيون الكلور هو:",
+ "options": [
+  "الصودا",
+  "الخل",
+  "نترات الفضة"
+ ],
+ "answer": 2,
+ "why": "كنختبرو أيون الكلور Cl- بنترات الفضة."
+ },
+ {
+ "q": "صيغة نترات الفضة هي:",
+ "options": [
+  "(Na+ + HO-)",
+  "(Ag+ + NO3-)",
+  "(Fe2+ + 2Cl-)"
+ ],
+ "answer": 1,
+ "why": "نترات الفضة هي (Ag+ + NO3-)؛ (Na+ + HO-) هي الصودا."
+ },
+ {
+ "q": "كنصبو فالمحلول اللي كنختبرو:",
+ "options": [
+  "لتر من المتفاعل",
+  "معدن صلب",
+  "شي قطرات من المتفاعل"
+ ],
+ "answer": 2,
+ "why": "كنصبو شي قطرات من المتفاعل فالمحلول اللي كنختبرو."
+ },
+ {
+ "q": "بالصودا، Cu2+ كيعطي راسب:",
+ "options": [
+  "أخضر",
+  "أزرق",
+  "بلون الصدأ"
+ ],
+ "answer": 1,
+ "why": "بالصودا، Cu2+ كيعطي راسب أزرق ديال هيدروكسيد النحاس Cu(HO)2."
+ },
+ {
+ "q": "بالصودا، Fe2+ كيعطي راسب:",
+ "options": [
+  "أزرق",
+  "أبيض",
+  "أخضر"
+ ],
+ "answer": 2,
+ "why": "بالصودا، Fe2+ كيعطي راسب أخضر ديال هيدروكسيد الحديد II Fe(HO)2."
+ },
+ {
+ "q": "بالصودا، Fe3+ كيعطي راسب:",
+ "options": [
+  "بلون الصدأ",
+  "أخضر",
+  "أزرق"
+ ],
+ "answer": 0,
+ "why": "بالصودا، Fe3+ كيعطي راسب بلون الصدأ، هيدروكسيد الحديد III Fe(HO)3."
+ },
+ {
+ "q": "بالصودا، Zn2+ كيعطي راسب:",
+ "options": [
+  "أزرق",
+  "أخضر",
+  "أبيض"
+ ],
+ "answer": 2,
+ "why": "بالصودا، Zn2+ كيعطي راسب أبيض مائل للأزرق المخضر، هيدروكسيد الزنك Zn(HO)2."
+ },
+ {
+ "q": "بالصودا، Al3+ كيعطي راسب:",
+ "options": [
+  "بلون الصدأ",
+  "أبيض",
+  "أخضر"
+ ],
+ "answer": 1,
+ "why": "بالصودا، Al3+ كيعطي راسب أبيض ديال هيدروكسيد الألومنيوم Al(HO)3."
+ },
+ {
+ "q": "راسب أزرق بالصودا كيدل على:",
+ "options": [
+  "Cu2+",
+  "Fe2+",
+  "Zn2+"
+ ],
+ "answer": 0,
+ "why": "اللون الأزرق هو لون راسب Cu2+ بالصودا."
+ },
+ {
+ "q": "راسب أخضر بالصودا كيدل على:",
+ "options": [
+  "Fe3+",
+  "Al3+",
+  "Fe2+"
+ ],
+ "answer": 2,
+ "why": "اللون الأخضر هو لون راسب Fe2+ بالصودا."
+ },
+ {
+ "q": "راسب بلون الصدأ بالصودا كيدل على:",
+ "options": [
+  "Fe3+",
+  "Cu2+",
+  "Fe2+"
+ ],
+ "answer": 0,
+ "why": "لون الصدأ هو لون راسب Fe3+ بالصودا."
+ },
+ {
+ "q": "راسب أبيض بالصودا يقدر يدل على:",
+ "options": [
+  "Cu2+",
+  "Zn2+ ولا Al3+",
+  "Fe3+"
+ ],
+ "answer": 1,
+ "why": "Zn2+ و Al3+ بجوج كيعطيو راسب أبيض بالصودا."
+ },
+ {
+ "q": "أيون النحاس كيتكتب:",
+ "options": [
+  "Cu2+",
+  "Cu3+",
+  "Cu-"
+ ],
+ "answer": 0,
+ "why": "أيون النحاس هو Cu2+: فقد جوج إلكترونات."
+ },
+ {
+ "q": "هيدروكسيد النحاس II صيغتو:",
+ "options": [
+  "Cu(OH)3",
+  "CuCl2",
+  "Cu(OH)2"
+ ],
+ "answer": 2,
+ "why": "Cu2+ كيتحد مع 2 HO-: الصيغة هي Cu(OH)2."
+ },
+ {
+ "q": "هيدروكسيد الحديد II صيغتو:",
+ "options": [
+  "Fe(OH)2",
+  "Fe(OH)3",
+  "FeCl2"
+ ],
+ "answer": 0,
+ "why": "Fe2+ كيتحد مع 2 HO-: الصيغة هي Fe(OH)2."
+ },
+ {
+ "q": "هيدروكسيد الحديد III صيغتو:",
+ "options": [
+  "Fe(OH)2",
+  "Fe(OH)3",
+  "FeO"
+ ],
+ "answer": 1,
+ "why": "Fe3+ كيتحد مع 3 HO-: الصيغة هي Fe(OH)3."
+ },
+ {
+ "q": "هيدروكسيد الزنك صيغتو:",
+ "options": [
+  "Zn(OH)2",
+  "Zn(OH)3",
+  "ZnCl"
+ ],
+ "answer": 0,
+ "why": "Zn2+ كيتحد مع 2 HO-: الصيغة هي Zn(OH)2."
+ },
+ {
+ "q": "هيدروكسيد الألومنيوم صيغتو:",
+ "options": [
+  "Al(OH)2",
+  "AlCl3",
+  "Al(OH)3"
+ ],
+ "answer": 2,
+ "why": "Al3+ كيتحد مع 3 HO-: الصيغة هي Al(OH)3."
+ },
+ {
+ "q": "معادلة اختبار Cu2+:",
+ "options": [
+  "Cu2+ + HO- → CuOH",
+  "Cu2+ + 2HO- → Cu(OH)2",
+  "Cu2+ + 3HO- → Cu(OH)3"
+ ],
+ "answer": 1,
+ "why": "Cu2+ عندو جوج شحنات +: خاصنا 2 HO- باش يكون التعادل، إذن Cu2+ + 2HO- → Cu(OH)2."
+ },
+ {
+ "q": "معادلة اختبار Fe3+:",
+ "options": [
+  "Fe3+ + 3HO- → Fe(OH)3",
+  "Fe3+ + 2HO- → Fe(OH)2",
+  "Fe3+ + HO- → FeOH"
+ ],
+ "answer": 0,
+ "why": "Fe3+ عندو تلاتة شحنات +: خاصنا 3 HO-، إذن Fe3+ + 3HO- → Fe(OH)3."
+ },
+ {
+ "q": "معادلة اختبار Al3+:",
+ "options": [
+  "Al3+ + 2HO- → Al(OH)2",
+  "Al3+ + 3HO- → Al(OH)3",
+  "Al3+ + Cl- → AlCl"
+ ],
+ "answer": 1,
+ "why": "Al3+ عندو تلاتة شحنات +: خاصنا 3 HO-، إذن Al3+ + 3HO- → Al(OH)3."
+ },
+ {
+ "q": "شحال من HO- ليون Fe2+؟",
+ "options": [
+  "1",
+  "3",
+  "2"
+ ],
+ "answer": 2,
+ "why": "Fe2+ عندو جوج شحنات +: خاصنا 2 HO- باش نتعادلو."
+ },
+ {
+ "q": "شحال من HO- ليون Zn2+؟",
+ "options": [
+  "3",
+  "2",
+  "1"
+ ],
+ "answer": 1,
+ "why": "Zn2+ عندو جوج شحنات +: خاصنا 2 HO- باش نتعادلو."
+ },
+ {
+ "q": "أيون الكلور كيتكتب:",
+ "options": [
+  "Cl-",
+  "Cl+",
+  "Cl2-"
+ ],
+ "answer": 0,
+ "why": "أيون الكلور هو Cl-: ربح إلكترون واحد."
+ },
+ {
+ "q": "بنترات الفضة، Cl- كيعطي راسب:",
+ "options": [
+  "أزرق",
+  "أخضر",
+  "أبيض"
+ ],
+ "answer": 2,
+ "why": "بنترات الفضة، Cl- كيعطي راسب أبيض ديال كلورور الفضة."
+ },
+ {
+ "q": "راسب AgCl فالضو:",
+ "options": [
+  "كيولي أزرق",
+  "كيسود",
+  "كيتلاشى"
+ ],
+ "answer": 1,
+ "why": "كلورور الفضة كيسود فالضو."
+ },
+ {
+ "q": "صيغة كلورور الفضة هي:",
+ "options": [
+  "AgCl2",
+  "Ag2Cl",
+  "AgCl"
+ ],
+ "answer": 2,
+ "why": "Ag+ و Cl- كل واحد عندو شحنة وحدة: الصيغة هي AgCl."
+ },
+ {
+ "q": "معادلة اختبار Cl-:",
+ "options": [
+  "Ag+ + Cl- → AgCl",
+  "Ag+ + HO- → AgOH",
+  "Na+ + Cl- → NaCl"
+ ],
+ "answer": 0,
+ "why": "اختبار Cl- كيتكتب Ag+ + Cl- → AgCl."
+ },
+ {
+ "q": "راسب أبيض كيسود كيدل على:",
+ "options": [
+  "Cu2+",
+  "Cl-",
+  "Fe2+"
+ ],
+ "answer": 1,
+ "why": "الراسب الأبيض اللي كيسود فالضو هو ديال كلورور الفضة: الأيون هو Cl-."
+ },
+ {
+ "q": "فنترات الفضة، الأيون اللي كيتفاعل هو:",
+ "options": [
+  "NO3-",
+  "Na+",
+  "Ag+"
+ ],
+ "answer": 2,
+ "why": "أيون الفضة Ag+ هو اللي كيتفاعل مع Cl- وكيعطي AgCl."
+ },
+ {
+ "q": "فالصودا، الأيون اللي كيتفاعل هو:",
+ "options": [
+  "Na+",
+  "HO-",
+  "Cl-"
+ ],
+ "answer": 1,
+ "why": "أيون HO- فالصودا هو اللي كيتفاعل مع الأيونات المعدنية."
+ },
+ {
+ "q": "راسب AgCl لونو:",
+ "options": [
+  "أبيض",
+  "بلون الصدأ",
+  "أخضر"
+ ],
+ "answer": 0,
+ "why": "كلورور الفضة AgCl راسب أبيض، وكيسود فالضو."
+ },
+ {
+ "q": "باش نختبرو Cl-، كنصبو شي قطرات من:",
+ "options": [
+  "الصودا",
+  "ماء جافيل",
+  "نترات الفضة"
+ ],
+ "answer": 2,
+ "why": "كنصبو شي قطرات من نترات الفضة فالمحلول اللي كنختبرو."
+ },
+ {
+ "q": "المحلول الأيوني كهربائياً:",
+ "options": [
+  "موجب",
+  "متعادل",
+  "سالب"
+ ],
+ "answer": 1,
+ "why": "الشحنات + و - كيتعادلو: المحلول الأيوني متعادل كهربائياً."
+ },
+ {
+ "q": "فالمحلول، الشحنات + و - كتكون:",
+ "options": [
+  "متساوية فالعدد",
+  "دائماً مختلفة",
+  "ماشي موجودة"
+ ],
+ "answer": 0,
+ "why": "المحلول متعادل: مجموع الشحنات + كيساوي مجموع الشحنات -."
+ },
+ {
+ "q": "صيغة حمض كلور الماء هي:",
+ "options": [
+  "(H+ + 2Cl-)",
+  "(2H+ + Cl-)",
+  "(H+ + Cl-)"
+ ],
+ "answer": 2,
+ "why": "H+ و Cl- كل واحد عندو شحنة وحدة: الصيغة هي (H+ + Cl-)."
+ },
+ {
+ "q": "صيغة كلورور الحديد II هي:",
+ "options": [
+  "(Fe2+ + 2Cl-)",
+  "(Fe2+ + Cl-)",
+  "(Fe3+ + 3Cl-)"
+ ],
+ "answer": 0,
+ "why": "Fe2+ عندو جوج شحنات +: خاصنا 2 Cl-، إذن (Fe2+ + 2Cl-)."
+ },
+ {
+ "q": "صيغة كلورور الألومنيوم هي:",
+ "options": [
+  "(Al3+ + Cl-)",
+  "(Al3+ + 3Cl-)",
+  "(Al3+ + 2Cl-)"
+ ],
+ "answer": 1,
+ "why": "Al3+ عندو تلاتة شحنات +: خاصنا 3 Cl-، إذن (Al3+ + 3Cl-)."
+ },
+ {
+ "q": "لـ 1 أيون Al3+، شحال من Cl- خاصنا؟",
+ "options": [
+  "1",
+  "2",
+  "3"
+ ],
+ "answer": 2,
+ "why": "Al3+ عندو تلاتة شحنات +: خاصنا 3 Cl- باش يبقى المحلول متعادل."
+ },
+ {
+ "q": "الصودا → راسب أزرق، من بعد نترات الفضة → أبيض كيسود: المحلول فيه:",
+ "options": [
+  "Fe2+ و Cl-",
+  "Cu2+ و Cl-",
+  "Zn2+ فقط"
+ ],
+ "answer": 1,
+ "why": "الأزرق بالصودا = Cu2+؛ والأبيض اللي كيسود بنترات الفضة = Cl-."
+ },
+ {
+ "q": "الصودا → راسب أخضر: المحلول فيه:",
+ "options": [
+  "Fe2+",
+  "Fe3+",
+  "Cu2+"
+ ],
+ "answer": 0,
+ "why": "الراسب الأخضر بالصودا هو ديال Fe2+."
+ },
+ {
+ "q": "الصودا → راسب بلون الصدأ: المحلول فيه:",
+ "options": [
+  "Al3+",
+  "Zn2+",
+  "Fe3+"
+ ],
+ "answer": 2,
+ "why": "الراسب بلون الصدأ بالصودا هو ديال Fe3+."
+ },
+ {
+ "q": "الطريقة: كنشوفو اللون، من بعد كنستنتجو:",
+ "options": [
+  "كتلة الأيون",
+  "اسم الأيون",
+  "ثمن المتفاعل"
+ ],
+ "answer": 1,
+ "why": "لون الراسب كيخلينا نستنتجو اسم الأيون الموجود فالمحلول."
+ }
+ ]
+ }
+ }
  ],
  "exams": [
  {
