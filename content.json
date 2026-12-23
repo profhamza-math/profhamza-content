@@ -1,6 +1,6 @@
 {
- "version": 22,
- "updated_at": "2026-12-23T00:09:41Z",
+ "version": 23,
+ "updated_at": "2026-12-23T12:00:25Z",
  "levels": {
  "tc": {
  "subjects": {
@@ -603,7 +603,232 @@
  ]
  },
  "diagram": "images/3c-combustion-schema.jpg"
+ },
+ {
+ "id": "3c-acides-bases",
+ "pages": [
+ "images/3c-acides-bases-p1.jpg",
+ "images/3c-acides-bases-p2.jpg"
+ ],
+ "pdf": "images/3c-acides-bases.pdf",
+ "fr": {
+ "title": "Solutions acides et basiques",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+ "Solution aqueuse : mélange homogène (partout pareil) obtenu en dissolvant un corps dans l'eau. L'eau est le solvant, le corps dissous est le soluté.",
+ "pH : nombre sans unité, entre 0 et 14, qui dit si une solution est acide, neutre ou basique.",
+ "Solution acide : pH < 7 (jus de citron, vinaigre). Solution neutre : pH = 7 (eau pure). Solution basique : pH > 7 (eau savonneuse, eau de Javel, soude).",
+ "Plus le pH est petit, plus c'est acide ; plus il est grand, plus c'est basique. On ne goûte jamais un produit chimique : on mesure son pH.",
+ "Papier pH : pH approché, on compare la couleur à l'échelle de la boîte. pH-mètre : sonde plongée dans la solution, pH exact (par exemple 3,2).",
+ "Classement : acide chlorhydrique ≈ 1, citron ≈ 2, vinaigre ≈ 3, café ≈ 5, eau pure 7, eau savonneuse ≈ 9 à 10, eau de Javel ≈ 12, soude ≈ 13 à 14.",
+ "Dilution : ajouter de l'eau distillée (pH = 7). Le pH se rapproche de 7 sans le franchir : un acide dilué reste acide, une base diluée reste basique.",
+ "Dangers : acides et bases concentrés sont corrosifs. Lunettes, gants, blouse ; verser l'acide dans l'eau, jamais l'inverse ; projection : rincer à l'eau, prévenir le professeur."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "Les solutions acides et basiques. Une solution aqueuse est un mélange homogène (partout pareil) obtenu en dissolvant un corps dans l'eau. L'eau est le solvant, le corps dissous est le soluté. Exemple : sel dissous dans l'eau."
+ },
+ {
+ "t": "p",
+ "x": "I. Les définitions. 1.1 Solution aqueuse : mélange homogène (partout pareil) obtenu en dissolvant un corps dans l'eau. L'eau est le solvant, le corps dissous est le soluté. Exemple : sel dissous dans l'eau."
+ },
+ {
+ "t": "p",
+ "x": "1.2 pH : nombre sans unité, entre 0 et 14, qui dit si une solution est acide, neutre ou basique."
+ },
+ {
+ "t": "p",
+ "x": "1.3 Solution acide : pH < 7. Exemples : jus de citron, vinaigre."
+ },
+ {
+ "t": "p",
+ "x": "1.4 Solution neutre : pH = 7. Exemple : l'eau pure."
+ },
+ {
+ "t": "p",
+ "x": "1.5 Solution basique : pH > 7. Exemples : eau savonneuse, eau de Javel, soude."
+ },
+ {
+ "t": "fx",
+ "x": "pH < 7 : acide   •   pH = 7 : neutre   •   pH > 7 : basique"
+ },
+ {
+ "t": "p",
+ "x": "II. L'échelle de pH : de 0 à 14. Plus le pH est petit, plus c'est acide ; plus il est grand, plus c'est basique. On ne goûte jamais un produit chimique : on mesure son pH."
+ },
+ {
+ "t": "p",
+ "x": "III. Mesurer le pH. 3.1 Le papier pH : bande de papier qui change de couleur avec une goutte de solution. On compare à l'échelle de la boîte : pH approché."
+ },
+ {
+ "t": "p",
+ "x": "3.2 Le pH-mètre : appareil avec une sonde (tige) plongée dans la solution ; l'écran affiche le pH exact, par exemple 3,2. Mesure la plus précise."
+ },
+ {
+ "t": "p",
+ "x": "Exemples : vinaigre → pH ≈ 3 : acide ; eau pure → pH = 7 : neutre ; eau savonneuse → pH ≈ 9 : basique."
+ },
+ {
+ "t": "p",
+ "x": "3.3 Règle : papier pH = valeur approchée ; pH-mètre = valeur exacte."
+ },
+ {
+ "t": "p",
+ "x": "IV. Exemples et classement. Acide chlorhydrique ≈ 1 (acide) ; jus de citron ≈ 2 (acide) ; vinaigre ≈ 3 (acide) ; café ≈ 5 (acide) ; eau pure 7 (neutre) ; eau savonneuse ≈ 9 à 10 (basique) ; eau de Javel ≈ 12 (basique) ; soude concentrée ≈ 13 à 14 (basique)."
+ },
+ {
+ "t": "p",
+ "x": "4.1 Plus acide = pH le plus petit ; plus basique = pH le plus grand."
+ },
+ {
+ "t": "p",
+ "x": "4.2 Exemple : A pH = 3 acide, B pH = 7 neutre, C pH = 11 basique : A, puis B, puis C."
+ },
+ {
+ "t": "p",
+ "x": "V. La dilution. 5.1 Diluer : ajouter de l'eau distillée (eau pure, pH = 7) pour rendre la solution moins acide ou moins basique."
+ },
+ {
+ "t": "p",
+ "x": "5.2 Acide dilué : pH 1,1 devient 2,1 environ : il augmente vers 7."
+ },
+ {
+ "t": "p",
+ "x": "5.3 Base diluée : pH 12,3 devient 11,3 environ : il diminue vers 7."
+ },
+ {
+ "t": "p",
+ "x": "5.4 La dilution ne franchit jamais 7 : un acide dilué reste acide, une base diluée reste basique."
+ },
+ {
+ "t": "fx",
+ "x": "acide dilué : pH → 7 sans le franchir   •   base diluée : pH → 7 sans le franchir"
+ },
+ {
+ "t": "p",
+ "x": "VI. Dangers et sécurité. 6.1 Corrosif : brûle la peau et les yeux. Acides et bases concentrés (pH proche de 0 ou 14) : lire le pictogramme."
+ },
+ {
+ "t": "p",
+ "x": "6.2 Lunettes, gants, blouse. Verser l'acide dans l'eau, jamais l'inverse. Projection : rincer à l'eau, prévenir le professeur."
+ },
+ {
+ "t": "fx",
+ "x": "À RETENIR : pH < 7 acide • pH = 7 neutre • pH > 7 basique ; dilution : le pH se rapproche de 7, sans le franchir"
  }
+ ]
+ },
+ "ar": {
+ "title": "المحاليل الحمضية والقاعدية",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+ "المحلول المائي: مزيج متجانس (بحال بحال فكل مكان) كنحصلو عليه ملي كنحلو جسم فالماء. الماء هو المذيب، والجسم المحلول هو المذاب.",
+ "pH: رقم بلا وحدة، بين 0 و 14، كيقول واش المحلول حمضي، متعادل ولا قاعدي.",
+ "محلول حمضي: pH < 7 (عصير الليمون، الخل). محلول متعادل: pH = 7 (الماء النقي). محلول قاعدي: pH > 7 (الماء الصابوني، ماء جافيل، الصودا).",
+ "كلما كان pH صغير كلما كان حمضي أكثر؛ وكلما كان كبير كلما كان قاعدي أكثر. عمرنا ما نذوقو مادة كيميائية: كنقيسو pH ديالها.",
+ "ورق pH: قيمة تقريبية، كنقارنو اللون مع السلم ديال العلبة. pH-متر: مسبار مغموس فالمحلول، القيمة الدقيقة (مثلاً 3,2).",
+ "الترتيب: حمض كلور الماء ≈ 1، الليمون ≈ 2، الخل ≈ 3، القهوة ≈ 5، الماء النقي 7، الماء الصابوني ≈ 9 إلى 10، ماء جافيل ≈ 12، الصودا ≈ 13 إلى 14.",
+ "التخفيف: كنزيدو ماء مقطر (pH = 7). الـ pH كيقرب من 7 بلا ما يتجاوزو: الحمض المخفف كيبقى حمضي، والقاعدة المخففة كتبقى قاعدية.",
+ "الأخطار: الأحماض والقواعد المركزة كتحرق. نظارات، قفازات، معطف؛ كنصبو الحمض فالماء، وعمرنا العكس؛ فحالة الرشق: نغسلو بالماء ونخبرو الأستاذ."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "المحاليل الحمضية والقاعدية. المحلول المائي هو مزيج متجانس (بحال بحال فكل مكان) كنحصلو عليه ملي كنحلو جسم فالماء. الماء هو المذيب، والجسم المحلول هو المذاب. مثال: الملح محلول فالماء."
+ },
+ {
+ "t": "p",
+ "x": "I. التعاريف. 1.1 المحلول المائي: مزيج متجانس (بحال بحال فكل مكان) كنحصلو عليه ملي كنحلو جسم فالماء. الماء هو المذيب، والجسم المحلول هو المذاب. مثال: الملح محلول فالماء."
+ },
+ {
+ "t": "p",
+ "x": "1.2 pH: رقم بلا وحدة، بين 0 و 14، كيقول واش المحلول حمضي، متعادل ولا قاعدي."
+ },
+ {
+ "t": "p",
+ "x": "1.3 محلول حمضي: pH < 7. أمثلة: عصير الليمون، الخل."
+ },
+ {
+ "t": "p",
+ "x": "1.4 محلول متعادل: pH = 7. مثال: الماء النقي."
+ },
+ {
+ "t": "p",
+ "x": "1.5 محلول قاعدي: pH > 7. أمثلة: الماء الصابوني، ماء جافيل، الصودا."
+ },
+ {
+ "t": "fx",
+ "x": "pH < 7 : حمضي   •   pH = 7 : متعادل   •   pH > 7 : قاعدي"
+ },
+ {
+ "t": "p",
+ "x": "II. سلم pH: من 0 إلى 14. كلما كان pH صغير كلما كان حمضي أكثر؛ وكلما كان كبير كلما كان قاعدي أكثر. عمرنا ما نذوقو مادة كيميائية: كنقيسو الـ pH ديالها."
+ },
+ {
+ "t": "p",
+ "x": "III. قياس pH. 3.1 ورق pH: شريط من الورق كيبدل اللون مع قطرة من المحلول. كنقارنو مع السلم ديال العلبة: pH تقريبي."
+ },
+ {
+ "t": "p",
+ "x": "3.2 pH-متر: جهاز فيه مسبار (عصا) مغموس فالمحلول؛ الشاشة كتبين pH الدقيق، مثلاً 3,2. هو القياس الأدق."
+ },
+ {
+ "t": "p",
+ "x": "أمثلة: الخل → pH ≈ 3: حمضي؛ الماء النقي → pH = 7: متعادل؛ الماء الصابوني → pH ≈ 9: قاعدي."
+ },
+ {
+ "t": "p",
+ "x": "3.3 القاعدة: ورق pH = قيمة تقريبية؛ pH-متر = قيمة دقيقة."
+ },
+ {
+ "t": "p",
+ "x": "IV. أمثلة وترتيب. حمض كلور الماء ≈ 1 (حمضي)؛ عصير الليمون ≈ 2 (حمضي)؛ الخل ≈ 3 (حمضي)؛ القهوة ≈ 5 (حمضي)؛ الماء النقي 7 (متعادل)؛ الماء الصابوني ≈ 9 إلى 10 (قاعدي)؛ ماء جافيل ≈ 12 (قاعدي)؛ الصودا المركزة ≈ 13 إلى 14 (قاعدي)."
+ },
+ {
+ "t": "p",
+ "x": "4.1 الأكثر حمضية = أصغر pH؛ الأكثر قاعدية = أكبر pH."
+ },
+ {
+ "t": "p",
+ "x": "4.2 مثال: A بـ pH = 3 حمضي، B بـ pH = 7 متعادل، C بـ pH = 11 قاعدي: A، من بعد B، من بعد C."
+ },
+ {
+ "t": "p",
+ "x": "V. التخفيف. 5.1 التخفيف: كنزيدو ماء مقطر (ماء نقي، pH = 7) باش نخليو المحلول أقل حمضية ولا أقل قاعدية."
+ },
+ {
+ "t": "p",
+ "x": "5.2 حمض مخفف: pH 1,1 كيولي 2,1 تقريباً: كيطلع نحو 7."
+ },
+ {
+ "t": "p",
+ "x": "5.3 قاعدة مخففة: pH 12,3 كيولي 11,3 تقريباً: كينزل نحو 7."
+ },
+ {
+ "t": "p",
+ "x": "5.4 التخفيف عمره ما كيتجاوز 7: الحمض المخفف كيبقى حمضي، والقاعدة المخففة كتبقى قاعدية."
+ },
+ {
+ "t": "fx",
+ "x": "حمض مخفف: pH → 7 بلا ما يتجاوز   •   قاعدة مخففة: pH → 7 بلا ما يتجاوز"
+ },
+ {
+ "t": "p",
+ "x": "VI. الأخطار والسلامة. 6.1 مادة أكالة: كتحرق الجلد والعينين. الأحماض والقواعد المركزة (pH قريب من 0 ولا 14): نقراو الصورة التحذيرية."
+ },
+ {
+ "t": "p",
+ "x": "6.2 نظارات، قفازات، معطف. كنصبو الحمض فالماء، وعمرنا العكس. فحالة الرشق: نغسلو بالماء ونخبرو الأستاذ."
+ },
+ {
+ "t": "fx",
+ "x": "للمحافظة: pH < 7 حمضي • pH = 7 متعادل • pH > 7 قاعدي؛ التخفيف: pH كيقرب من 7، بلا ما يتجاوزو"
+ }
+ ]
+ },
+ "diagram": "images/3c-acides-bases-schema.jpg"
+}
  ],
  "series": [
  {
@@ -3198,7 +3423,1020 @@
     }
    ]
   }
+ },
+ {
+ "id": "3c-acides-bases-quiz",
+ "fr": {
+ "title": "Quiz — Solutions acides et basiques",
+ "questions": [
+ {
+ "q": "Une solution aqueuse est un mélange :",
+ "options": [
+ "dans l'eau",
+ "dans l'huile",
+ "sans liquide"
+ ],
+ "answer": 0,
+ "why": "Aqueux veut dire dans l'eau : le corps est dissous dans l'eau."
+ },
+ {
+ "q": "Dans l'eau salée, le solvant est :",
+ "options": [
+ "le sel",
+ "l'eau",
+ "l'air"
+ ],
+ "answer": 1,
+ "why": "Dans l'eau salée, l'eau est le solvant et le sel est le soluté."
+ },
+ {
+ "q": "Le pH est un nombre :",
+ "options": [
+ "en degrés",
+ "en grammes",
+ "sans unité, de 0 à 14"
+ ],
+ "answer": 2,
+ "why": "Le pH est un nombre sans unité, entre 0 et 14."
+ },
+ {
+ "q": "Une solution de pH = 3 est :",
+ "options": [
+ "neutre",
+ "acide",
+ "basique"
+ ],
+ "answer": 1,
+ "why": "pH = 3 < 7 : la solution est acide."
+ },
+ {
+ "q": "Une solution de pH = 7 est :",
+ "options": [
+ "neutre",
+ "acide",
+ "basique"
+ ],
+ "answer": 0,
+ "why": "pH = 7 : la solution est neutre, comme l'eau pure."
+ },
+ {
+ "q": "Une solution de pH = 11 est :",
+ "options": [
+ "acide",
+ "neutre",
+ "basique"
+ ],
+ "answer": 2,
+ "why": "pH = 11 > 7 : la solution est basique."
+ },
+ {
+ "q": "Plus le pH est petit, plus la solution est :",
+ "options": [
+ "acide",
+ "basique",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "Plus le pH est petit, plus la solution est acide."
+ },
+ {
+ "q": "Plus le pH est grand, plus la solution est :",
+ "options": [
+ "acide",
+ "neutre",
+ "basique"
+ ],
+ "answer": 2,
+ "why": "Plus le pH est grand, plus la solution est basique."
+ },
+ {
+ "q": "La solution la plus acide a un pH de :",
+ "options": [
+ "5",
+ "1",
+ "9"
+ ],
+ "answer": 1,
+ "why": "Le plus petit pH est 1 : c'est la solution la plus acide."
+ },
+ {
+ "q": "L'eau pure a un pH de :",
+ "options": [
+ "0",
+ "14",
+ "7"
+ ],
+ "answer": 2,
+ "why": "L'eau pure a un pH = 7 : elle est neutre."
+ },
+ {
+ "q": "Pour mesurer le pH exactement, on utilise :",
+ "options": [
+ "un thermomètre",
+ "un pH-mètre",
+ "une balance"
+ ],
+ "answer": 1,
+ "why": "Le pH-mètre donne la valeur exacte du pH."
+ },
+ {
+ "q": "Le papier pH donne un pH :",
+ "options": [
+ "exact au centième",
+ "en degrés",
+ "approché"
+ ],
+ "answer": 2,
+ "why": "Le papier pH donne seulement une valeur approchée."
+ },
+ {
+ "q": "Sur le papier pH, on dépose :",
+ "options": [
+ "une goutte de solution",
+ "un morceau de métal",
+ "du sable"
+ ],
+ "answer": 0,
+ "why": "On dépose une goutte de solution sur le papier pH."
+ },
+ {
+ "q": "Avec le papier pH, on compare la couleur à :",
+ "options": [
+ "la couleur du ciel",
+ "rien du tout",
+ "l'échelle de la boîte"
+ ],
+ "answer": 2,
+ "why": "On compare la couleur obtenue à l'échelle de la boîte."
+ },
+ {
+ "q": "La sonde du pH-mètre se plonge :",
+ "options": [
+ "dans l'air",
+ "dans la solution",
+ "dans le sable"
+ ],
+ "answer": 1,
+ "why": "La sonde du pH-mètre se plonge dans la solution."
+ },
+ {
+ "q": "Le pH-mètre affiche par exemple :",
+ "options": [
+ "3,2",
+ "25 degrés",
+ "100 grammes"
+ ],
+ "answer": 0,
+ "why": "L'écran du pH-mètre affiche une valeur comme 3,2."
+ },
+ {
+ "q": "Le papier pH du vinaigre correspond environ à :",
+ "options": [
+ "7",
+ "12",
+ "3"
+ ],
+ "answer": 2,
+ "why": "Le vinaigre a un pH ≈ 3 : il est acide."
+ },
+ {
+ "q": "Le papier pH de l'eau pure correspond à :",
+ "options": [
+ "7",
+ "2",
+ "13"
+ ],
+ "answer": 0,
+ "why": "L'eau pure a un pH = 7."
+ },
+ {
+ "q": "Le papier pH de l'eau savonneuse correspond environ à :",
+ "options": [
+ "3",
+ "9",
+ "7"
+ ],
+ "answer": 1,
+ "why": "L'eau savonneuse a un pH ≈ 9 : elle est basique."
+ },
+ {
+ "q": "Pour connaître la famille d'une solution, il suffit de :",
+ "options": [
+ "mesurer son pH",
+ "la goûter",
+ "la peser"
+ ],
+ "answer": 0,
+ "why": "C'est le pH qui dit si une solution est acide, neutre ou basique ; on ne goûte jamais."
+ },
+ {
+ "q": "Le jus de citron (pH ≈ 2) est :",
+ "options": [
+ "basique",
+ "neutre",
+ "acide"
+ ],
+ "answer": 2,
+ "why": "pH ≈ 2 < 7 : le jus de citron est acide."
+ },
+ {
+ "q": "Le vinaigre (pH ≈ 3) est :",
+ "options": [
+ "acide",
+ "basique",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 3 < 7 : le vinaigre est acide."
+ },
+ {
+ "q": "Le café (pH ≈ 5) est :",
+ "options": [
+ "basique",
+ "acide",
+ "neutre"
+ ],
+ "answer": 1,
+ "why": "pH ≈ 5 < 7 : le café est acide."
+ },
+ {
+ "q": "L'eau savonneuse (pH ≈ 9) est :",
+ "options": [
+ "basique",
+ "acide",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 9 > 7 : l'eau savonneuse est basique."
+ },
+ {
+ "q": "L'eau de javel (pH ≈ 12) est :",
+ "options": [
+ "acide",
+ "neutre",
+ "basique"
+ ],
+ "answer": 2,
+ "why": "pH ≈ 12 > 7 : l'eau de Javel est basique."
+ },
+ {
+ "q": "La soude concentrée (pH ≈ 13) est :",
+ "options": [
+ "acide",
+ "basique",
+ "neutre"
+ ],
+ "answer": 1,
+ "why": "pH ≈ 13 > 7 : la soude concentrée est basique."
+ },
+ {
+ "q": "L'acide chlorhydrique (pH ≈ 1) est :",
+ "options": [
+ "acide",
+ "basique",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 1 < 7 : l'acide chlorhydrique est acide."
+ },
+ {
+ "q": "Parmi citron, eau pure et savon, le neutre est :",
+ "options": [
+ "le citron",
+ "l'eau pure",
+ "le savon"
+ ],
+ "answer": 1,
+ "why": "L'eau pure a un pH = 7 : elle est neutre."
+ },
+ {
+ "q": "Parmi vinaigre, café et Javel, le basique est :",
+ "options": [
+ "le vinaigre",
+ "le café",
+ "l'eau de Javel"
+ ],
+ "answer": 2,
+ "why": "L'eau de Javel (pH ≈ 12) est la plus basique des trois."
+ },
+ {
+ "q": "Un produit au goût aigre comme le citron est souvent :",
+ "options": [
+ "basique",
+ "acide",
+ "neutre"
+ ],
+ "answer": 1,
+ "why": "Un goût aigre va souvent avec un pH < 7 : le citron est acide."
+ },
+ {
+ "q": "Entre pH 2 et pH 5, le plus acide est :",
+ "options": [
+ "pH 2",
+ "pH 5",
+ "ils sont égaux"
+ ],
+ "answer": 0,
+ "why": "pH 2 < pH 5 : c'est pH 2 le plus acide."
+ },
+ {
+ "q": "Entre pH 9 et pH 13, le plus basique est :",
+ "options": [
+ "pH 9",
+ "ils sont égaux",
+ "pH 13"
+ ],
+ "answer": 2,
+ "why": "pH 13 > pH 9 : c'est pH 13 le plus basique."
+ },
+ {
+ "q": "Classer du plus acide au plus basique : pH 3, 7, 10 :",
+ "options": [
+ "10 puis 7 puis 3",
+ "3 puis 7 puis 10",
+ "7 puis 3 puis 10"
+ ],
+ "answer": 1,
+ "why": "Du plus acide au plus basique : pH 3, puis pH 7, puis pH 10."
+ },
+ {
+ "q": "Une solution de pH = 6,5 est :",
+ "options": [
+ "basique",
+ "neutre",
+ "acide"
+ ],
+ "answer": 2,
+ "why": "pH = 6,5 < 7 : la solution est acide."
+ },
+ {
+ "q": "Une solution de pH = 7,5 est :",
+ "options": [
+ "basique",
+ "acide",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "pH = 7,5 > 7 : la solution est basique."
+ },
+ {
+ "q": "Entre pH 4 et pH 6, le moins acide est :",
+ "options": [
+ "pH 4",
+ "pH 6",
+ "ils sont égaux"
+ ],
+ "answer": 1,
+ "why": "pH 6 est moins acide que pH 4 : il est plus proche de 7."
+ },
+ {
+ "q": "Entre pH 8 et pH 11, le moins basique est :",
+ "options": [
+ "pH 11",
+ "ils sont égaux",
+ "pH 8"
+ ],
+ "answer": 2,
+ "why": "pH 8 est moins basique que pH 11 : il est plus proche de 7."
+ },
+ {
+ "q": "A pH 3, B pH 7, C pH 11 : la plus acide est :",
+ "options": [
+ "B",
+ "A",
+ "C"
+ ],
+ "answer": 1,
+ "why": "A a le plus petit pH (3) : c'est la solution la plus acide."
+ },
+ {
+ "q": "A pH 3, B pH 7, C pH 11 : la plus basique est :",
+ "options": [
+ "C",
+ "A",
+ "B"
+ ],
+ "answer": 0,
+ "why": "C a le plus grand pH (11) : c'est la solution la plus basique."
+ },
+ {
+ "q": "Sur l'échelle de pH, le neutre se trouve :",
+ "options": [
+ "à 0",
+ "à 14",
+ "au milieu, à 7"
+ ],
+ "answer": 2,
+ "why": "Sur l'échelle de 0 à 14, le neutre est au milieu, à 7."
+ },
+ {
+ "q": "Diluer une solution, c'est :",
+ "options": [
+ "ajouter du sel",
+ "ajouter de l'eau",
+ "la chauffer"
+ ],
+ "answer": 1,
+ "why": "Diluer, c'est ajouter de l'eau (eau distillée, pH = 7)."
+ },
+ {
+ "q": "On dilue un acide : son pH :",
+ "options": [
+ "augmente vers 7",
+ "diminue vers 0",
+ "ne change pas"
+ ],
+ "answer": 0,
+ "why": "Un acide dilué devient moins acide : son pH augmente vers 7."
+ },
+ {
+ "q": "On dilue une base : son pH :",
+ "options": [
+ "augmente vers 14",
+ "ne change pas",
+ "diminue vers 7"
+ ],
+ "answer": 2,
+ "why": "Une base diluée devient moins basique : son pH diminue vers 7."
+ },
+ {
+ "q": "Un acide de pH 2 dilué peut devenir pH :",
+ "options": [
+ "4",
+ "9",
+ "12"
+ ],
+ "answer": 0,
+ "why": "Un acide dilué reste acide : son pH augmente vers 7, par exemple 4."
+ },
+ {
+ "q": "Une base de pH 12 diluée peut devenir pH :",
+ "options": [
+ "5",
+ "10",
+ "2"
+ ],
+ "answer": 1,
+ "why": "Une base diluée reste basique : son pH diminue vers 7, par exemple 10."
+ },
+ {
+ "q": "La dilution peut-elle franchir le pH 7 ?",
+ "options": [
+ "oui, toujours",
+ "oui, si on chauffe",
+ "non, jamais"
+ ],
+ "answer": 2,
+ "why": "La dilution rapproche le pH de 7 mais ne le franchit jamais."
+ },
+ {
+ "q": "Un produit corrosif peut :",
+ "options": [
+ "parfumer la pièce",
+ "brûler la peau et les yeux",
+ "nettoyer sans danger"
+ ],
+ "answer": 1,
+ "why": "Un produit corrosif brûle la peau et les yeux."
+ },
+ {
+ "q": "Au laboratoire avec un acide concentré, on porte :",
+ "options": [
+ "lunettes et gants",
+ "rien du tout",
+ "des lunettes de soleil"
+ ],
+ "answer": 0,
+ "why": "Avec un acide concentré : lunettes, gants et blouse."
+ },
+ {
+ "q": "Pour diluer un acide, on verse :",
+ "options": [
+ "l'eau dans l'acide",
+ "les deux en même temps",
+ "l'acide dans l'eau"
+ ],
+ "answer": 2,
+ "why": "On verse l'acide dans l'eau, jamais l'inverse."
+ },
+ {
+ "q": "En cas de projection d'acide sur la peau, il faut :",
+ "options": [
+ "essuyer sans rincer",
+ "rincer longuement à l'eau",
+ "mettre de la soude"
+ ],
+ "answer": 1,
+ "why": "En cas de projection : rincer longuement à l'eau et prévenir le professeur."
  }
+ ]
+ },
+ "ar": {
+ "title": "كويز — المحاليل الحمضية والقاعدية",
+ "questions": [
+ {
+ "q": "المحلول المائي هو مزيج:",
+ "options": [
+ "فالماء",
+ "فالزيت",
+ "بلا سائل"
+ ],
+ "answer": 0,
+ "why": "كلمة مائي كتعني فالماء: الجسم محلول فالماء."
+ },
+ {
+ "q": "فالماء المملح، المذيب هو:",
+ "options": [
+ "الملح",
+ "الماء",
+ "الهواء"
+ ],
+ "answer": 1,
+ "why": "فالماء المملح، الماء هو المذيب والملح هو المذاب."
+ },
+ {
+ "q": "الـ pH هو رقم:",
+ "options": [
+ "بالدرجات",
+ "بالغرامات",
+ "بلا وحدة، من 0 إلى 14"
+ ],
+ "answer": 2,
+ "why": "الـ pH رقم بلا وحدة، بين 0 و 14."
+ },
+ {
+ "q": "محلول pH = 3 هو:",
+ "options": [
+ "متعادل",
+ "حمضي",
+ "قاعدي"
+ ],
+ "answer": 1,
+ "why": "pH = 3 < 7: المحلول حمضي."
+ },
+ {
+ "q": "محلول pH = 7 هو:",
+ "options": [
+ "متعادل",
+ "حمضي",
+ "قاعدي"
+ ],
+ "answer": 0,
+ "why": "pH = 7: المحلول متعادل، بحال الماء النقي."
+ },
+ {
+ "q": "محلول pH = 11 هو:",
+ "options": [
+ "حمضي",
+ "متعادل",
+ "قاعدي"
+ ],
+ "answer": 2,
+ "why": "pH = 11 > 7: المحلول قاعدي."
+ },
+ {
+ "q": "كلما كان pH صغير، المحلول كيكون:",
+ "options": [
+ "حمضي",
+ "قاعدي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "كلما كان pH صغير، المحلول كيكون حمضي أكثر."
+ },
+ {
+ "q": "كلما كان pH كبير، المحلول كيكون:",
+ "options": [
+ "حمضي",
+ "متعادل",
+ "قاعدي"
+ ],
+ "answer": 2,
+ "why": "كلما كان pH كبير، المحلول كيكون قاعدي أكثر."
+ },
+ {
+ "q": "المحلول الأكثر حمضية عندو pH:",
+ "options": [
+ "5",
+ "1",
+ "9"
+ ],
+ "answer": 1,
+ "why": "أصغر pH هو 1: هو المحلول الأكثر حمضية."
+ },
+ {
+ "q": "الماء النقي عندو pH:",
+ "options": [
+ "0",
+ "14",
+ "7"
+ ],
+ "answer": 2,
+ "why": "الماء النقي عندو pH = 7: متعادل."
+ },
+ {
+ "q": "باش نقيسو pH بدقة، كنستعملو:",
+ "options": [
+ "ميزان الحرارة",
+ "pH-متر",
+ "ميزان"
+ ],
+ "answer": 1,
+ "why": "pH-متر كيعطي قيمة pH الدقيقة."
+ },
+ {
+ "q": "ورق pH كيعطي pH:",
+ "options": [
+ "دقيق للجزء من المئة",
+ "بالدرجات",
+ "تقريبي"
+ ],
+ "answer": 2,
+ "why": "ورق pH كيعطي غير قيمة تقريبية."
+ },
+ {
+ "q": "على ورق pH كنحطو:",
+ "options": [
+ "قطرة من المحلول",
+ "قطعة من المعدن",
+ "الرمل"
+ ],
+ "answer": 0,
+ "why": "كنحطو قطرة من المحلول على ورق pH."
+ },
+ {
+ "q": "بورق pH كنقارنو اللون مع:",
+ "options": [
+ "لون السماء",
+ "والو",
+ "السلم ديال العلبة"
+ ],
+ "answer": 2,
+ "why": "كنقارنو اللون اللي خرج مع السلم ديال العلبة."
+ },
+ {
+ "q": "مسبار pH-متر كيتغمس:",
+ "options": [
+ "فالهواء",
+ "فالمحلول",
+ "فالرمل"
+ ],
+ "answer": 1,
+ "why": "مسبار pH-متر كيتغمس فالمحلول."
+ },
+ {
+ "q": "pH-متر كيبين مثلاً:",
+ "options": [
+ "3,2",
+ "25 درجة",
+ "100 غرام"
+ ],
+ "answer": 0,
+ "why": "شاشة pH-متر كتبين قيمة بحال 3,2."
+ },
+ {
+ "q": "ورق pH ديال الخل كيوافق تقريباً:",
+ "options": [
+ "7",
+ "12",
+ "3"
+ ],
+ "answer": 2,
+ "why": "الخل عندو pH ≈ 3: حمضي."
+ },
+ {
+ "q": "ورق pH ديال الماء النقي كيوافق:",
+ "options": [
+ "7",
+ "2",
+ "13"
+ ],
+ "answer": 0,
+ "why": "الماء النقي عندو pH = 7."
+ },
+ {
+ "q": "ورق pH ديال الماء الصابوني كيوافق تقريباً:",
+ "options": [
+ "3",
+ "9",
+ "7"
+ ],
+ "answer": 1,
+ "why": "الماء الصابوني عندو pH ≈ 9: قاعدي."
+ },
+ {
+ "q": "باش نعرفو عائلة محلول، كافي:",
+ "options": [
+ "نقيسو الـ pH ديالو",
+ "نذوقوه",
+ "نوزنوه"
+ ],
+ "answer": 0,
+ "why": "الـ pH هو اللي كيقول واش المحلول حمضي، متعادل ولا قاعدي؛ عمرنا ما نذوقو."
+ },
+ {
+ "q": "عصير الليمون (pH ≈ 2) هو:",
+ "options": [
+ "قاعدي",
+ "متعادل",
+ "حمضي"
+ ],
+ "answer": 2,
+ "why": "pH ≈ 2 < 7: عصير الليمون حمضي."
+ },
+ {
+ "q": "الخل (pH ≈ 3) هو:",
+ "options": [
+ "حمضي",
+ "قاعدي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 3 < 7: الخل حمضي."
+ },
+ {
+ "q": "القهوة (pH ≈ 5) هي:",
+ "options": [
+ "قاعدية",
+ "حمضية",
+ "متعادلة"
+ ],
+ "answer": 1,
+ "why": "pH ≈ 5 < 7: القهوة حمضية."
+ },
+ {
+ "q": "الماء الصابوني (pH ≈ 9) هو:",
+ "options": [
+ "قاعدي",
+ "حمضي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 9 > 7: الماء الصابوني قاعدي."
+ },
+ {
+ "q": "ماء جافيل (pH ≈ 12) هو:",
+ "options": [
+ "حمضي",
+ "متعادل",
+ "قاعدي"
+ ],
+ "answer": 2,
+ "why": "pH ≈ 12 > 7: ماء جافيل قاعدي."
+ },
+ {
+ "q": "الصودا المركزة (pH ≈ 13) هي:",
+ "options": [
+ "حمضية",
+ "قاعدية",
+ "متعادلة"
+ ],
+ "answer": 1,
+ "why": "pH ≈ 13 > 7: الصودا المركزة قاعدية."
+ },
+ {
+ "q": "حمض كلور الماء (pH ≈ 1) هو:",
+ "options": [
+ "حمضي",
+ "قاعدي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 1 < 7: حمض كلور الماء حمضي."
+ },
+ {
+ "q": "من بين الليمون، الماء النقي والصابون، المتعادل هو:",
+ "options": [
+ "الليمون",
+ "الماء النقي",
+ "الصابون"
+ ],
+ "answer": 1,
+ "why": "الماء النقي عندو pH = 7: متعادل."
+ },
+ {
+ "q": "من بين الخل، القهوة وجافيل، القاعدي هو:",
+ "options": [
+ "الخل",
+ "القهوة",
+ "ماء جافيل"
+ ],
+ "answer": 2,
+ "why": "ماء جافيل (pH ≈ 12) هو الأكثر قاعدية بين الثلاثة."
+ },
+ {
+ "q": "منتج بطعم حامض بحال الليمون غالباً يكون:",
+ "options": [
+ "قاعدي",
+ "حمضي",
+ "متعادل"
+ ],
+ "answer": 1,
+ "why": "الطعم الحامض غالباً كيمشي مع pH < 7: الليمون حمضي."
+ },
+ {
+ "q": "بين pH 2 و pH 5، الأكثر حمضية هو:",
+ "options": [
+ "pH 2",
+ "pH 5",
+ "بحال بحال"
+ ],
+ "answer": 0,
+ "why": "pH 2 < pH 5: pH 2 هو الأكثر حمضية."
+ },
+ {
+ "q": "بين pH 9 و pH 13، الأكثر قاعدية هو:",
+ "options": [
+ "pH 9",
+ "بحال بحال",
+ "pH 13"
+ ],
+ "answer": 2,
+ "why": "pH 13 > pH 9: pH 13 هو الأكثر قاعدية."
+ },
+ {
+ "q": "رتب من الأكثر حمضية للأكثر قاعدية: pH 3، 7، 10:",
+ "options": [
+ "10 من بعد 7 من بعد 3",
+ "3 من بعد 7 من بعد 10",
+ "7 من بعد 3 من بعد 10"
+ ],
+ "answer": 1,
+ "why": "من الأكثر حمضية للأكثر قاعدية: pH 3، من بعد pH 7، من بعد pH 10."
+ },
+ {
+ "q": "محلول pH = 6,5 هو:",
+ "options": [
+ "قاعدي",
+ "متعادل",
+ "حمضي"
+ ],
+ "answer": 2,
+ "why": "pH = 6,5 < 7: المحلول حمضي."
+ },
+ {
+ "q": "محلول pH = 7,5 هو:",
+ "options": [
+ "قاعدي",
+ "حمضي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "pH = 7,5 > 7: المحلول قاعدي."
+ },
+ {
+ "q": "بين pH 4 و pH 6، الأقل حمضية هو:",
+ "options": [
+ "pH 4",
+ "pH 6",
+ "بحال بحال"
+ ],
+ "answer": 1,
+ "why": "pH 6 أقل حمضية من pH 4: قريب أكثر من 7."
+ },
+ {
+ "q": "بين pH 8 و pH 11، الأقل قاعدية هو:",
+ "options": [
+ "pH 11",
+ "بحال بحال",
+ "pH 8"
+ ],
+ "answer": 2,
+ "why": "pH 8 أقل قاعدية من pH 11: قريب أكثر من 7."
+ },
+ {
+ "q": "A بـ pH 3، B بـ pH 7، C بـ pH 11: الأكثر حمضية هي:",
+ "options": [
+ "B",
+ "A",
+ "C"
+ ],
+ "answer": 1,
+ "why": "A عندها أصغر pH (3): هي المحلول الأكثر حمضية."
+ },
+ {
+ "q": "A بـ pH 3، B بـ pH 7، C بـ pH 11: الأكثر قاعدية هي:",
+ "options": [
+ "C",
+ "A",
+ "B"
+ ],
+ "answer": 0,
+ "why": "C عندها أكبر pH (11): هي المحلول الأكثر قاعدية."
+ },
+ {
+ "q": "فسلم pH، المتعادل كاين:",
+ "options": [
+ "عند 0",
+ "عند 14",
+ "فالوسط، عند 7"
+ ],
+ "answer": 2,
+ "why": "فسلم من 0 إلى 14، المتعادل كاين فالوسط، عند 7."
+ },
+ {
+ "q": "تخفيف محلول كيعني:",
+ "options": [
+ "نزيدو الملح",
+ "نزيدو الماء",
+ "نسخنوه"
+ ],
+ "answer": 1,
+ "why": "التخفيف كيعني نزيدو الماء (ماء مقطر، pH = 7)."
+ },
+ {
+ "q": "كنخففو حمض: الـ pH ديالو:",
+ "options": [
+ "كيطالع نحو 7",
+ "كينزل نحو 0",
+ "ما كيتبدلش"
+ ],
+ "answer": 0,
+ "why": "الحمض المخفف كيولي أقل حمضية: pH كيطالع نحو 7."
+ },
+ {
+ "q": "كنخففو قاعدة: الـ pH ديالها:",
+ "options": [
+ "كيطالع نحو 14",
+ "ما كيتبدلش",
+ "كينزل نحو 7"
+ ],
+ "answer": 2,
+ "why": "القاعدة المخففة كتولي أقل قاعدية: pH كينزل نحو 7."
+ },
+ {
+ "q": "حمض بـ pH 2 مخفف يقدر يولي pH:",
+ "options": [
+ "4",
+ "9",
+ "12"
+ ],
+ "answer": 0,
+ "why": "الحمض المخفف كيبقى حمضي: pH كيطالع نحو 7، مثلاً 4."
+ },
+ {
+ "q": "قاعدة بـ pH 12 مخففة تقدر تولي pH:",
+ "options": [
+ "5",
+ "10",
+ "2"
+ ],
+ "answer": 1,
+ "why": "القاعدة المخففة كتبقى قاعدية: pH كينزل نحو 7، مثلاً 10."
+ },
+ {
+ "q": "واش التخفيف يقدر يتجاوز pH 7؟",
+ "options": [
+ "إيه، دائماً",
+ "إيه، إلا سخناه",
+ "لا، عمره"
+ ],
+ "answer": 2,
+ "why": "التخفيف كيقرب pH من 7 ولكن عمره ما كيتجاوزو."
+ },
+ {
+ "q": "منتج أكال يقدر:",
+ "options": [
+ "يعطر الغرفة",
+ "يحرق الجلد والعينين",
+ "ينقي بلا خطر"
+ ],
+ "answer": 1,
+ "why": "المنتج الأكال كيحرق الجلد والعينين."
+ },
+ {
+ "q": "فالمختبر مع حمض مركز، كنلبسو:",
+ "options": [
+ "نظارات وقفازات",
+ "والو",
+ "نظارات شمسية"
+ ],
+ "answer": 0,
+ "why": "مع حمض مركز: نظارات، قفازات ومعطف."
+ },
+ {
+ "q": "باش نخففو حمض، كنصبو:",
+ "options": [
+ "الماء فالحمض",
+ "بجوج فنفس الوقت",
+ "الحمض فالماء"
+ ],
+ "answer": 2,
+ "why": "كنصبو الحمض فالماء، وعمرنا العكس."
+ },
+ {
+ "q": "فحالة رشق الحمض على الجلد، خاصنا:",
+ "options": [
+ "نمسحو بلا ما نغسلو",
+ "نغسلو بماء بزاف",
+ "نحطو الصودا"
+ ],
+ "answer": 1,
+ "why": "فحالة الرشق: نغسلو بماء بزاف ونخبرو الأستاذ."
+ }
+ ]
+ }
+}
  ],
  "exams": [
  {
@@ -3493,7 +4731,232 @@
  ]
  },
  "diagram": "images/3c-oxydation-schema.jpg"
+ },
+ {
+ "id": "3cr-acides-bases",
+ "pages": [
+ "images/3c-acides-bases-p1.jpg",
+ "images/3c-acides-bases-p2.jpg"
+ ],
+ "pdf": "images/3c-acides-bases.pdf",
+ "fr": {
+ "title": "Solutions acides et basiques",
+ "kicker": "3ème collège · Physique-Chimie",
+ "summary": [
+ "Solution aqueuse : mélange homogène (partout pareil) obtenu en dissolvant un corps dans l'eau. L'eau est le solvant, le corps dissous est le soluté.",
+ "pH : nombre sans unité, entre 0 et 14, qui dit si une solution est acide, neutre ou basique.",
+ "Solution acide : pH < 7 (jus de citron, vinaigre). Solution neutre : pH = 7 (eau pure). Solution basique : pH > 7 (eau savonneuse, eau de Javel, soude).",
+ "Plus le pH est petit, plus c'est acide ; plus il est grand, plus c'est basique. On ne goûte jamais un produit chimique : on mesure son pH.",
+ "Papier pH : pH approché, on compare la couleur à l'échelle de la boîte. pH-mètre : sonde plongée dans la solution, pH exact (par exemple 3,2).",
+ "Classement : acide chlorhydrique ≈ 1, citron ≈ 2, vinaigre ≈ 3, café ≈ 5, eau pure 7, eau savonneuse ≈ 9 à 10, eau de Javel ≈ 12, soude ≈ 13 à 14.",
+ "Dilution : ajouter de l'eau distillée (pH = 7). Le pH se rapproche de 7 sans le franchir : un acide dilué reste acide, une base diluée reste basique.",
+ "Dangers : acides et bases concentrés sont corrosifs. Lunettes, gants, blouse ; verser l'acide dans l'eau, jamais l'inverse ; projection : rincer à l'eau, prévenir le professeur."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "Les solutions acides et basiques. Une solution aqueuse est un mélange homogène (partout pareil) obtenu en dissolvant un corps dans l'eau. L'eau est le solvant, le corps dissous est le soluté. Exemple : sel dissous dans l'eau."
+ },
+ {
+ "t": "p",
+ "x": "I. Les définitions. 1.1 Solution aqueuse : mélange homogène (partout pareil) obtenu en dissolvant un corps dans l'eau. L'eau est le solvant, le corps dissous est le soluté. Exemple : sel dissous dans l'eau."
+ },
+ {
+ "t": "p",
+ "x": "1.2 pH : nombre sans unité, entre 0 et 14, qui dit si une solution est acide, neutre ou basique."
+ },
+ {
+ "t": "p",
+ "x": "1.3 Solution acide : pH < 7. Exemples : jus de citron, vinaigre."
+ },
+ {
+ "t": "p",
+ "x": "1.4 Solution neutre : pH = 7. Exemple : l'eau pure."
+ },
+ {
+ "t": "p",
+ "x": "1.5 Solution basique : pH > 7. Exemples : eau savonneuse, eau de Javel, soude."
+ },
+ {
+ "t": "fx",
+ "x": "pH < 7 : acide   •   pH = 7 : neutre   •   pH > 7 : basique"
+ },
+ {
+ "t": "p",
+ "x": "II. L'échelle de pH : de 0 à 14. Plus le pH est petit, plus c'est acide ; plus il est grand, plus c'est basique. On ne goûte jamais un produit chimique : on mesure son pH."
+ },
+ {
+ "t": "p",
+ "x": "III. Mesurer le pH. 3.1 Le papier pH : bande de papier qui change de couleur avec une goutte de solution. On compare à l'échelle de la boîte : pH approché."
+ },
+ {
+ "t": "p",
+ "x": "3.2 Le pH-mètre : appareil avec une sonde (tige) plongée dans la solution ; l'écran affiche le pH exact, par exemple 3,2. Mesure la plus précise."
+ },
+ {
+ "t": "p",
+ "x": "Exemples : vinaigre → pH ≈ 3 : acide ; eau pure → pH = 7 : neutre ; eau savonneuse → pH ≈ 9 : basique."
+ },
+ {
+ "t": "p",
+ "x": "3.3 Règle : papier pH = valeur approchée ; pH-mètre = valeur exacte."
+ },
+ {
+ "t": "p",
+ "x": "IV. Exemples et classement. Acide chlorhydrique ≈ 1 (acide) ; jus de citron ≈ 2 (acide) ; vinaigre ≈ 3 (acide) ; café ≈ 5 (acide) ; eau pure 7 (neutre) ; eau savonneuse ≈ 9 à 10 (basique) ; eau de Javel ≈ 12 (basique) ; soude concentrée ≈ 13 à 14 (basique)."
+ },
+ {
+ "t": "p",
+ "x": "4.1 Plus acide = pH le plus petit ; plus basique = pH le plus grand."
+ },
+ {
+ "t": "p",
+ "x": "4.2 Exemple : A pH = 3 acide, B pH = 7 neutre, C pH = 11 basique : A, puis B, puis C."
+ },
+ {
+ "t": "p",
+ "x": "V. La dilution. 5.1 Diluer : ajouter de l'eau distillée (eau pure, pH = 7) pour rendre la solution moins acide ou moins basique."
+ },
+ {
+ "t": "p",
+ "x": "5.2 Acide dilué : pH 1,1 devient 2,1 environ : il augmente vers 7."
+ },
+ {
+ "t": "p",
+ "x": "5.3 Base diluée : pH 12,3 devient 11,3 environ : il diminue vers 7."
+ },
+ {
+ "t": "p",
+ "x": "5.4 La dilution ne franchit jamais 7 : un acide dilué reste acide, une base diluée reste basique."
+ },
+ {
+ "t": "fx",
+ "x": "acide dilué : pH → 7 sans le franchir   •   base diluée : pH → 7 sans le franchir"
+ },
+ {
+ "t": "p",
+ "x": "VI. Dangers et sécurité. 6.1 Corrosif : brûle la peau et les yeux. Acides et bases concentrés (pH proche de 0 ou 14) : lire le pictogramme."
+ },
+ {
+ "t": "p",
+ "x": "6.2 Lunettes, gants, blouse. Verser l'acide dans l'eau, jamais l'inverse. Projection : rincer à l'eau, prévenir le professeur."
+ },
+ {
+ "t": "fx",
+ "x": "À RETENIR : pH < 7 acide • pH = 7 neutre • pH > 7 basique ; dilution : le pH se rapproche de 7, sans le franchir"
  }
+ ]
+ },
+ "ar": {
+ "title": "المحاليل الحمضية والقاعدية",
+ "kicker": "الثالثة إعدادي · الفيزياء والكيمياء",
+ "summary": [
+ "المحلول المائي: مزيج متجانس (بحال بحال فكل مكان) كنحصلو عليه ملي كنحلو جسم فالماء. الماء هو المذيب، والجسم المحلول هو المذاب.",
+ "pH: رقم بلا وحدة، بين 0 و 14، كيقول واش المحلول حمضي، متعادل ولا قاعدي.",
+ "محلول حمضي: pH < 7 (عصير الليمون، الخل). محلول متعادل: pH = 7 (الماء النقي). محلول قاعدي: pH > 7 (الماء الصابوني، ماء جافيل، الصودا).",
+ "كلما كان pH صغير كلما كان حمضي أكثر؛ وكلما كان كبير كلما كان قاعدي أكثر. عمرنا ما نذوقو مادة كيميائية: كنقيسو pH ديالها.",
+ "ورق pH: قيمة تقريبية، كنقارنو اللون مع السلم ديال العلبة. pH-متر: مسبار مغموس فالمحلول، القيمة الدقيقة (مثلاً 3,2).",
+ "الترتيب: حمض كلور الماء ≈ 1، الليمون ≈ 2، الخل ≈ 3، القهوة ≈ 5، الماء النقي 7، الماء الصابوني ≈ 9 إلى 10، ماء جافيل ≈ 12، الصودا ≈ 13 إلى 14.",
+ "التخفيف: كنزيدو ماء مقطر (pH = 7). الـ pH كيقرب من 7 بلا ما يتجاوزو: الحمض المخفف كيبقى حمضي، والقاعدة المخففة كتبقى قاعدية.",
+ "الأخطار: الأحماض والقواعد المركزة كتحرق. نظارات، قفازات، معطف؛ كنصبو الحمض فالماء، وعمرنا العكس؛ فحالة الرشق: نغسلو بالماء ونخبرو الأستاذ."
+ ],
+ "blocks": [
+ {
+ "t": "p",
+ "x": "المحاليل الحمضية والقاعدية. المحلول المائي هو مزيج متجانس (بحال بحال فكل مكان) كنحصلو عليه ملي كنحلو جسم فالماء. الماء هو المذيب، والجسم المحلول هو المذاب. مثال: الملح محلول فالماء."
+ },
+ {
+ "t": "p",
+ "x": "I. التعاريف. 1.1 المحلول المائي: مزيج متجانس (بحال بحال فكل مكان) كنحصلو عليه ملي كنحلو جسم فالماء. الماء هو المذيب، والجسم المحلول هو المذاب. مثال: الملح محلول فالماء."
+ },
+ {
+ "t": "p",
+ "x": "1.2 pH: رقم بلا وحدة، بين 0 و 14، كيقول واش المحلول حمضي، متعادل ولا قاعدي."
+ },
+ {
+ "t": "p",
+ "x": "1.3 محلول حمضي: pH < 7. أمثلة: عصير الليمون، الخل."
+ },
+ {
+ "t": "p",
+ "x": "1.4 محلول متعادل: pH = 7. مثال: الماء النقي."
+ },
+ {
+ "t": "p",
+ "x": "1.5 محلول قاعدي: pH > 7. أمثلة: الماء الصابوني، ماء جافيل، الصودا."
+ },
+ {
+ "t": "fx",
+ "x": "pH < 7 : حمضي   •   pH = 7 : متعادل   •   pH > 7 : قاعدي"
+ },
+ {
+ "t": "p",
+ "x": "II. سلم pH: من 0 إلى 14. كلما كان pH صغير كلما كان حمضي أكثر؛ وكلما كان كبير كلما كان قاعدي أكثر. عمرنا ما نذوقو مادة كيميائية: كنقيسو الـ pH ديالها."
+ },
+ {
+ "t": "p",
+ "x": "III. قياس pH. 3.1 ورق pH: شريط من الورق كيبدل اللون مع قطرة من المحلول. كنقارنو مع السلم ديال العلبة: pH تقريبي."
+ },
+ {
+ "t": "p",
+ "x": "3.2 pH-متر: جهاز فيه مسبار (عصا) مغموس فالمحلول؛ الشاشة كتبين pH الدقيق، مثلاً 3,2. هو القياس الأدق."
+ },
+ {
+ "t": "p",
+ "x": "أمثلة: الخل → pH ≈ 3: حمضي؛ الماء النقي → pH = 7: متعادل؛ الماء الصابوني → pH ≈ 9: قاعدي."
+ },
+ {
+ "t": "p",
+ "x": "3.3 القاعدة: ورق pH = قيمة تقريبية؛ pH-متر = قيمة دقيقة."
+ },
+ {
+ "t": "p",
+ "x": "IV. أمثلة وترتيب. حمض كلور الماء ≈ 1 (حمضي)؛ عصير الليمون ≈ 2 (حمضي)؛ الخل ≈ 3 (حمضي)؛ القهوة ≈ 5 (حمضي)؛ الماء النقي 7 (متعادل)؛ الماء الصابوني ≈ 9 إلى 10 (قاعدي)؛ ماء جافيل ≈ 12 (قاعدي)؛ الصودا المركزة ≈ 13 إلى 14 (قاعدي)."
+ },
+ {
+ "t": "p",
+ "x": "4.1 الأكثر حمضية = أصغر pH؛ الأكثر قاعدية = أكبر pH."
+ },
+ {
+ "t": "p",
+ "x": "4.2 مثال: A بـ pH = 3 حمضي، B بـ pH = 7 متعادل، C بـ pH = 11 قاعدي: A، من بعد B، من بعد C."
+ },
+ {
+ "t": "p",
+ "x": "V. التخفيف. 5.1 التخفيف: كنزيدو ماء مقطر (ماء نقي، pH = 7) باش نخليو المحلول أقل حمضية ولا أقل قاعدية."
+ },
+ {
+ "t": "p",
+ "x": "5.2 حمض مخفف: pH 1,1 كيولي 2,1 تقريباً: كيطلع نحو 7."
+ },
+ {
+ "t": "p",
+ "x": "5.3 قاعدة مخففة: pH 12,3 كيولي 11,3 تقريباً: كينزل نحو 7."
+ },
+ {
+ "t": "p",
+ "x": "5.4 التخفيف عمره ما كيتجاوز 7: الحمض المخفف كيبقى حمضي، والقاعدة المخففة كتبقى قاعدية."
+ },
+ {
+ "t": "fx",
+ "x": "حمض مخفف: pH → 7 بلا ما يتجاوز   •   قاعدة مخففة: pH → 7 بلا ما يتجاوز"
+ },
+ {
+ "t": "p",
+ "x": "VI. الأخطار والسلامة. 6.1 مادة أكالة: كتحرق الجلد والعينين. الأحماض والقواعد المركزة (pH قريب من 0 ولا 14): نقراو الصورة التحذيرية."
+ },
+ {
+ "t": "p",
+ "x": "6.2 نظارات، قفازات، معطف. كنصبو الحمض فالماء، وعمرنا العكس. فحالة الرشق: نغسلو بالماء ونخبرو الأستاذ."
+ },
+ {
+ "t": "fx",
+ "x": "للمحافظة: pH < 7 حمضي • pH = 7 متعادل • pH > 7 قاعدي؛ التخفيف: pH كيقرب من 7، بلا ما يتجاوزو"
+ }
+ ]
+ },
+ "diagram": "images/3c-acides-bases-schema.jpg"
+}
  ],
  "series": [
  {
@@ -5075,7 +6538,1020 @@
  }
  ]
  }
+ },
+ {
+ "id": "3cr-acides-bases-quiz",
+ "fr": {
+ "title": "Quiz — Solutions acides et basiques",
+ "questions": [
+ {
+ "q": "Une solution aqueuse est un mélange :",
+ "options": [
+ "dans l'eau",
+ "dans l'huile",
+ "sans liquide"
+ ],
+ "answer": 0,
+ "why": "Aqueux veut dire dans l'eau : le corps est dissous dans l'eau."
+ },
+ {
+ "q": "Dans l'eau salée, le solvant est :",
+ "options": [
+ "le sel",
+ "l'eau",
+ "l'air"
+ ],
+ "answer": 1,
+ "why": "Dans l'eau salée, l'eau est le solvant et le sel est le soluté."
+ },
+ {
+ "q": "Le pH est un nombre :",
+ "options": [
+ "en degrés",
+ "en grammes",
+ "sans unité, de 0 à 14"
+ ],
+ "answer": 2,
+ "why": "Le pH est un nombre sans unité, entre 0 et 14."
+ },
+ {
+ "q": "Une solution de pH = 3 est :",
+ "options": [
+ "neutre",
+ "acide",
+ "basique"
+ ],
+ "answer": 1,
+ "why": "pH = 3 < 7 : la solution est acide."
+ },
+ {
+ "q": "Une solution de pH = 7 est :",
+ "options": [
+ "neutre",
+ "acide",
+ "basique"
+ ],
+ "answer": 0,
+ "why": "pH = 7 : la solution est neutre, comme l'eau pure."
+ },
+ {
+ "q": "Une solution de pH = 11 est :",
+ "options": [
+ "acide",
+ "neutre",
+ "basique"
+ ],
+ "answer": 2,
+ "why": "pH = 11 > 7 : la solution est basique."
+ },
+ {
+ "q": "Plus le pH est petit, plus la solution est :",
+ "options": [
+ "acide",
+ "basique",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "Plus le pH est petit, plus la solution est acide."
+ },
+ {
+ "q": "Plus le pH est grand, plus la solution est :",
+ "options": [
+ "acide",
+ "neutre",
+ "basique"
+ ],
+ "answer": 2,
+ "why": "Plus le pH est grand, plus la solution est basique."
+ },
+ {
+ "q": "La solution la plus acide a un pH de :",
+ "options": [
+ "5",
+ "1",
+ "9"
+ ],
+ "answer": 1,
+ "why": "Le plus petit pH est 1 : c'est la solution la plus acide."
+ },
+ {
+ "q": "L'eau pure a un pH de :",
+ "options": [
+ "0",
+ "14",
+ "7"
+ ],
+ "answer": 2,
+ "why": "L'eau pure a un pH = 7 : elle est neutre."
+ },
+ {
+ "q": "Pour mesurer le pH exactement, on utilise :",
+ "options": [
+ "un thermomètre",
+ "un pH-mètre",
+ "une balance"
+ ],
+ "answer": 1,
+ "why": "Le pH-mètre donne la valeur exacte du pH."
+ },
+ {
+ "q": "Le papier pH donne un pH :",
+ "options": [
+ "exact au centième",
+ "en degrés",
+ "approché"
+ ],
+ "answer": 2,
+ "why": "Le papier pH donne seulement une valeur approchée."
+ },
+ {
+ "q": "Sur le papier pH, on dépose :",
+ "options": [
+ "une goutte de solution",
+ "un morceau de métal",
+ "du sable"
+ ],
+ "answer": 0,
+ "why": "On dépose une goutte de solution sur le papier pH."
+ },
+ {
+ "q": "Avec le papier pH, on compare la couleur à :",
+ "options": [
+ "la couleur du ciel",
+ "rien du tout",
+ "l'échelle de la boîte"
+ ],
+ "answer": 2,
+ "why": "On compare la couleur obtenue à l'échelle de la boîte."
+ },
+ {
+ "q": "La sonde du pH-mètre se plonge :",
+ "options": [
+ "dans l'air",
+ "dans la solution",
+ "dans le sable"
+ ],
+ "answer": 1,
+ "why": "La sonde du pH-mètre se plonge dans la solution."
+ },
+ {
+ "q": "Le pH-mètre affiche par exemple :",
+ "options": [
+ "3,2",
+ "25 degrés",
+ "100 grammes"
+ ],
+ "answer": 0,
+ "why": "L'écran du pH-mètre affiche une valeur comme 3,2."
+ },
+ {
+ "q": "Le papier pH du vinaigre correspond environ à :",
+ "options": [
+ "7",
+ "12",
+ "3"
+ ],
+ "answer": 2,
+ "why": "Le vinaigre a un pH ≈ 3 : il est acide."
+ },
+ {
+ "q": "Le papier pH de l'eau pure correspond à :",
+ "options": [
+ "7",
+ "2",
+ "13"
+ ],
+ "answer": 0,
+ "why": "L'eau pure a un pH = 7."
+ },
+ {
+ "q": "Le papier pH de l'eau savonneuse correspond environ à :",
+ "options": [
+ "3",
+ "9",
+ "7"
+ ],
+ "answer": 1,
+ "why": "L'eau savonneuse a un pH ≈ 9 : elle est basique."
+ },
+ {
+ "q": "Pour connaître la famille d'une solution, il suffit de :",
+ "options": [
+ "mesurer son pH",
+ "la goûter",
+ "la peser"
+ ],
+ "answer": 0,
+ "why": "C'est le pH qui dit si une solution est acide, neutre ou basique ; on ne goûte jamais."
+ },
+ {
+ "q": "Le jus de citron (pH ≈ 2) est :",
+ "options": [
+ "basique",
+ "neutre",
+ "acide"
+ ],
+ "answer": 2,
+ "why": "pH ≈ 2 < 7 : le jus de citron est acide."
+ },
+ {
+ "q": "Le vinaigre (pH ≈ 3) est :",
+ "options": [
+ "acide",
+ "basique",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 3 < 7 : le vinaigre est acide."
+ },
+ {
+ "q": "Le café (pH ≈ 5) est :",
+ "options": [
+ "basique",
+ "acide",
+ "neutre"
+ ],
+ "answer": 1,
+ "why": "pH ≈ 5 < 7 : le café est acide."
+ },
+ {
+ "q": "L'eau savonneuse (pH ≈ 9) est :",
+ "options": [
+ "basique",
+ "acide",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 9 > 7 : l'eau savonneuse est basique."
+ },
+ {
+ "q": "L'eau de javel (pH ≈ 12) est :",
+ "options": [
+ "acide",
+ "neutre",
+ "basique"
+ ],
+ "answer": 2,
+ "why": "pH ≈ 12 > 7 : l'eau de Javel est basique."
+ },
+ {
+ "q": "La soude concentrée (pH ≈ 13) est :",
+ "options": [
+ "acide",
+ "basique",
+ "neutre"
+ ],
+ "answer": 1,
+ "why": "pH ≈ 13 > 7 : la soude concentrée est basique."
+ },
+ {
+ "q": "L'acide chlorhydrique (pH ≈ 1) est :",
+ "options": [
+ "acide",
+ "basique",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 1 < 7 : l'acide chlorhydrique est acide."
+ },
+ {
+ "q": "Parmi citron, eau pure et savon, le neutre est :",
+ "options": [
+ "le citron",
+ "l'eau pure",
+ "le savon"
+ ],
+ "answer": 1,
+ "why": "L'eau pure a un pH = 7 : elle est neutre."
+ },
+ {
+ "q": "Parmi vinaigre, café et Javel, le basique est :",
+ "options": [
+ "le vinaigre",
+ "le café",
+ "l'eau de Javel"
+ ],
+ "answer": 2,
+ "why": "L'eau de Javel (pH ≈ 12) est la plus basique des trois."
+ },
+ {
+ "q": "Un produit au goût aigre comme le citron est souvent :",
+ "options": [
+ "basique",
+ "acide",
+ "neutre"
+ ],
+ "answer": 1,
+ "why": "Un goût aigre va souvent avec un pH < 7 : le citron est acide."
+ },
+ {
+ "q": "Entre pH 2 et pH 5, le plus acide est :",
+ "options": [
+ "pH 2",
+ "pH 5",
+ "ils sont égaux"
+ ],
+ "answer": 0,
+ "why": "pH 2 < pH 5 : c'est pH 2 le plus acide."
+ },
+ {
+ "q": "Entre pH 9 et pH 13, le plus basique est :",
+ "options": [
+ "pH 9",
+ "ils sont égaux",
+ "pH 13"
+ ],
+ "answer": 2,
+ "why": "pH 13 > pH 9 : c'est pH 13 le plus basique."
+ },
+ {
+ "q": "Classer du plus acide au plus basique : pH 3, 7, 10 :",
+ "options": [
+ "10 puis 7 puis 3",
+ "3 puis 7 puis 10",
+ "7 puis 3 puis 10"
+ ],
+ "answer": 1,
+ "why": "Du plus acide au plus basique : pH 3, puis pH 7, puis pH 10."
+ },
+ {
+ "q": "Une solution de pH = 6,5 est :",
+ "options": [
+ "basique",
+ "neutre",
+ "acide"
+ ],
+ "answer": 2,
+ "why": "pH = 6,5 < 7 : la solution est acide."
+ },
+ {
+ "q": "Une solution de pH = 7,5 est :",
+ "options": [
+ "basique",
+ "acide",
+ "neutre"
+ ],
+ "answer": 0,
+ "why": "pH = 7,5 > 7 : la solution est basique."
+ },
+ {
+ "q": "Entre pH 4 et pH 6, le moins acide est :",
+ "options": [
+ "pH 4",
+ "pH 6",
+ "ils sont égaux"
+ ],
+ "answer": 1,
+ "why": "pH 6 est moins acide que pH 4 : il est plus proche de 7."
+ },
+ {
+ "q": "Entre pH 8 et pH 11, le moins basique est :",
+ "options": [
+ "pH 11",
+ "ils sont égaux",
+ "pH 8"
+ ],
+ "answer": 2,
+ "why": "pH 8 est moins basique que pH 11 : il est plus proche de 7."
+ },
+ {
+ "q": "A pH 3, B pH 7, C pH 11 : la plus acide est :",
+ "options": [
+ "B",
+ "A",
+ "C"
+ ],
+ "answer": 1,
+ "why": "A a le plus petit pH (3) : c'est la solution la plus acide."
+ },
+ {
+ "q": "A pH 3, B pH 7, C pH 11 : la plus basique est :",
+ "options": [
+ "C",
+ "A",
+ "B"
+ ],
+ "answer": 0,
+ "why": "C a le plus grand pH (11) : c'est la solution la plus basique."
+ },
+ {
+ "q": "Sur l'échelle de pH, le neutre se trouve :",
+ "options": [
+ "à 0",
+ "à 14",
+ "au milieu, à 7"
+ ],
+ "answer": 2,
+ "why": "Sur l'échelle de 0 à 14, le neutre est au milieu, à 7."
+ },
+ {
+ "q": "Diluer une solution, c'est :",
+ "options": [
+ "ajouter du sel",
+ "ajouter de l'eau",
+ "la chauffer"
+ ],
+ "answer": 1,
+ "why": "Diluer, c'est ajouter de l'eau (eau distillée, pH = 7)."
+ },
+ {
+ "q": "On dilue un acide : son pH :",
+ "options": [
+ "augmente vers 7",
+ "diminue vers 0",
+ "ne change pas"
+ ],
+ "answer": 0,
+ "why": "Un acide dilué devient moins acide : son pH augmente vers 7."
+ },
+ {
+ "q": "On dilue une base : son pH :",
+ "options": [
+ "augmente vers 14",
+ "ne change pas",
+ "diminue vers 7"
+ ],
+ "answer": 2,
+ "why": "Une base diluée devient moins basique : son pH diminue vers 7."
+ },
+ {
+ "q": "Un acide de pH 2 dilué peut devenir pH :",
+ "options": [
+ "4",
+ "9",
+ "12"
+ ],
+ "answer": 0,
+ "why": "Un acide dilué reste acide : son pH augmente vers 7, par exemple 4."
+ },
+ {
+ "q": "Une base de pH 12 diluée peut devenir pH :",
+ "options": [
+ "5",
+ "10",
+ "2"
+ ],
+ "answer": 1,
+ "why": "Une base diluée reste basique : son pH diminue vers 7, par exemple 10."
+ },
+ {
+ "q": "La dilution peut-elle franchir le pH 7 ?",
+ "options": [
+ "oui, toujours",
+ "oui, si on chauffe",
+ "non, jamais"
+ ],
+ "answer": 2,
+ "why": "La dilution rapproche le pH de 7 mais ne le franchit jamais."
+ },
+ {
+ "q": "Un produit corrosif peut :",
+ "options": [
+ "parfumer la pièce",
+ "brûler la peau et les yeux",
+ "nettoyer sans danger"
+ ],
+ "answer": 1,
+ "why": "Un produit corrosif brûle la peau et les yeux."
+ },
+ {
+ "q": "Au laboratoire avec un acide concentré, on porte :",
+ "options": [
+ "lunettes et gants",
+ "rien du tout",
+ "des lunettes de soleil"
+ ],
+ "answer": 0,
+ "why": "Avec un acide concentré : lunettes, gants et blouse."
+ },
+ {
+ "q": "Pour diluer un acide, on verse :",
+ "options": [
+ "l'eau dans l'acide",
+ "les deux en même temps",
+ "l'acide dans l'eau"
+ ],
+ "answer": 2,
+ "why": "On verse l'acide dans l'eau, jamais l'inverse."
+ },
+ {
+ "q": "En cas de projection d'acide sur la peau, il faut :",
+ "options": [
+ "essuyer sans rincer",
+ "rincer longuement à l'eau",
+ "mettre de la soude"
+ ],
+ "answer": 1,
+ "why": "En cas de projection : rincer longuement à l'eau et prévenir le professeur."
  }
+ ]
+ },
+ "ar": {
+ "title": "كويز — المحاليل الحمضية والقاعدية",
+ "questions": [
+ {
+ "q": "المحلول المائي هو مزيج:",
+ "options": [
+ "فالماء",
+ "فالزيت",
+ "بلا سائل"
+ ],
+ "answer": 0,
+ "why": "كلمة مائي كتعني فالماء: الجسم محلول فالماء."
+ },
+ {
+ "q": "فالماء المملح، المذيب هو:",
+ "options": [
+ "الملح",
+ "الماء",
+ "الهواء"
+ ],
+ "answer": 1,
+ "why": "فالماء المملح، الماء هو المذيب والملح هو المذاب."
+ },
+ {
+ "q": "الـ pH هو رقم:",
+ "options": [
+ "بالدرجات",
+ "بالغرامات",
+ "بلا وحدة، من 0 إلى 14"
+ ],
+ "answer": 2,
+ "why": "الـ pH رقم بلا وحدة، بين 0 و 14."
+ },
+ {
+ "q": "محلول pH = 3 هو:",
+ "options": [
+ "متعادل",
+ "حمضي",
+ "قاعدي"
+ ],
+ "answer": 1,
+ "why": "pH = 3 < 7: المحلول حمضي."
+ },
+ {
+ "q": "محلول pH = 7 هو:",
+ "options": [
+ "متعادل",
+ "حمضي",
+ "قاعدي"
+ ],
+ "answer": 0,
+ "why": "pH = 7: المحلول متعادل، بحال الماء النقي."
+ },
+ {
+ "q": "محلول pH = 11 هو:",
+ "options": [
+ "حمضي",
+ "متعادل",
+ "قاعدي"
+ ],
+ "answer": 2,
+ "why": "pH = 11 > 7: المحلول قاعدي."
+ },
+ {
+ "q": "كلما كان pH صغير، المحلول كيكون:",
+ "options": [
+ "حمضي",
+ "قاعدي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "كلما كان pH صغير، المحلول كيكون حمضي أكثر."
+ },
+ {
+ "q": "كلما كان pH كبير، المحلول كيكون:",
+ "options": [
+ "حمضي",
+ "متعادل",
+ "قاعدي"
+ ],
+ "answer": 2,
+ "why": "كلما كان pH كبير، المحلول كيكون قاعدي أكثر."
+ },
+ {
+ "q": "المحلول الأكثر حمضية عندو pH:",
+ "options": [
+ "5",
+ "1",
+ "9"
+ ],
+ "answer": 1,
+ "why": "أصغر pH هو 1: هو المحلول الأكثر حمضية."
+ },
+ {
+ "q": "الماء النقي عندو pH:",
+ "options": [
+ "0",
+ "14",
+ "7"
+ ],
+ "answer": 2,
+ "why": "الماء النقي عندو pH = 7: متعادل."
+ },
+ {
+ "q": "باش نقيسو pH بدقة، كنستعملو:",
+ "options": [
+ "ميزان الحرارة",
+ "pH-متر",
+ "ميزان"
+ ],
+ "answer": 1,
+ "why": "pH-متر كيعطي قيمة pH الدقيقة."
+ },
+ {
+ "q": "ورق pH كيعطي pH:",
+ "options": [
+ "دقيق للجزء من المئة",
+ "بالدرجات",
+ "تقريبي"
+ ],
+ "answer": 2,
+ "why": "ورق pH كيعطي غير قيمة تقريبية."
+ },
+ {
+ "q": "على ورق pH كنحطو:",
+ "options": [
+ "قطرة من المحلول",
+ "قطعة من المعدن",
+ "الرمل"
+ ],
+ "answer": 0,
+ "why": "كنحطو قطرة من المحلول على ورق pH."
+ },
+ {
+ "q": "بورق pH كنقارنو اللون مع:",
+ "options": [
+ "لون السماء",
+ "والو",
+ "السلم ديال العلبة"
+ ],
+ "answer": 2,
+ "why": "كنقارنو اللون اللي خرج مع السلم ديال العلبة."
+ },
+ {
+ "q": "مسبار pH-متر كيتغمس:",
+ "options": [
+ "فالهواء",
+ "فالمحلول",
+ "فالرمل"
+ ],
+ "answer": 1,
+ "why": "مسبار pH-متر كيتغمس فالمحلول."
+ },
+ {
+ "q": "pH-متر كيبين مثلاً:",
+ "options": [
+ "3,2",
+ "25 درجة",
+ "100 غرام"
+ ],
+ "answer": 0,
+ "why": "شاشة pH-متر كتبين قيمة بحال 3,2."
+ },
+ {
+ "q": "ورق pH ديال الخل كيوافق تقريباً:",
+ "options": [
+ "7",
+ "12",
+ "3"
+ ],
+ "answer": 2,
+ "why": "الخل عندو pH ≈ 3: حمضي."
+ },
+ {
+ "q": "ورق pH ديال الماء النقي كيوافق:",
+ "options": [
+ "7",
+ "2",
+ "13"
+ ],
+ "answer": 0,
+ "why": "الماء النقي عندو pH = 7."
+ },
+ {
+ "q": "ورق pH ديال الماء الصابوني كيوافق تقريباً:",
+ "options": [
+ "3",
+ "9",
+ "7"
+ ],
+ "answer": 1,
+ "why": "الماء الصابوني عندو pH ≈ 9: قاعدي."
+ },
+ {
+ "q": "باش نعرفو عائلة محلول، كافي:",
+ "options": [
+ "نقيسو الـ pH ديالو",
+ "نذوقوه",
+ "نوزنوه"
+ ],
+ "answer": 0,
+ "why": "الـ pH هو اللي كيقول واش المحلول حمضي، متعادل ولا قاعدي؛ عمرنا ما نذوقو."
+ },
+ {
+ "q": "عصير الليمون (pH ≈ 2) هو:",
+ "options": [
+ "قاعدي",
+ "متعادل",
+ "حمضي"
+ ],
+ "answer": 2,
+ "why": "pH ≈ 2 < 7: عصير الليمون حمضي."
+ },
+ {
+ "q": "الخل (pH ≈ 3) هو:",
+ "options": [
+ "حمضي",
+ "قاعدي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 3 < 7: الخل حمضي."
+ },
+ {
+ "q": "القهوة (pH ≈ 5) هي:",
+ "options": [
+ "قاعدية",
+ "حمضية",
+ "متعادلة"
+ ],
+ "answer": 1,
+ "why": "pH ≈ 5 < 7: القهوة حمضية."
+ },
+ {
+ "q": "الماء الصابوني (pH ≈ 9) هو:",
+ "options": [
+ "قاعدي",
+ "حمضي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 9 > 7: الماء الصابوني قاعدي."
+ },
+ {
+ "q": "ماء جافيل (pH ≈ 12) هو:",
+ "options": [
+ "حمضي",
+ "متعادل",
+ "قاعدي"
+ ],
+ "answer": 2,
+ "why": "pH ≈ 12 > 7: ماء جافيل قاعدي."
+ },
+ {
+ "q": "الصودا المركزة (pH ≈ 13) هي:",
+ "options": [
+ "حمضية",
+ "قاعدية",
+ "متعادلة"
+ ],
+ "answer": 1,
+ "why": "pH ≈ 13 > 7: الصودا المركزة قاعدية."
+ },
+ {
+ "q": "حمض كلور الماء (pH ≈ 1) هو:",
+ "options": [
+ "حمضي",
+ "قاعدي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "pH ≈ 1 < 7: حمض كلور الماء حمضي."
+ },
+ {
+ "q": "من بين الليمون، الماء النقي والصابون، المتعادل هو:",
+ "options": [
+ "الليمون",
+ "الماء النقي",
+ "الصابون"
+ ],
+ "answer": 1,
+ "why": "الماء النقي عندو pH = 7: متعادل."
+ },
+ {
+ "q": "من بين الخل، القهوة وجافيل، القاعدي هو:",
+ "options": [
+ "الخل",
+ "القهوة",
+ "ماء جافيل"
+ ],
+ "answer": 2,
+ "why": "ماء جافيل (pH ≈ 12) هو الأكثر قاعدية بين الثلاثة."
+ },
+ {
+ "q": "منتج بطعم حامض بحال الليمون غالباً يكون:",
+ "options": [
+ "قاعدي",
+ "حمضي",
+ "متعادل"
+ ],
+ "answer": 1,
+ "why": "الطعم الحامض غالباً كيمشي مع pH < 7: الليمون حمضي."
+ },
+ {
+ "q": "بين pH 2 و pH 5، الأكثر حمضية هو:",
+ "options": [
+ "pH 2",
+ "pH 5",
+ "بحال بحال"
+ ],
+ "answer": 0,
+ "why": "pH 2 < pH 5: pH 2 هو الأكثر حمضية."
+ },
+ {
+ "q": "بين pH 9 و pH 13، الأكثر قاعدية هو:",
+ "options": [
+ "pH 9",
+ "بحال بحال",
+ "pH 13"
+ ],
+ "answer": 2,
+ "why": "pH 13 > pH 9: pH 13 هو الأكثر قاعدية."
+ },
+ {
+ "q": "رتب من الأكثر حمضية للأكثر قاعدية: pH 3، 7، 10:",
+ "options": [
+ "10 من بعد 7 من بعد 3",
+ "3 من بعد 7 من بعد 10",
+ "7 من بعد 3 من بعد 10"
+ ],
+ "answer": 1,
+ "why": "من الأكثر حمضية للأكثر قاعدية: pH 3، من بعد pH 7، من بعد pH 10."
+ },
+ {
+ "q": "محلول pH = 6,5 هو:",
+ "options": [
+ "قاعدي",
+ "متعادل",
+ "حمضي"
+ ],
+ "answer": 2,
+ "why": "pH = 6,5 < 7: المحلول حمضي."
+ },
+ {
+ "q": "محلول pH = 7,5 هو:",
+ "options": [
+ "قاعدي",
+ "حمضي",
+ "متعادل"
+ ],
+ "answer": 0,
+ "why": "pH = 7,5 > 7: المحلول قاعدي."
+ },
+ {
+ "q": "بين pH 4 و pH 6، الأقل حمضية هو:",
+ "options": [
+ "pH 4",
+ "pH 6",
+ "بحال بحال"
+ ],
+ "answer": 1,
+ "why": "pH 6 أقل حمضية من pH 4: قريب أكثر من 7."
+ },
+ {
+ "q": "بين pH 8 و pH 11، الأقل قاعدية هو:",
+ "options": [
+ "pH 11",
+ "بحال بحال",
+ "pH 8"
+ ],
+ "answer": 2,
+ "why": "pH 8 أقل قاعدية من pH 11: قريب أكثر من 7."
+ },
+ {
+ "q": "A بـ pH 3، B بـ pH 7، C بـ pH 11: الأكثر حمضية هي:",
+ "options": [
+ "B",
+ "A",
+ "C"
+ ],
+ "answer": 1,
+ "why": "A عندها أصغر pH (3): هي المحلول الأكثر حمضية."
+ },
+ {
+ "q": "A بـ pH 3، B بـ pH 7، C بـ pH 11: الأكثر قاعدية هي:",
+ "options": [
+ "C",
+ "A",
+ "B"
+ ],
+ "answer": 0,
+ "why": "C عندها أكبر pH (11): هي المحلول الأكثر قاعدية."
+ },
+ {
+ "q": "فسلم pH، المتعادل كاين:",
+ "options": [
+ "عند 0",
+ "عند 14",
+ "فالوسط، عند 7"
+ ],
+ "answer": 2,
+ "why": "فسلم من 0 إلى 14، المتعادل كاين فالوسط، عند 7."
+ },
+ {
+ "q": "تخفيف محلول كيعني:",
+ "options": [
+ "نزيدو الملح",
+ "نزيدو الماء",
+ "نسخنوه"
+ ],
+ "answer": 1,
+ "why": "التخفيف كيعني نزيدو الماء (ماء مقطر، pH = 7)."
+ },
+ {
+ "q": "كنخففو حمض: الـ pH ديالو:",
+ "options": [
+ "كيطالع نحو 7",
+ "كينزل نحو 0",
+ "ما كيتبدلش"
+ ],
+ "answer": 0,
+ "why": "الحمض المخفف كيولي أقل حمضية: pH كيطالع نحو 7."
+ },
+ {
+ "q": "كنخففو قاعدة: الـ pH ديالها:",
+ "options": [
+ "كيطالع نحو 14",
+ "ما كيتبدلش",
+ "كينزل نحو 7"
+ ],
+ "answer": 2,
+ "why": "القاعدة المخففة كتولي أقل قاعدية: pH كينزل نحو 7."
+ },
+ {
+ "q": "حمض بـ pH 2 مخفف يقدر يولي pH:",
+ "options": [
+ "4",
+ "9",
+ "12"
+ ],
+ "answer": 0,
+ "why": "الحمض المخفف كيبقى حمضي: pH كيطالع نحو 7، مثلاً 4."
+ },
+ {
+ "q": "قاعدة بـ pH 12 مخففة تقدر تولي pH:",
+ "options": [
+ "5",
+ "10",
+ "2"
+ ],
+ "answer": 1,
+ "why": "القاعدة المخففة كتبقى قاعدية: pH كينزل نحو 7، مثلاً 10."
+ },
+ {
+ "q": "واش التخفيف يقدر يتجاوز pH 7؟",
+ "options": [
+ "إيه، دائماً",
+ "إيه، إلا سخناه",
+ "لا، عمره"
+ ],
+ "answer": 2,
+ "why": "التخفيف كيقرب pH من 7 ولكن عمره ما كيتجاوزو."
+ },
+ {
+ "q": "منتج أكال يقدر:",
+ "options": [
+ "يعطر الغرفة",
+ "يحرق الجلد والعينين",
+ "ينقي بلا خطر"
+ ],
+ "answer": 1,
+ "why": "المنتج الأكال كيحرق الجلد والعينين."
+ },
+ {
+ "q": "فالمختبر مع حمض مركز، كنلبسو:",
+ "options": [
+ "نظارات وقفازات",
+ "والو",
+ "نظارات شمسية"
+ ],
+ "answer": 0,
+ "why": "مع حمض مركز: نظارات، قفازات ومعطف."
+ },
+ {
+ "q": "باش نخففو حمض، كنصبو:",
+ "options": [
+ "الماء فالحمض",
+ "بجوج فنفس الوقت",
+ "الحمض فالماء"
+ ],
+ "answer": 2,
+ "why": "كنصبو الحمض فالماء، وعمرنا العكس."
+ },
+ {
+ "q": "فحالة رشق الحمض على الجلد، خاصنا:",
+ "options": [
+ "نمسحو بلا ما نغسلو",
+ "نغسلو بماء بزاف",
+ "نحطو الصودا"
+ ],
+ "answer": 1,
+ "why": "فحالة الرشق: نغسلو بماء بزاف ونخبرو الأستاذ."
+ }
+ ]
+ }
+}
  ],
  "exams": [
  {
