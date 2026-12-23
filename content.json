@@ -1,6 +1,6 @@
 {
- "version": 23,
- "updated_at": "2026-12-23T12:00:25Z",
+ "version": 24,
+ "updated_at": "2026-12-23T12:05:33Z",
  "levels": {
  "tc": {
  "subjects": {
@@ -3426,6 +3426,10 @@
  },
  {
  "id": "3c-acides-bases-quiz",
+ "correctionPages": [
+  "images/3c-acides-bases-quiz-correction-p1.jpg"
+ ],
+ "correctionPdf": "images/3c-acides-bases-quiz-correction.pdf",
  "fr": {
  "title": "Quiz — Solutions acides et basiques",
  "questions": [
@@ -6541,6 +6545,10 @@
  },
  {
  "id": "3cr-acides-bases-quiz",
+ "correctionPages": [
+  "images/3c-acides-bases-quiz-correction-p1.jpg"
+ ],
+ "correctionPdf": "images/3c-acides-bases-quiz-correction.pdf",
  "fr": {
  "title": "Quiz — Solutions acides et basiques",
  "questions": [
